@@ -16,7 +16,7 @@ Static HTML. No build step, no dependencies. Render serves the folder as it is.
 | `tracker.html` | Legislative tracker | Designed |
 | `voices.html` | First-hand accounts | Designed |
 | `find-your-campaign.html` | Map of past and present fights | Designed |
-| `place-houston.html`, `place-jackson.html`, `place-virginia.html`, `place-stlouis.html` | Place pages | Designed |
+| `place-houston.html`, `place-jackson.html`, `place-virginia.html` | Place pages | Designed |
 | `about.html` | About this project | Designed |
 
 `index.html` is a copy of `pcp-home.html` so the site's root URL resolves. Edit `pcp-home.html` and copy it over.

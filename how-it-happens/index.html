@@ -29,7 +29,7 @@ your water</span><span class="problem-card__icon" data-v-cd93e801><img src="/how
   var d=document,sheet=d.createElement('div');sheet.className='sp-sheet';sheet.id='spSheet';sheet.setAttribute('role','dialog');sheet.setAttribute('aria-modal','true');sheet.setAttribute('aria-label','Site menu');
   sheet.innerHTML='<div class="sp-sheet-top"><a class="sp-brand" href="/pcp-home.html"><span>Advancement Project</span><span>People-centered power</span></a><button class="sp-close" type="button">Close</button></div>'
    +'<nav aria-label="Main"><a href="/how-it-happens.html" aria-current="page" style="--i:0;--c:#FFCFEB"><span>01</span>How It Happens</a><a href="/place-houston.html" style="--i:1;--c:#D396FF"><span>02</span>Places</a><a href="/history.html" style="--i:2;--c:#FFD05F"><span>03</span>Timeline</a><a href="/tracker.html" style="--i:3;--c:#85D590"><span>04</span>Tracker</a><a href="/voices.html" style="--i:4;--c:#ABD1FF"><span>05</span>Voices</a></nav>'
-   +'<div class="sp-places"><a href="/place-houston.html">Houston</a><a href="/place-jackson.html">Jackson</a><a href="/place-virginia.html">Virginia</a><a href="/place-stlouis.html">St. Louis</a></div>';
+   +'<div class="sp-places"><a href="/place-houston.html">Houston</a><a href="/place-jackson.html">Jackson</a><a href="/place-virginia.html">Virginia</a></div>';
   function mount(){d.body.appendChild(sheet);}
   if(d.body)mount();else d.addEventListener('DOMContentLoaded',mount);
   function set(o){sheet.classList.toggle('open',o);d.documentElement.style.overflow=o?'hidden':'';if(o)sheet.querySelector('.sp-close').focus();}
