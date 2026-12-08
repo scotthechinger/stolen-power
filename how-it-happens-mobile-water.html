@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Something’s wrong with your water | Stolen Power</title>
+<meta name="description" content="Your city built its water system and your neighbors paid for it. So who gets to decide about it? How Mississippi took Jackson’s water—and more—out of its voters’ hands.">
+<script>/* wide screens get the animated desktop build */if(matchMedia('(min-width:900px)').matches&&!/[?&]mobile\b/.test(location.search))location.replace('how-it-happens/water/');</script>
+<link rel="preload" href="fonts/BAYARD-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Bayard";src:url(fonts/BAYARD-Regular.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Editorial";src:url(fonts/PPEditorialNew-Ultralight.woff2) format("woff2");font-weight:200;font-style:normal;font-display:swap}
+@font-face{font-family:"Editorial";src:url(fonts/PPEditorialNew-UltralightItalic.woff2) format("woff2");font-weight:200;font-style:italic;font-display:swap}
+:root{--u:clamp(1px,.26667vw,1.5px);--ink:#1A1A1A;--paper:#FDF9F9;--sans:"Helvetica Neue",Helvetica,Arial,sans-serif;--serif:"Editorial",Georgia,serif;
+  --rise:cubic-bezier(.22,.61,.36,1);--slap:cubic-bezier(.34,1.56,.64,1)}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--ink);font-family:var(--sans);overflow-x:hidden}
+img{max-width:100%}
+button{font:inherit;color:inherit;cursor:pointer}
+a{color:inherit}
+:focus-visible{outline:2px solid #1A1A1A;outline-offset:3px}
+
+/* top bar (studio phone frame: menu left, CTA right, no brand) */
+.top{position:sticky;top:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:calc(var(--u)*14) calc(var(--u)*16);background:var(--paper);border-bottom:1px solid var(--ink)}
+.menu{width:calc(var(--u)*72);height:calc(var(--u)*44);border:0;border-radius:calc(var(--u)*120);background:var(--ink);display:flex;flex-direction:column;gap:calc(var(--u)*8);align-items:center;justify-content:center;filter:drop-shadow(1.2px 1.2px .35px rgba(0,0,0,.25))}
+.menu i{width:calc(var(--u)*32);height:1px;background:var(--paper)}
+.cta-top{background:var(--ink);color:var(--paper);text-decoration:none;font-size:calc(var(--u)*13);line-height:calc(var(--u)*24);padding:calc(var(--u)*9) calc(var(--u)*14)}
+
+section{position:relative;overflow:hidden;background:var(--bg,#fff);color:var(--fg,var(--ink));padding:calc(var(--u)*56) calc(var(--u)*16);text-align:center}
+h1,h2,p{margin:0}
+.bay{font-family:"Bayard","Anton","Impact",sans-serif;font-weight:400;line-height:.9;letter-spacing:-.025em}
+.ln{display:block}
+.t-30{font-size:calc(var(--u)*31)}.t-36{font-size:calc(var(--u)*37);line-height:.92}.t-40{font-size:calc(var(--u)*41)}.t-44{font-size:calc(var(--u)*45)}.t-56{font-size:calc(var(--u)*58)}.t-64{font-size:calc(var(--u)*66)}.t-76{font-size:calc(var(--u)*78);line-height:.86}.t-84{font-size:calc(var(--u)*88);line-height:.86}
+.t-hero{font-size:calc(var(--u)*80);line-height:.92}
+.t-impact{font-size:calc(var(--u)*112);line-height:.84}
+.left{text-align:left}
+.white{color:#fff}
+.body{font-size:calc(var(--u)*16);line-height:1.45;margin-top:calc(var(--u)*18)}
+.body-l{font-size:calc(var(--u)*19);line-height:1.38;margin-top:calc(var(--u)*26)}
+.block{padding:calc(var(--u)*56) calc(var(--u)*16)}
+.block.center .body{margin-top:calc(var(--u)*22)}
+.block .t-36+.body,.block .body+.t-36{margin-top:calc(var(--u)*16)}
+.para{display:block}.para+.para{margin-top:.45em}
+.count,.eyebrow{font-family:var(--serif);font-weight:200;font-size:calc(var(--u)*22);letter-spacing:-.03em;margin-bottom:calc(var(--u)*16)}
+.eyebrow{font-style:italic;font-size:calc(var(--u)*17);margin-bottom:calc(var(--u)*22)}
+.lead{font-family:var(--serif);font-weight:200;font-size:calc(var(--u)*18);line-height:1.5;letter-spacing:-.03em;margin-bottom:calc(var(--u)*26)}
+.serif-l{font-family:var(--serif);font-weight:200;font-size:calc(var(--u)*23);line-height:1.16;letter-spacing:-.03em;margin-top:calc(var(--u)*26)}
+
+/* highlight plates: one box per rendered line */
+.plates,.notes{display:block}
+.plates .pl,.notes .pl{display:block}
+.plates .pl{margin-top:-1px}
+.plates .pl i{display:inline-block;font-style:normal;background:var(--c);color:var(--f);padding:.09em .2em 0;line-height:.9}
+.notes{font-family:var(--serif);font-weight:200;font-size:calc(var(--u)*16);line-height:1.52;letter-spacing:-.03em;margin-top:calc(var(--u)*8)}
+.notes .pl i{font-style:normal;background:var(--c);color:var(--f);padding:.26em calc(var(--u)*12) .24em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.notes .pl.it i{font-style:italic}
+.notes.center,.plates.center{text-align:center}
+.notes.center{margin-top:calc(var(--u)*20)}
+.plates.row{display:flex;justify-content:center;gap:calc(var(--u)*8)}
+.plates.row .pl i{display:block;padding:.1em .16em .02em;line-height:.9}
+.plates.row .stamp{position:relative;z-index:1}
+.plates.row .stamp i{background:var(--ink);color:var(--paper);rotate:-5deg;scale:1.28}
+
+/* pill stickers */
+.pills{display:flex;flex-direction:column;align-items:center;gap:calc(var(--u)*10);margin-top:calc(var(--u)*34)}
+.pill{display:block;width:fit-content;max-width:100%;background:var(--c);color:var(--f);font-family:var(--serif);font-style:italic;font-weight:200;font-size:calc(var(--u)*21);line-height:1.2;letter-spacing:-.03em;padding:calc(var(--u)*14) calc(var(--u)*28);border-radius:calc(var(--u)*73);rotate:var(--r,0deg);box-shadow:calc(var(--u)*1.5) calc(var(--u)*2) 0 rgba(0,0,0,.22)}
+.pill[style*="#FFFFFF"]{background:#F4F4F2}
+
+/* quote card */
+.qcard{position:relative;margin:calc(var(--u)*54) auto 0;padding:calc(var(--u)*26) calc(var(--u)*22) calc(var(--u)*20);border-radius:calc(var(--u)*4);background:var(--bg,#fff);background-image:url(how-it-happens/images/noise.svg);color:#1E1E1E;rotate:var(--r,0deg);box-shadow:0 calc(var(--u)*1) calc(var(--u)*3) rgba(0,0,0,.22);max-width:calc(var(--u)*343)}
+.qcard[style*="#FFFFFF"]{background-color:#F6F6F4}
+.qcard blockquote{margin:0;font-family:var(--serif);font-style:italic;font-weight:200;font-size:calc(var(--u)*19);line-height:1.2;letter-spacing:-.03em}
+.qcard figcaption{font-size:calc(var(--u)*9);line-height:1.5;margin-top:calc(var(--u)*14)}
+.qcard mark{background:var(--c);color:inherit;padding:0 .12em}
+.qmarks{position:absolute;left:calc(var(--u)*10);top:calc(var(--u)*-36);width:calc(var(--u)*68)}
+
+/* hero */
+.hero{padding:calc(var(--u)*64) calc(var(--u)*16) calc(var(--u)*56)}
+.hero-pic{position:relative;width:calc(var(--u)*300);height:calc(var(--u)*400);margin:calc(var(--u)*26) auto calc(var(--u)*22)}
+.hero-pic .ell{position:absolute;left:calc(var(--u)*36);top:calc(var(--u)*50);width:calc(var(--u)*250);height:calc(var(--u)*330);border-radius:50%;background:#D396FF;rotate:12deg}
+.hero-pic .cut{position:absolute;display:block}
+.hero-pic .cut img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.hero-pic .cut .ol{inset:-3%;width:106%;height:106%;object-fit:fill}
+.hero-pic .man{right:calc(var(--u)*14);top:0;width:calc(var(--u)*148);height:calc(var(--u)*255)}
+.hero-pic .woman{left:calc(var(--u)*6);bottom:0;width:calc(var(--u)*200);height:calc(var(--u)*300)}
+
+/* statement */
+.statement{padding:calc(var(--u)*60) calc(var(--u)*16)}
+.statement.big{padding:calc(var(--u)*64) calc(var(--u)*16) calc(var(--u)*72)}
+
+/* options */
+.options{padding:calc(var(--u)*64) calc(var(--u)*16) calc(var(--u)*72)}
+.pcards{position:relative;z-index:1;display:flex;flex-direction:column;gap:calc(var(--u)*34);margin-top:calc(var(--u)*44)}
+.pcard{position:relative;display:block;text-decoration:none;color:#1E1E1E;background:#F4F4F2 url(how-it-happens/images/textures/paper-crumpled.avif) center/cover;padding:calc(var(--u)*34) calc(var(--u)*30) calc(var(--u)*40);rotate:var(--r);box-shadow:0 calc(var(--u)*1) calc(var(--u)*3) rgba(0,0,0,.2)}
+.pcard-t{display:block;font-family:var(--serif);font-style:italic;font-weight:200;font-size:calc(var(--u)*23);line-height:1.25;letter-spacing:-.03em;max-width:calc(var(--u)*200);margin:0 auto}
+.pcard img{display:block;width:calc(var(--u)*118);height:calc(var(--u)*118);margin:calc(var(--u)*30) auto calc(var(--u)*22)}
+.pcard-x{display:block;font-size:calc(var(--u)*15);line-height:1.5}
+.pcard-go{position:absolute;right:calc(var(--u)*30);top:calc(var(--u)*184);background:var(--ink);color:var(--paper);font-size:calc(var(--u)*15);padding:calc(var(--u)*12) calc(var(--u)*30);rotate:calc(var(--r)*-1)}
+.ground{position:absolute;left:-30%;right:-30%;bottom:calc(var(--u)*-180);height:calc(var(--u)*420);border-radius:50%;background:#FFD05F}
+.options.again{padding-top:calc(var(--u)*72)}
+
+/* question */
+.question{padding:calc(var(--u)*60) calc(var(--u)*16) calc(var(--u)*64)}
+.quiz{position:relative;margin:calc(var(--u)*46) calc(var(--u)*6) 0;padding-bottom:calc(var(--u)*64)}
+.quiz-card{position:relative;z-index:2;background:#F4F4F2 url(how-it-happens/images/textures/paper-crumpled.avif) center/cover;padding:calc(var(--u)*22) calc(var(--u)*32) calc(var(--u)*28);box-shadow:0 calc(var(--u)*1) calc(var(--u)*3) rgba(0,0,0,.22)}
+.prompt{font-family:var(--serif);font-weight:200;font-size:calc(var(--u)*18);letter-spacing:-.03em;margin-bottom:calc(var(--u)*16)}
+.opt{display:flex;width:100%;align-items:center;gap:calc(var(--u)*14);min-height:calc(var(--u)*40);margin-top:calc(var(--u)*6);padding:calc(var(--u)*4);border:1px solid var(--ink);background:rgba(255,255,255,.35);font-size:calc(var(--u)*12);text-align:left;transition:background-color .2s,opacity .25s}
+.opt .k{flex:none;width:calc(var(--u)*30);height:calc(var(--u)*30);display:grid;place-items:center;background:var(--ink);color:#fff;font-family:var(--serif);font-size:calc(var(--u)*14);transition:background-color .2s}
+.picked .opt:not(.on){opacity:.42}
+.picked .opt:not(.on) .k{background:#8d8d8d}
+.opt.on{background:#D2D2D0;box-shadow:inset 0 0 0 .5px var(--ink)}
+.answer{position:absolute;z-index:1;left:calc(var(--u)*16);right:calc(var(--u)*-4);bottom:0;display:flex;gap:calc(var(--u)*12);align-items:center;background:var(--c);padding:calc(var(--u)*30) calc(var(--u)*16) calc(var(--u)*14) calc(var(--u)*18);font-size:calc(var(--u)*11);line-height:1.35;text-align:left;rotate:-2deg;translate:0 calc(var(--u)*-64);opacity:0;transition:translate .6s var(--rise),opacity .3s ease-out;box-shadow:0 calc(var(--u)*1) calc(var(--u)*3) rgba(0,0,0,.18);color:var(--ink)}
+.picked .answer{translate:0 0;opacity:1}
+.star{flex:none;width:calc(var(--u)*26);height:calc(var(--u)*26);color:#FFCFEB}
+.stk{position:absolute;z-index:3;width:calc(var(--u)*74)}
+.stk.s0{left:calc(var(--u)*-18);top:calc(var(--u)*-34)}
+.stk.s1{right:calc(var(--u)*-22);top:calc(var(--u)*-26)}
+.question .qcard.q-in{margin-top:calc(var(--u)*34)}
+.qfig{display:block;width:calc(100% + calc(var(--u)*32));max-width:none;margin:calc(var(--u)*22) calc(var(--u)*-16) calc(var(--u)*-64)}
+
+/* photo */
+.photo{padding:0;height:calc(var(--u)*520);display:flex;align-items:flex-end;text-align:left;background:var(--ink)}
+.cover{position:absolute;inset:0;overflow:hidden}
+.cover-in{position:absolute;top:0;height:var(--h,100%);aspect-ratio:var(--ar);left:var(--px);transform:translateX(calc(var(--px)*-1))}
+.cover-in .ph{display:block;width:100%;height:100%;object-fit:cover}
+.scr{position:absolute;max-width:none;object-fit:contain;z-index:1;pointer-events:none}
+.photo-cap{position:relative;z-index:2;padding:0 calc(var(--u)*16) calc(var(--u)*52);max-width:100%}
+.photo-cap h2{margin-bottom:calc(var(--u)*6)}
+.photo[data-id="home-keep-going"]{height:calc(var(--u)*460);justify-content:center;--h:76%}
+.photo[data-id="home-keep-going"] .photo-cap{text-align:center;padding-bottom:calc(var(--u)*64)}
+.photo[data-id="home-map"]{height:calc(var(--u)*460)}
+.photo[data-id="home-map"] .photo-cap{padding-bottom:calc(var(--u)*56)}
+.photo[data-id="home-map"] .notes{margin:0 0 calc(var(--u)*8)}
+.photo.top{align-items:flex-start;height:calc(var(--u)*440)}
+.photo.top .photo-cap{padding:calc(var(--u)*56) calc(var(--u)*16) 0}
+.photo.prison{height:calc(var(--u)*480);align-items:center;justify-content:center;text-align:center}
+.photo.prison .photo-cap{padding:0 calc(var(--u)*16)}
+.photo.prison .notes{margin:0 0 calc(var(--u)*10)}
+.bars{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1;pointer-events:none}
+.photo.crisis{height:calc(var(--u)*480);align-items:flex-start;justify-content:center;text-align:center}
+.photo.crisis .photo-cap{padding:0 calc(var(--u)*16)}
+.photo.crisis .notes{margin:0 0 calc(var(--u)*18)}
+.photo[data-id="water-jackson"]{height:calc(var(--u)*480);--h:66%}
+
+/* deeds */
+.deeds{padding:calc(var(--u)*60) calc(var(--u)*16) calc(var(--u)*72)}
+.can{position:relative;width:calc(var(--u)*236);margin:calc(var(--u)*112) auto calc(var(--u)*34)}
+.can-b{position:absolute;left:0;top:0;width:100%;display:block}
+.can-f{position:relative;z-index:2;display:block;width:100%}
+.can-p{position:absolute;z-index:1;left:0;right:0;top:0;height:0}
+.can-p .pill{position:absolute;font-size:calc(var(--u)*16);padding:calc(var(--u)*10) calc(var(--u)*20);white-space:nowrap;transform-origin:left center}
+.can-p .pill:nth-child(1){left:auto;right:calc(var(--u)*150);top:calc(var(--u)*-78);transform-origin:right center;rotate:56deg}
+.can-p .pill:nth-child(2){left:auto;right:calc(var(--u)*112);top:calc(var(--u)*-40);transform-origin:right center;rotate:44deg}
+.can-p .pill:nth-child(3){left:calc(var(--u)*138);top:calc(var(--u)*18);rotate:-74deg}
+.can-p .pill:nth-child(4){left:calc(var(--u)*186);top:calc(var(--u)*26);rotate:-58deg}
+
+/* home rule */
+.rule{padding:calc(var(--u)*56) calc(var(--u)*16) calc(var(--u)*64)}
+.rule-sign{position:relative;width:calc(var(--u)*296);aspect-ratio:1;margin:0 auto calc(var(--u)*26)}
+.rule-sign .disc{position:absolute;inset:0;border-radius:50%;background:#FFCFEB}
+.rule-sign img{position:relative;display:block;width:74%;margin:0 auto;top:4%;rotate:-3deg}
+.note{font-size:calc(var(--u)*12);line-height:1.5;opacity:.82;max-width:calc(var(--u)*290);margin:0 auto}
+.rule-dillon{margin-top:calc(var(--u)*40)}
+.rule-dillon img{display:block;width:calc(var(--u)*190);margin:0 auto calc(var(--u)*14)}
+
+/* result */
+.result{padding:calc(var(--u)*60) 0 0}
+.result h2{padding:0 calc(var(--u)*16)}
+.result .fig{position:relative;z-index:1;display:block;width:calc(var(--u)*150);margin:calc(var(--u)*-22) 0 0 calc(var(--u)*22)}
+.result .cols{display:grid;grid-template-columns:1fr 1fr;margin-top:calc(var(--u)*-4)}
+.result .cols p{background:var(--c);padding:calc(var(--u)*22) calc(var(--u)*16) calc(var(--u)*30);font-size:calc(var(--u)*15);line-height:1.6;text-align:left}
+.result .cols p:nth-child(2){margin-top:calc(var(--u)*-150);padding-top:calc(var(--u)*172)}
+
+/* school */
+.board{position:relative;margin:calc(var(--u)*34) calc(var(--u)*-16) calc(var(--u)*-56)}
+.board img{display:block;width:100%}
+.board .over{position:absolute;left:11%;top:22%;width:78%}
+.losses{padding:calc(var(--u)*64) calc(var(--u)*16)}
+.print{width:calc(var(--u)*296);margin:calc(var(--u)*40) auto 0}
+.print img{display:block;width:100%}
+.losses .body{margin-top:calc(var(--u)*28)}
+.prison-q{padding:calc(var(--u)*36) calc(var(--u)*16) calc(var(--u)*64)}
+.disc-ph{position:relative;width:calc(var(--u)*278);aspect-ratio:1;border-radius:50%;overflow:hidden;margin:0 auto calc(var(--u)*6)}
+.disc-ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.voice{padding:calc(var(--u)*56) calc(var(--u)*20)}
+.vm{width:calc(var(--u)*68)}
+.voice blockquote{margin:calc(var(--u)*12) 0 calc(var(--u)*18);font-family:var(--serif);font-weight:200;font-size:calc(var(--u)*24);line-height:1.1;letter-spacing:-.03em}
+.cite{font-size:calc(var(--u)*12)}
+
+/* water */
+.majority{padding:calc(var(--u)*52) calc(var(--u)*16) calc(var(--u)*56)}
+.dots{display:grid;grid-template-columns:repeat(8,1fr);gap:calc(var(--u)*4)}
+.dots i{aspect-ratio:1;border-radius:50%;background:#2E2E2E;transition:background-color .25s ease-out calc(var(--i)*22ms + .2s)}
+.dots.in i.on{background:#FFCFEB}
+.bill{padding:calc(var(--u)*56) calc(var(--u)*16) calc(var(--u)*64)}
+.collage{position:relative;width:calc(var(--u)*290);margin:calc(var(--u)*36) auto calc(var(--u)*30)}
+.collage img{display:block;width:100%}
+.collage .stampi{position:absolute;left:24%;top:44%;width:52%;rotate:-6deg}
+.bill .t-40+.t-40,.bill .serif-l+.t-40{margin-top:calc(var(--u)*34)}
+.capitol{padding:0;height:calc(var(--u)*420)}
+.capitol img{position:absolute;left:0;top:50%;width:100%;transform:translateY(-50%);display:block}
+.capitol .over{left:50%;top:50%;width:auto;height:118%;max-width:none;transform:translate(-50%,-50%)}
+
+/* outro */
+.impact{padding:calc(var(--u)*44) calc(var(--u)*16) calc(var(--u)*150)}
+.impact-t{position:relative;padding:calc(var(--u)*8) 0 calc(var(--u)*26)}
+.pills.over{position:absolute;inset:0;margin:0;justify-content:center;gap:calc(var(--u)*26)}
+.pills.over .pill{font-size:calc(var(--u)*17);padding:calc(var(--u)*9) calc(var(--u)*18)}
+.pills.over .pill:nth-child(1){align-self:flex-start}
+.pills.over .pill:nth-child(2){align-self:flex-end}
+.impact-y{margin-top:calc(var(--u)*-110);padding:calc(var(--u)*170) calc(var(--u)*16) 0;clip-path:polygon(0 0,50% calc(var(--u)*108),100% 0,100% 100%,0 100%);background:#FFD05F}
+.engr{display:block;width:calc(100% + calc(var(--u)*32));max-width:none;margin:calc(var(--u)*26) calc(var(--u)*-16) 0}
+.journey{padding:calc(var(--u)*56) calc(var(--u)*16) 0;text-align:left}
+.journey .notes{margin:0 0 calc(var(--u)*14)}
+.journey .body{margin-top:0}
+.journey.built img{display:block;width:calc(100% + calc(var(--u)*32));max-width:none;margin:calc(var(--u)*26) calc(var(--u)*-16) 0}
+.journey.taken{padding-bottom:calc(var(--u)*64)}
+.jt{position:relative;margin:calc(var(--u)*26) calc(var(--u)*-16) 0}
+.jt img{display:block;width:100%}
+.jt .notes{position:absolute;left:calc(var(--u)*16);right:calc(var(--u)*70);bottom:calc(var(--u)*16);margin:0}
+.cta{display:inline-block;margin-top:calc(var(--u)*34);background:var(--ink);color:var(--paper);text-decoration:none;font-size:calc(var(--u)*14);padding:calc(var(--u)*13) calc(var(--u)*18)}
+
+/* site menu */
+.sheet{position:fixed;inset:0;z-index:200;background:var(--ink);color:var(--paper);display:flex;flex-direction:column;padding:16px 20px 28px;visibility:hidden;opacity:0;transition:opacity .25s ease-out,visibility 0s linear .25s;overflow-y:auto;text-align:left}
+.sheet.open{visibility:visible;opacity:1;transition:opacity .25s ease-out}
+.sheet-top{display:flex;justify-content:space-between;align-items:center}
+.sheet .brand{font-size:13px;text-decoration:none}
+.close{width:72px;height:34px;border:0;border-radius:20px;background:var(--paper);color:var(--ink);font-size:13px;letter-spacing:.08em;text-transform:uppercase;font-weight:700}
+.sheet nav{margin:auto 0;padding:24px 0 0;display:flex;flex-direction:column}
+.sheet nav a{display:flex;align-items:baseline;gap:14px;text-decoration:none;font-family:"Bayard","Anton","Impact",sans-serif;text-transform:uppercase;font-size:clamp(52px,11vh,120px);line-height:.92;padding:.06em 0;transform:translateY(24px);opacity:0}
+.sheet.open nav a{transform:none;opacity:1;transition:transform .6s var(--rise) calc(var(--i)*50ms + 80ms),opacity .4s ease-out calc(var(--i)*50ms + 80ms)}
+.sheet nav a span{font-family:var(--serif);font-style:italic;font-weight:200;font-size:.22em;text-transform:none;color:var(--c);min-width:2.2em}
+.sheet nav a[aria-current]{color:var(--c)}
+.places{display:flex;flex-wrap:wrap;gap:10px;padding-top:28px}
+.places a{border:1.5px solid currentColor;border-radius:40px;padding:9px 18px 7px;text-decoration:none;font-family:"Bayard","Anton","Impact",sans-serif;text-transform:uppercase;font-size:20px;line-height:1}
+
+/* motion (the studio's curves); everything is visible without JavaScript */
+.js .rv{opacity:0;translate:0 26px;transition:opacity .5s ease-out,translate .75s var(--rise)}
+.js .rv.in{opacity:1;translate:0 0}
+.js .stk.rv{translate:0 0;scale:1.35;transition:opacity .2s ease-out,scale .5s var(--slap)}
+.js .stk.rv.in{scale:1}
+.js .drop .pill{opacity:0;translate:0 -46px;transition:opacity .25s ease-out calc(var(--k,0)*110ms),translate .55s cubic-bezier(.34,1.3,.64,1) calc(var(--k,0)*110ms)}
+.js .drop.in .pill{opacity:1;translate:0 0}
+.js .scr{opacity:0}.js .scr.on{opacity:1}
+@media (prefers-reduced-motion:reduce){.js .rv,.js .stk.rv,.js .drop .pill,.answer,.dots i,.sheet,.sheet nav a{transition:none!important;translate:0 0;scale:1}.js .rv,.js .drop .pill{opacity:1}}
+
+</style>
+</head>
+<body>
+<header class="top"><button class="menu" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="sheet"><i></i><i></i></button>
+  <a class="cta-top" href="find-your-campaign.html">Find your campaign</a></header>
+<main>
+<section class="question" style="--bg:#FF957C">
+  <p class="count rv">1/2</p><h2 class="bay t-44 rv"><span class="ln">So you do the THing you’RE</span><span class="ln">supposed to DO.</span></h2><p class="body rv">Whose water is it?</p>
+  <div class="quiz rv"><img class="stk s0 rv" src="how-it-happens/images/water/q1-sticker-bottle.avif" alt="" loading="lazy"><img class="stk s1 rv" src="how-it-happens/images/water/q1-sticker-pool.avif" alt="" loading="lazy">
+    <div class="quiz-card"><p class="prompt">Who actually decides this?</p><div class="opts" role="group" aria-label="Who actually decides this?"><button type="button" class="opt"><span class="k">A</span><span>The state’s</span></button><button type="button" class="opt"><span class="k">B</span><span>A private utility’s</span></button><button type="button" class="opt"><span class="k">C</span><span>Ours</span></button></div></div>
+    <p class="answer" style="--c:#ABD1FF" aria-live="polite"><svg class="star" viewBox="0 0 43.5 42.9" aria-hidden="true"><path fill="currentColor" stroke="#151515" stroke-width="1.2" d="M21.7478 0L24.6328 14.1569L35.9427 5.16652L29.0528 17.8658L43.4957 18.2486L30.0548 23.5481L40.8726 33.125L27.1698 28.545L29.3008 42.8349L21.7478 30.5184L14.1949 42.8349L16.3259 28.545L2.62311 33.125L13.4409 23.5481L0 18.2486L14.4428 17.8658L7.55295 5.16652L18.8629 14.1569L21.7478 0Z"/></svg><span>Not here. This one is municipal.</span></p>
+  </div>
+</section><section class="photo" data-id="water-council"><div class="cover" style="--ar:1.6262;--px:60%;--py:50%"><div class="cover-in"><img class="ph" src="how-it-happens/images/water/council-photo.avif" alt="A man in a suit speaking at a council table, raising a finger" loading="lazy"></div><img class="scr" alt="" src="how-it-happens/images/water/scribble-council/00.png" data-dir="how-it-happens/images/water/scribble-council" data-n="15" loading="lazy" style="left:58.958%;top:14.907%;width:34.097%;height:51.158%"></div>
+  <div class="photo-cap"><h2 class="rv"><span class="plates bay t-30" style="--c:#FF957C;--f:#1A1A1A"><span class="pl"><i>You call the city.</i></span><span class="pl"><i>You go to the council meeting</i></span><span class="pl"><i>the people YOU elected,</i></span><span class="pl"><i>in the City you live in,</i></span><span class="pl"><i>that owns the piPes.</i></span></span></h2><span class="notes rv" style="--c:#FF957C;--f:#1A1A1A"><span class="pl it"><i>And here’s the thing about a municipal water system:</i></span><span class="pl it"><i>your city built it.</i></span><span class="pl it"><i>Your neighbors paid for it, through decades of taxes and rates.</i></span><span class="pl it"><i>It is, in the most literal sense, yours.</i></span></span></div>
+</section><section class="question" style="--bg:#85D590">
+  <p class="count rv">2/2</p><h2 class="bay t-44 rv"><span class="ln">A city builds and pays</span><span class="ln">for its own water system.</span></h2>
+  <div class="quiz rv"><img class="stk s0 rv" src="how-it-happens/images/water/q2-sticker-valve.avif" alt="" loading="lazy"><img class="stk s1 rv" src="how-it-happens/images/water/q2-sticker-sink.avif" alt="" loading="lazy">
+    <div class="quiz-card"><p class="prompt">Who should get to run it?</p><div class="opts" role="group" aria-label="Who should get to run it?"><button type="button" class="opt"><span class="k">A</span><span>The state</span></button><button type="button" class="opt"><span class="k">B</span><span>The surrounding counties</span></button><button type="button" class="opt"><span class="k">C</span><span>The city that built it</span></button></div></div>
+    <p class="answer" style="--c:#FFCFEB" aria-live="polite"><svg class="star" viewBox="0 0 43.5 42.9" aria-hidden="true"><path fill="currentColor" stroke="#151515" stroke-width="1.2" d="M21.7478 0L24.6328 14.1569L35.9427 5.16652L29.0528 17.8658L43.4957 18.2486L30.0548 23.5481L40.8726 33.125L27.1698 28.545L29.3008 42.8349L21.7478 30.5184L14.1949 42.8349L16.3259 28.545L2.62311 33.125L13.4409 23.5481L0 18.2486L14.4428 17.8658L7.55295 5.16652L18.8629 14.1569L21.7478 0Z"/></svg><span>Hold onto that answer. It is the one that unfortunately won.</span></p>
+  </div>
+</section><section class="photo solo" data-id="water-jackson"><div class="cover" style="--ar:1.4378;--px:92%;--py:50%"><div class="cover-in"><img class="ph" src="how-it-happens/images/water/jackson-photo.avif" alt="A Jackson street sign by a traffic light, among city towers" loading="lazy"></div><img class="scr" alt="" src="how-it-happens/images/water/scribble-jackson/00.png" data-dir="how-it-happens/images/water/scribble-jackson" data-n="15" loading="lazy" style="left:21.111%;top:26.610%;width:75.938%;height:25.012%"></div>
+  <div class="photo-cap"><h2 class="rv"><span class="plates bay t-40" style="--c:#85D590;--f:#1A1A1A"><span class="pl"><i>Jackson, Mississippi went</i></span><span class="pl"><i>further than most cities</i></span><span class="pl"><i>ever do.</i></span></span></h2></div>
+</section><section class="majority" style="--bg:#1A1A1A;--fg:#FDF9F9"><div class="dots rv" role="img" aria-label="38 of 48 dots filled"><i class="on" style="--i:0"></i><i class="on" style="--i:1"></i><i class="on" style="--i:2"></i><i class="on" style="--i:3"></i><i class="on" style="--i:4"></i><i class="on" style="--i:5"></i><i class="on" style="--i:6"></i><i class="on" style="--i:7"></i><i class="on" style="--i:8"></i><i class="on" style="--i:9"></i><i class="on" style="--i:10"></i><i class="on" style="--i:11"></i><i class="on" style="--i:12"></i><i class="on" style="--i:13"></i><i class="on" style="--i:14"></i><i class="on" style="--i:15"></i><i class="on" style="--i:16"></i><i class="on" style="--i:17"></i><i class="on" style="--i:18"></i><i class="on" style="--i:19"></i><i class="on" style="--i:20"></i><i class="on" style="--i:21"></i><i class="on" style="--i:22"></i><i class="on" style="--i:23"></i><i class="on" style="--i:24"></i><i class="on" style="--i:25"></i><i class="on" style="--i:26"></i><i class="on" style="--i:27"></i><i class="on" style="--i:28"></i><i class="on" style="--i:29"></i><i class="on" style="--i:30"></i><i class="on" style="--i:31"></i><i class="on" style="--i:32"></i><i class="on" style="--i:33"></i><i class="on" style="--i:34"></i><i class="on" style="--i:35"></i><i class="on" style="--i:36"></i><i class="on" style="--i:37"></i><i class="" style="--i:38"></i><i class="" style="--i:39"></i><i class="" style="--i:40"></i><i class="" style="--i:41"></i><i class="" style="--i:42"></i><i class="" style="--i:43"></i><i class="" style="--i:44"></i><i class="" style="--i:45"></i><i class="" style="--i:46"></i><i class="" style="--i:47"></i></div><span class="notes center rv" style="--c:#85D590;--f:#1A1A1A"><span class="pl it"><i>82% of Jackson’s citizens are black</i></span><span class="pl it"><i>120,000+ people</i></span></span></section>
+<section class="block center" style="--bg:#FFCFEB"><h2 class="bay t-84 rv"><span class="ln">Eighty</span><span class="ln">percent</span><span class="ln">Black.</span></h2><p class="body rv">And alongside the ordinary machinery of a city, Jackson built something almost no American city has: a People’s Assembly—an actual standing structure where residents make decisions together and the city governs alongside them rather than at them.</p></section><section class="photo crisis" data-id="water-failed"><div class="cover" style="--ar:0.9071;--px:40%;--py:45%"><div class="cover-in"><img class="ph" src="how-it-happens/images/water/failed-pipes.avif" alt="Big iron water pipes and their bolted joints" loading="lazy"></div><img class="scr" alt="" src="how-it-happens/images/water/scribble-failed/00.png" data-dir="how-it-happens/images/water/scribble-failed" data-n="15" loading="lazy" style="left:5.243%;top:31.843%;width:68.021%;height:45.764%"></div>
+  <div class="photo-cap topc"><span class="notes center rv" style="--c:#D396FF;--f:#1A1A1A"><span class="pl it"><i>And now the part that isn’t hypothetical</i></span></span><h2 class="bay t-84 white rv"><span class="ln">Then the water</span><span class="ln">failed</span></h2></div></section>
+<section class="block center" style="--bg:#1A1A1A;--fg:#FDF9F9"><h2 class="bay t-56 rv"><span class="ln">and the state</span><span class="ln">arrived to take</span><span class="ln">it, not to fix it.</span></h2><span class="notes center rv" style="--c:#D396FF;--f:#1A1A1A"><span class="pl"><i>After the 2022 crisis left the city without safe drinking water,</i></span><span class="pl"><i>the state moved to regionalize the system,</i></span><span class="pl"><i>shifting control outward toward surrounding counties—</i></span><span class="pl it"><i>smaller, whiter, and not the people who built or use it.</i></span></span><figure class="qcard rv " style="--bg:#FFFFFF;--r:-1.5deg"><img class="qmarks" src="how-it-happens/images/water/failed-quote-marks.png" alt="" loading="lazy"><blockquote>One state can change a law we agreed to as a <mark style="--c:#FFD05F">community.</mark></blockquote><figcaption>Rukia Lumumba, Jackson</figcaption></figure></section><section class="bill" style="--bg:#1A1A1A;--fg:#FDF9F9"><span class="notes center rv" style="--c:#ABD1FF;--f:#1A1A1A"><span class="pl it"><i>And it did not stop at the water</i></span></span><h2 class="bay t-40 rv"><span class="ln">In the same period the legislature</span><span class="ln">passed House Bill 1020.</span></h2>
+  <div class="collage rv"><img src="how-it-happens/images/water/bill-collage.png" alt="House Bill 1020, pinned up with a clip, stamped “Passed”" loading="lazy"><img class="stampi" src="how-it-happens/images/water/bill-stamp.png" alt="" loading="lazy"></div>
+  <p class="serif-l rv">Read plainly: State legislators with no connection to Jackson <em>shifted authority over a county’s criminal justice system</em> away from democratically elected judges and prosecutors chosen by Black voters.</p><p class="bay t-40 rv"><span class="ln">First you can’t drink it. Then you</span><span class="ln">can’t decide about it.</span></p></section><section class="photo" data-id="water-money"><div class="cover" style="--ar:1.4386;--px:70%;--py:50%"><div class="cover-in"><img class="ph" src="how-it-happens/images/water/money-photo.avif" alt="A tax return form, a calculator and a magnifying glass on a desk" loading="lazy"></div><img class="scr" alt="" src="how-it-happens/images/water/scribble-money/00.png" data-dir="how-it-happens/images/water/scribble-money" data-n="15" loading="lazy" style="left:43.368%;top:23.876%;width:47.847%;height:41.758%"></div>
+  <div class="photo-cap"><h2 class="rv"><span class="plates bay t-40" style="--c:#ABD1FF;--f:#1A1A1A"><span class="pl"><i>And it took the money</i></span><span class="pl"><i>WIth IT.</i></span></span></h2><span class="notes rv" style="--c:#ABD1FF;--f:#1A1A1A"><span class="pl it"><i>18% of the tax revenue that should go to the City of Jackson</i></span><span class="pl it"><i>now goes to the state instead—to fund the new judiciary it imposed.</i></span></span></div>
+</section><section class="block center"><h2 class="bay t-44 rv"><span class="ln">A city that governs by</span><span class="ln">assembly, governed by</span><span class="ln">appointment.</span></h2></section>
+<section class="block" style="--bg:#D396FF"><p class="body left rv">Jackson has one of the most developed models of shared community governance in the country. But thanks to this legal tool some refer to as “preemption,” it is being run, in significant part, by people its residents did not choose.</p><h2 class="bay t-36 left rv">Both things are true at once. And the second one is not an accident of history it is the response to the first.</h2></section>
+<section class="capitol"><img src="how-it-happens/images/water/assembly-photo.png" alt="Mississippi’s State Capitol behind bare trees" loading="lazy"><img class="over rv" src="how-it-happens/images/water/assembly-marks.png" alt="" loading="lazy"></section><section class="impact"><div class="impact-t"><h2 class="bay t-impact rv"><span class="ln">The</span><span class="ln">COMmon</span><span class="ln">ImpACT</span></h2><div class="pills over drop"><span class="pill" style="--c:#FFFFFF;--f:#1A1A1A;--r:-6deg">Houston’s school board</span><span class="pill" style="--c:#FFD05F;--f:#1A1A1A;--r:14deg">Jackson’s water and its courts</span><span class="pill" style="--c:#D396FF;--f:#1A1A1A;--r:-3deg">The removal of power from Virginia’s localities</span></div></div>
+  <p class="body rv">And St. Louis, where in 2025 the Missouri legislature seized control of the city’s police department, handed it to a state-appointed board, and required the city to spend a quarter of its general revenue on a department it no longer controls.</p></section>
+<section class="impact-y" style="--bg:#FFD05F"><h2 class="bay t-40 rv"><span class="ln">The last time Missouri did that</span><span class="ln">was 1861, on the eve of the</span><span class="ln">Civil WAR.</span></h2><img class="engr" src="how-it-happens/images/outro/missouri-engraving.png" alt="An engraving of a crowd and horse-drawn wagons in a street" loading="lazy"></section><section class="block center"><p class="count rv">1876</p><h2 class="bay t-40 rv"><span class="ln">Journey back a hundred</span><span class="ln">and Fifty years and</span><span class="ln">watch it all haPpen the</span><span class="ln">first time.</span></h2></section>
+<section class="journey built" style="--bg:#9BE3A4"><span class="notes rv" style="--c:#FFCFEB;--f:#1A1A1A"><span class="pl it"><i>What they built</i></span></span><p class="body left rv">After the Civil War, Black communities across the South did exactly what you just did. They organized. They built schools and hospitals. They elected local officials, passed local rules that made their lives better, cared for each other. In some places they governed outright.</p><img class="rv" src="how-it-happens/images/outro/journey-built.png" alt="" loading="lazy"></section>
+<section class="journey taken"><span class="notes rv" style="--c:#85D590;--f:#1A1A1A"><span class="pl it"><i>What was taken</i></span></span><p class="body left rv">Within a decade, white paramilitary coalitions calling themselves “Redeemers” took back the state legislatures—and used them to abolish local governments altogether. They rewrote state constitutions to eliminate Black-led governance.</p><div class="jt"><img class="rv" src="how-it-happens/images/outro/journey-taken.avif" alt="An old photograph of Black men and women sitting together outdoors" loading="lazy"><span class="notes rv" style="--c:#FFCFEB;--f:#1A1A1A"><span class="pl it"><i>They did not have to beat those communities at the local level.</i></span><span class="pl it"><i>They moved the decision somewhere those communities could not reach.</i></span></span></div>
+  <a class="cta rv" href="history.html">Explore the full 150 years of stolen power</a></section><section class="options again"><h2 class="bay t-44 rv"><span class="ln">Which PROblem do</span><span class="ln">you KNow best?</span></h2><span class="notes center rv" style="--c:#D396FF;--f:#1A1A1A"><span class="pl it"><i>Pick one</i></span></span><div class="pcards"><a class="pcard rv" href="how-it-happens-mobile-home.html" style="--r:-1.6deg">
+      <span class="pcard-t">Something’s wrong with your home</span><img src="how-it-happens/images/intro/card-home.png" alt="" loading="lazy"><span class="pcard-x">The heat doesn’t work in January. There are rats. The rent went up five hundred dollars. There’s no ramp and your mother uses a wheelchair.</span><span class="pcard-go">Start</span></a><a class="pcard rv" href="how-it-happens-mobile-school.html" style="--r:1.2deg">
+      <span class="pcard-t">Something’s wrong at your kid’s school</span><img src="how-it-happens/images/intro/card-school.png" alt="" loading="lazy"><span class="pcard-x">The library closed. The art teacher is gone. Your child comes home saying they’re stupid. AI is writing your kids’ assignments. Nobody will tell you why any of it happened.</span><span class="pcard-go">Start</span></a></div></section>
+</main>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="Site menu">
+  <div class="sheet-top"><a class="brand" href="pcp-home.html">Advancement Project</a><button class="close" id="sheetClose">Close</button></div>
+  <nav aria-label="Main">
+    <a href="how-it-happens.html" aria-current="page" style="--i:0;--c:#FFCFEB"><span>01</span>How It Happens</a>
+    <a href="place-houston.html" style="--i:1;--c:#D396FF"><span>02</span>Places</a>
+    <a href="history.html" style="--i:2;--c:#FFD05F"><span>03</span>Timeline</a>
+    <a href="tracker.html" style="--i:3;--c:#85D590"><span>04</span>Tracker</a>
+    <a href="voices.html" style="--i:4;--c:#ABD1FF"><span>05</span>Voices</a>
+  </nav>
+  <div class="places"><a href="place-houston.html">Houston</a><a href="place-jackson.html">Jackson</a><a href="place-virginia.html">Virginia</a><a href="place-stlouis.html">St. Louis</a></div>
+</div>
+<script>
+(function(){
+  var d=document;d.documentElement.classList.add('js');
+  /* reveal on scroll */
+  var els=[].slice.call(d.querySelectorAll('.rv,.drop,.dots'));
+  d.querySelectorAll('.drop').forEach(function(g){[].forEach.call(g.children,function(c,i){c.style.setProperty('--k',i);});});
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target);}});},{rootMargin:'0px 0px -8% 0px',threshold:.12});
+    els.forEach(function(el){io.observe(el);});
+  }else els.forEach(function(el){el.classList.add('in');});
+  /* scribbles: the studio's 15-frame drawings, played once when the photo comes into view */
+  var still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  function play(img){var n=+img.dataset.n,dir=img.dataset.dir,i=0,frames=[];
+    for(var k=0;k<n;k++){var f=new Image();f.src=dir+'/'+String(k).padStart(2,'0')+'.png';frames.push(f);}
+    if(still){img.src=frames[n-1].src;img.classList.add('on');return;}
+    img.classList.add('on');
+    var t=setInterval(function(){i++;if(i>=n){clearInterval(t);return;}if(frames[i].complete)img.src=frames[i].src;else i--;},75);}
+  if('IntersectionObserver' in window){
+    var so=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){so.unobserve(x.target);play(x.target);}});},{threshold:.35});
+    d.querySelectorAll('.scr').forEach(function(s){so.observe(s);});
+  }else d.querySelectorAll('.scr').forEach(function(s){s.src=s.dataset.dir+'/'+String(+s.dataset.n-1).padStart(2,'0')+'.png';s.classList.add('on');});
+  /* questions: any choice can be tried; choosing shows the answer */
+  d.querySelectorAll('.quiz').forEach(function(q){q.addEventListener('click',function(e){var b=e.target.closest('.opt');if(!b)return;
+    q.querySelectorAll('.opt').forEach(function(o){o.classList.toggle('on',o===b);o.setAttribute('aria-pressed',o===b);});q.classList.add('picked');});});
+  /* menu */
+  var sheet=d.getElementById('sheet'),mb=d.getElementById('menuBtn'),cb=d.getElementById('sheetClose');
+  function set(o){sheet.classList.toggle('open',o);mb.setAttribute('aria-expanded',o);d.body.style.overflow=o?'hidden':'';(o?cb:mb).focus();}
+  mb.addEventListener('click',function(){set(true);});cb.addEventListener('click',function(){set(false);});
+  d.addEventListener('keydown',function(e){if(e.key==='Escape'&&sheet.classList.contains('open'))set(false);});
+})();
+
+</script>
+</body>
+</html>

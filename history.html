@@ -1,541 +1,1212 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>The History — People-Centered Power</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,700;1,9..144,400&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Timeline: 150 years of stolen power | Stolen Power</title>
+<meta name="description" content="From before 1865 to now: the long history of states taking power from Black and brown communities.">
+<link rel="preload" href="fonts/BAYARD-Regular.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-:root{--ink:#141110;--cream:#FDF6E8;--dust:#C9857E;--brick:#D64525;--amber:#F2A33C;--yellow:#FFC845;--green:#4F9B54;--purple:#A66BC2;--blue:#5A93E8;--muted:#9A8F82}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{background:var(--ink);color:var(--cream);font-family:'DM Sans',system-ui,sans-serif;font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased}
-a{color:inherit}
-
-.logo{font-family:'Archivo Black';font-size:13px}.logo a{color:var(--amber);text-decoration:none}
-.btn{font-size:11px;letter-spacing:.1em;text-transform:uppercase;font-weight:700;padding:8px 13px;border:2px solid var(--cream);background:transparent;color:var(--cream);cursor:pointer;border-radius:2px;font-family:inherit}
-.btn:hover,.btn.on{background:var(--yellow);color:var(--ink);border-color:var(--yellow)}
-.tools{display:flex;gap:8px}
-.wrap{max-width:1120px;margin:0 auto;padding:0 26px}
-header.top{padding:120px 0 70px;border-bottom:1px solid #332C27}
-.eyebrow{font-size:11px;letter-spacing:.2em;text-transform:uppercase;font-weight:700;color:var(--amber);margin-bottom:16px}
-h1{font-family:'Archivo Black';font-size:clamp(42px,7.6vw,92px);line-height:.94;letter-spacing:-.025em;margin-bottom:22px}
-.stand{font-family:'Fraunces';font-size:clamp(19px,2vw,26px);line-height:1.38;max-width:52ch;color:#E8DCC8}
-/* era */
-.era{border-bottom:1px solid #332C27;padding:64px 0 46px}
-.sidequote{border-left:6px solid var(--amber);padding:8px 0 8px 20px;margin:0 0 34px;max-width:70ch;font-family:'Fraunces',Georgia,serif;font-style:italic;font-size:clamp(19px,2.1vw,26px);line-height:1.32;color:#F0E6D4}
-.sidequote cite{display:block;margin-top:10px;font-family:'DM Sans';font-style:normal;font-size:12.5px;letter-spacing:.05em;color:var(--dust)}
-@media(max-width:900px){.sidequote{border-left:6px solid var(--amber);padding:8px 0 8px 20px;margin:0 0 34px;max-width:70ch;font-family:'Fraunces',Georgia,serif;font-style:italic;font-size:clamp(19px,2.1vw,26px);line-height:1.32;color:#F0E6D4}}
-.eraintro{font-family:'Fraunces',Georgia,serif;font-size:clamp(17px,1.6vw,20px);line-height:1.5;color:#CFC3AF;max-width:70ch;margin:-18px 0 34px}
-.eraintro strong{color:var(--amber)}
-.era-head{display:flex;align-items:baseline;gap:18px;margin-bottom:34px;flex-wrap:wrap}
-.era-num{font-family:'Archivo Black';font-size:13px;color:var(--ink);background:var(--amber);width:30px;height:30px;display:flex;align-items:center;justify-content:center;border-radius:50%;flex:none}
-.era-name{font-family:'Archivo Black';font-size:clamp(19px,2.5vw,30px);letter-spacing:-.01em;line-height:1.05}
-.era-dates{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--dust);font-weight:700}
-/* entry */
-.tlfigs{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;max-width:66ch;margin:16px 0 14px}
-.tlfigs figure{margin:0}
-.tlfigs img{display:block;width:100%;height:220px;object-fit:cover;object-position:center top;border-radius:2px;background:#251F1B}
-.tlfigs.one{grid-template-columns:1fr;max-width:480px}
-.tlfigs.one img{height:auto;max-height:420px;object-fit:contain;object-position:left top}
-.tlfigs figcaption{font-size:12.5px;line-height:1.4;color:var(--dust);margin-top:6px}
-
-.entry{display:grid;grid-template-columns:132px 1fr;gap:26px;padding:26px 0;border-top:1px solid #251F1B}
-.entry:first-of-type{border-top:0}
-.date{font-family:'Archivo Black';font-size:15px;color:var(--yellow);line-height:1.3;padding-top:3px}
-.entry h3{font-family:'Fraunces';font-weight:700;font-size:clamp(20px,2.2vw,27px);line-height:1.16;margin-bottom:11px}
-.entry p{font-size:17px;color:#DCD0BC;max-width:66ch;margin-bottom:12px}
-.flag{background:#2A2113;border-left:3px solid var(--amber);padding:11px 15px;font-size:14px;color:#D9C89E;margin-top:12px}
-.flag b{color:var(--amber)}
-.prop{border:2px dashed var(--purple);background:rgba(166,107,194,.09);border-radius:4px;padding:20px;margin:22px 0}
-.prop .lbl{font-size:11px;letter-spacing:.15em;text-transform:uppercase;font-weight:700;color:var(--purple);margin-bottom:9px}
-.anchorlink{display:inline-block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;font-weight:700;color:var(--ink);background:var(--dust);padding:4px 9px;border-radius:2px;margin-top:9px;text-decoration:none}
-.pull{font-family:'Fraunces';font-style:italic;font-size:clamp(21px,2.6vw,34px);line-height:1.24;color:var(--yellow);max-width:26ch;margin:0}
-.pullrow{padding:56px 0;border-bottom:1px solid #332C27}
-footer{padding:54px 0 80px;text-align:center;color:var(--muted);font-size:13.5px}
-footer p{max-width:72ch;margin:0 auto}
-.cta{margin-top:26px;display:flex;gap:11px;flex-wrap:wrap;justify-content:center}
-.cta a{font-size:12px;letter-spacing:.09em;text-transform:uppercase;font-weight:700;padding:13px 19px;border:2px solid var(--cream);color:var(--cream);text-decoration:none;border-radius:2px}
-.cta a:hover{background:var(--yellow);color:var(--ink);border-color:var(--yellow)}
-@media(max-width:760px){.entry{grid-template-columns:1fr;gap:8px}.date{font-size:14px}}
-
-.erachips a{display:flex;gap:7px;align-items:baseline}
-.erachips a b{font-family:'Archivo Black',Impact,sans-serif;font-weight:400;font-size:11px;opacity:.55}
-.erachips a.on b{opacity:1}
-.era{scroll-margin-top:145px}
-/* ===== SHARED CHROME (nav + footer) ===== */
-.pcpnav{position:sticky;top:0;z-index:90;background:#17140F;color:#FDF6E8;border-bottom:3px solid #17140F;font-family:'DM Sans',system-ui,sans-serif}
-.cwrap{max-width:1240px;margin:0 auto;padding:0 28px}
-.pcpnav .cwrap{display:flex;align-items:center;justify-content:space-between;height:72px;gap:24px;max-width:1440px}
-.pcplogo{font-family:'Archivo Black',Impact,sans-serif;font-size:15px;letter-spacing:-.01em;text-decoration:none;color:#FDF6E8;white-space:nowrap}
-.pcplogo em{font-style:normal;color:#F2A33C}
-.pcplinks{display:flex;gap:24px;font-size:12px;letter-spacing:.13em;text-transform:uppercase;font-weight:700}
-.pcplinks a{text-decoration:none;opacity:.82;color:#FDF6E8;white-space:nowrap;padding:4px 0;border-bottom:2px solid transparent}
-.pcplinks a:hover{opacity:1;color:#FFC845}
-.pcplinks a.on{opacity:1;color:#F2A33C;border-bottom-color:#F2A33C}
-.pcpcta{background:#D64525;color:#fff;padding:12px 18px;font-size:11px;letter-spacing:.13em;text-transform:uppercase;font-weight:700;text-decoration:none;border-radius:2px;white-space:nowrap}
-.pcpcta:hover{background:#FFC845;color:#17140F}
-@media(max-width:1180px){.pcplogo em{display:none}}
-@media(max-width:1120px){.pcplinks{gap:13px;font-size:11px;letter-spacing:.07em}}
-@media(max-width:860px){.pcpnav .cwrap{height:auto;padding:9px 16px;flex-wrap:wrap;row-gap:8px}
- .pcplinks{order:3;width:100%;gap:16px;overflow-x:auto;-webkit-overflow-scrolling:touch;padding-bottom:3px}}
-
-/* ===== SUBNAV ===== */
-.subnav{position:sticky;z-index:80;background:#F3E8D4;color:#17140F;border-bottom:3px solid #17140F;font-family:'DM Sans',system-ui,sans-serif;top:72px}
-.subnav .cwrap{display:flex;align-items:center;gap:10px;height:60px;overflow-x:auto;-webkit-overflow-scrolling:touch}
-.subnav .slab2{font-size:10px;letter-spacing:.18em;text-transform:uppercase;font-weight:700;opacity:.55;margin-right:6px;white-space:nowrap}
-.snl{display:flex;gap:6px;align-items:center;flex:1}
-.snl a,.snl button{font:inherit;font-size:12px;font-weight:700;letter-spacing:.04em;background:transparent;border:2px solid rgba(23,20,15,.22);color:#17140F;padding:7px 12px;border-radius:2px;cursor:pointer;text-decoration:none;white-space:nowrap}
-.snl a:hover,.snl button:hover{border-color:#17140F;background:#FDF6E8}
-.snl a.on,.snl button.on{background:#17140F;color:#FDF6E8;border-color:#17140F}
-.snr{display:flex;gap:6px;margin-left:auto}
-.snr button,.snr a{font:inherit;font-size:12px;font-weight:700;letter-spacing:.04em;background:transparent;border:2px solid rgba(23,20,15,.22);color:#17140F;padding:7px 12px;border-radius:2px;cursor:pointer;text-decoration:none;white-space:nowrap}
-.snr button:hover,.snr a:hover{border-color:#17140F;background:#FDF6E8}
-.snr button.on{background:#17140F;color:#FDF6E8;border-color:#17140F}
-main section,main .panel{scroll-margin-top:145px}
-@media(max-width:860px){.subnav{top:auto;position:sticky;top:0}.subnav .slab2{display:none}}
-
-/* ===== FOOTER ===== */
-.pcpfoot{background:#17140F;color:#FDF6E8;font-family:'DM Sans',system-ui,sans-serif;font-size:15px;line-height:1.55}
-.fclose{background:#D64525;color:#fff;border-bottom:4px solid #17140F}
-.fclose .cwrap{padding:64px 28px;text-align:center}
-.fclose p{font-family:'Archivo Black',Impact,sans-serif;font-size:clamp(28px,5vw,64px);line-height:1;letter-spacing:-.02em;max-width:20ch;margin:0 auto}
-.fgrid{display:grid;grid-template-columns:repeat(5,1fr);gap:24px;padding:52px 28px;max-width:1240px;margin:0 auto}
-.fgrid h4{font-family:'DM Sans';font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#F2A33C;margin:0 0 11px}
-.fgrid a{display:block;opacity:.8;text-decoration:none;color:#FDF6E8;margin-bottom:7px;font-size:14px}
-.fgrid a:hover{opacity:1;color:#FFC845}
-.fbase{border-top:1px solid rgba(253,246,232,.2)}
-.fbase .cwrap{padding:20px 28px;font-size:12px;opacity:.6;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-@media(max-width:1080px){.fgrid{grid-template-columns:repeat(3,1fr)}}
-@media(max-width:700px){.fgrid{grid-template-columns:1fr 1fr}}
-
-/* ===== relocated from the scrollytell ===== */
-.mv{border-top:4px solid var(--ink);padding:46px 28px;max-width:1240px;margin:0 auto}
-.mv h2{font-family:'Archivo Black',Impact,sans-serif;font-size:clamp(24px,3.4vw,42px);line-height:1.02;letter-spacing:-.02em;margin-bottom:18px;max-width:24ch}
-.mv p{margin-bottom:14px;max-width:70ch}
-.mv .eyebrow{margin-bottom:12px;opacity:.7}
-.mv .banner{border-left:8px solid #D64525;padding:10px 0 10px 20px;font-family:'Fraunces',Georgia,serif;font-size:clamp(20px,2.2vw,27px);line-height:1.3;margin:22px 0}
-.mv .banner p{margin:0;font-family:inherit}
-.mv .statelist{display:grid;gap:10px;margin:20px 0}
-.mv .statelist div{border-left:4px solid rgba(23,20,15,.3);padding-left:14px;font-size:16px}
-.mv .statelist b{font-family:'Archivo Black',Impact,sans-serif;font-weight:400;font-size:13px;letter-spacing:.06em}
-.mv .wall{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:20px 0}
-.mv .wall>div{border:3px solid currentColor;border-radius:3px;padding:20px}
-.mv .wall h3{font-family:'Archivo Black',Impact,sans-serif;font-weight:400;font-size:15px;letter-spacing:.09em;margin-bottom:10px}
-.mv .wall .a{background:rgba(23,20,15,.05)}
-.mv .wall .b{background:rgba(214,69,37,.09)}
-.mv .quote{border-left:6px solid #4F9B54;padding:5px 0 5px 17px;margin:16px 0;font-family:'Fraunces',Georgia,serif;font-size:19px;line-height:1.38}
-.mv .quote cite{display:block;margin-top:8px;font-family:'DM Sans';font-style:normal;font-size:13px;opacity:.7}
-.mv .hl{font-style:normal;background:rgba(255,200,69,.55);padding:0 3px}
-.mv .flag{background:#FFF3D6;border-left:5px solid #F2A33C;color:#6a5320;padding:13px 16px;font-size:14.5px;margin-top:16px}
-.mv .lede{font-family:'Fraunces',Georgia,serif;font-size:clamp(19px,2vw,24px);line-height:1.36}
-@media(max-width:820px){.mv .wall{grid-template-columns:1fr}}
-
-/* ===== BOTTOM SUBNAV (shared) ===== */
-.botnav{position:fixed;left:0;right:0;bottom:0;top:auto;height:auto;z-index:95;background:#17140F;border-top:3px solid #17140F;
-  box-shadow:0 -6px 26px rgba(23,20,15,.22);font-family:'DM Sans',system-ui,sans-serif}
-.botnav .bwrap{display:flex;align-items:stretch;width:100%}
-.bnlab{flex:none;display:flex;align-items:center;padding:0 18px;font-size:9.5px;letter-spacing:.16em;
-  text-transform:uppercase;font-weight:700;color:#F2A33C;border-right:1px solid rgba(253,246,232,.16);white-space:nowrap}
-.bnitems{display:flex;flex:1;min-width:0}
-.bnitems a,.bnitems button{flex:1 1 0;min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;
-  font:inherit;background:transparent;border:none;border-right:1px solid rgba(253,246,232,.16);
-  color:#FDF6E8;padding:12px 6px;cursor:pointer;text-decoration:none;transition:background .14s,color .14s}
-.bnitems a:last-child,.bnitems button:last-child{border-right:none}
-.bnitems .bnum{font-family:'Archivo Black',Impact,sans-serif;font-size:10px;letter-spacing:.04em;color:#F2A33C;line-height:1}
-.bnitems .blab{font-size:11.5px;font-weight:700;letter-spacing:.03em;line-height:1.15;text-align:center;
-  overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:100%}
-.bnitems a:hover,.bnitems button:hover{background:rgba(242,163,60,.16)}
-.bnitems a.on,.bnitems button.on{background:#F2A33C;color:#17140F}
-.bnitems a.on .bnum,.bnitems button.on .bnum{color:#17140F}
-.bntools{flex:none;display:flex;border-left:1px solid rgba(253,246,232,.16)}
-.bntools button,.bntools a{display:flex;align-items:center;font:inherit;font-size:10.5px;font-weight:700;
-  letter-spacing:.1em;text-transform:uppercase;background:transparent;border:none;border-right:1px solid rgba(253,246,232,.16);
-  color:#FDF6E8;padding:0 16px;cursor:pointer;text-decoration:none;white-space:nowrap}
-.bntools button:last-child,.bntools a:last-child{border-right:none}
-.bntools button:hover,.bntools a:hover{background:rgba(242,163,60,.16);color:#F2A33C}
-.bntools button.on{background:#FFC845;color:#17140F}
-body{padding-bottom:66px}
-@media(max-width:900px){
-  .bnlab{display:none}
-  .bnitems .blab{font-size:10px}
-  .bnitems a,.bnitems button{padding:10px 3px}
-  .bntools button,.bntools a{padding:0 10px;font-size:9.5px}
-  body{padding-bottom:60px}
+@font-face{font-family:"VTC Bayard";src:url(fonts/BAYARD-Regular.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"PP Editorial New";src:url(fonts/PPEditorialNew-Ultralight.woff2) format("woff2");font-weight:200;font-style:normal;font-display:swap}
+@font-face{font-family:"PP Editorial New";src:url(fonts/PPEditorialNew-UltralightItalic.woff2) format("woff2");font-weight:200;font-style:italic;font-display:swap}
+/* Layout: one horizontal strip at full viewport height — chapter gate, then its moments on a single axis; fixed nav on top, era track at the bottom. Units are Figma px × --s (viewport height / 1117). */
+:root{
+  --ink:#1A1A1A; --ink-2:#2D2D2D; --paper:#FDF9F9; --white:#FFFFFF;
+  --green:#85D590; --pink:#FFCFEB; --blue:#ABD1FF; --coral:#FF957C; --purple:#D396FF; --yellow:#FFD05F;
+  --bay-b:"VTC Bayard","Anton","Impact",sans-serif;   /* Bayard: UPPERCASE = heavy; Anton fills glyphs Bayard lacks */
+  --bay-l:"VTC Bayard","Bebas Neue","Arial Narrow",sans-serif; /* Bayard: lowercase = light */
+  --serif:"PP Editorial New","Newsreader","Iowan Old Style","Georgia",serif;
+  --sans:"Helvetica Neue",Helvetica,Arial,sans-serif;          /* Helvetica */
+  --s:1px; color-scheme:light;
 }
-@media(max-width:600px){.bnitems .blab{display:none}.bnitems .bnum{font-size:12px}}
+html,body{height:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);overflow:hidden}
+*{box-sizing:border-box}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.bb{font-family:var(--bay-b);font-weight:400}
+.bl{font-family:var(--bay-l);font-weight:400}
+.bay{text-transform:none;line-height:1;letter-spacing:0}
 
-/* nine eras must all fit — no horizontal scrolling */
-.erabar a{padding:11px 2px}
-.erabar .blab{font-size:11px;letter-spacing:0}
-@media(max-width:1240px){.erabar .blab{font-size:9.5px}}
-@media(max-width:1040px){.erabar .blab{display:none}.erabar .bnum{font-size:13px}}
+.app{position:fixed;inset:0;display:block}
+.scroller{position:absolute;inset:0;overflow-x:auto;overflow-y:hidden;scrollbar-width:none}
+.scroller::-webkit-scrollbar{display:none}
+.track{display:flex;height:100%;width:max-content}
+.track>section{position:relative;flex:0 0 auto;height:100%;overflow:hidden}
 
-/* ===== TIMELINE: light bottom subnav ===== */
-.botnav{background:#FDF6E8;border-top:3px solid #17140F;box-shadow:0 -8px 26px rgba(23,20,15,.34)}
-.bnlab{color:#A8401F;border-right-color:rgba(23,20,15,.20)}
-.bnitems a,.bnitems button{color:#17140F;border-right-color:rgba(23,20,15,.20)}
-.bnitems .bnum{color:#B3401F}
-.bnitems a:hover,.bnitems button:hover{background:rgba(242,163,60,.30)}
-.bnitems a.on,.bnitems button.on{background:#17140F;color:#FDF6E8}
-.bnitems a.on .bnum,.bnitems button.on .bnum{color:#F2A33C}
-.bntools{border-left-color:rgba(23,20,15,.20)}
-.bntools button,.bntools a{color:#17140F;border-right-color:rgba(23,20,15,.20)}
-.bntools button:hover,.bntools a:hover{background:rgba(242,163,60,.30);color:#17140F}
-.bntools button.on{background:#17140F;color:#FFC845}
+/* top nav */
+.topnav{position:absolute;inset:0 0 auto 0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;
+  padding:calc(18*var(--s)) max(20px,env(safe-area-inset-right,0px)) 0 max(20px,env(safe-area-inset-left,0px));pointer-events:none}
+.topnav>*{pointer-events:auto}
+.brand{display:flex;gap:28px;font-size:max(13px,calc(17.25*var(--s)));line-height:1.42;white-space:nowrap}
+.menu{width:72px;height:34px;border-radius:20px;background:var(--ink);display:grid;place-items:center}
+.menu i{display:block;width:30px;height:2px;background:var(--paper);box-shadow:0 -6px 0 var(--paper),0 6px 0 var(--paper)}
+.cta-top{background:var(--ink);color:var(--paper);text-decoration:none;padding:13px 30px;font-size:max(13px,calc(17*var(--s)));white-space:nowrap}
+.cta-top:hover{background:var(--ink-2)}
+
+/* chapter gate */
+.panel{width:calc(1085*var(--s));background:var(--bg);color:var(--fg)}
+/* chapter start divider — 2px, same weight as the axis, stems and dot borders */
+.panel::before{content:"";position:absolute;left:0;top:0;bottom:0;width:2px;background:var(--ink);z-index:3;pointer-events:none}
+.panel .num{will-change:translate;position:absolute;left:calc(-116*var(--s));top:calc(-89*var(--s));font-family:var(--bay-l);font-size:calc(700*var(--s));line-height:.7;letter-spacing:-.04em;color:var(--nc,var(--ac));pointer-events:none;user-select:none}
+/* chapter head (Figma 516:1464): title block centred at y 633.5, x 151; sticker slapped over lines 1–2; intro right-aligned to the title, beside a short last line or just below it */
+.panel .head{position:absolute;left:calc(151*var(--s));top:calc(633.5*var(--s));transform:translateY(-50%);width:max-content;--k:calc(var(--ts)/150)}
+.panel .ln{display:block;width:max-content;white-space:nowrap}
+.sticker{position:absolute;z-index:2;left:calc(66*var(--k)*var(--s));top:calc(79*var(--k)*var(--s));padding:calc(16.8*var(--s)) calc(33.6*var(--s));border-radius:calc(73*var(--s));background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='1.6' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='120' height='120' filter='url(%23n)' opacity='.11'/%3E%3C/svg%3E"),var(--ac);box-shadow:1px 1px 2px rgba(0,0,0,.25);transform:rotate(-3.53deg);font-family:var(--serif);font-style:italic;font-weight:200;font-size:calc(30*var(--s));line-height:calc(36*var(--s));letter-spacing:-.03em;color:#1e1e1e;white-space:nowrap}
+.tag{display:inline-block;font-family:var(--serif);font-style:italic;font-weight:200;font-size:max(13px,calc(20*var(--s)));line-height:1.4;letter-spacing:-.01em;padding:0 calc(10*var(--s));background:var(--ac);color:var(--ink);white-space:nowrap}
+.panel h2{margin:0;line-height:.7;letter-spacing:-.04em;font-size:calc(var(--ts)*var(--s))}
+.panel .intro{position:absolute;right:0;top:calc(100% - 48*var(--s));width:calc(360*var(--s));margin:0;font-family:var(--serif);font-weight:200;font-size:max(13px,calc(20*var(--s)));line-height:1.3;letter-spacing:-.01em}
+.panel .head.below .intro{top:calc(100% + 32*var(--s))}
+.panel .quote{top:auto;bottom:calc(var(--qb)*var(--s))}
+/* draggable stickers: date sticker + quote card can be picked up and moved */
+.panel .sticker,.panel .quote{translate:var(--dx,0px) var(--dy,0px);cursor:grab;user-select:none;-webkit-user-select:none;touch-action:none}
+.panel .sticker.dragging,.panel .quote.dragging{cursor:grabbing;scale:1.04;rotate:var(--tilt,0deg);transition:scale .18s ease-out,rotate .18s ease-out,box-shadow .18s ease-out;box-shadow:4px 10px 22px rgba(0,0,0,.28)}
+.panel .sticker.dropped,.panel .quote.dropped{transition:scale .35s cubic-bezier(.34,1.56,.64,1),rotate .35s cubic-bezier(.34,1.56,.64,1),box-shadow .3s ease-out}
+
+/* chapter opening reveal: title → date sticker slaps on → intro (numeral is handled by parallax instead); quote card drops in like a pasted note */
+.panel.pre .sticker,.panel.pre h2,.panel.pre .intro,.panel.pre .quote{opacity:0}
+.panel.pre .sticker{scale:1.3}
+.panel.pre h2{translate:0 calc(48*var(--s))}
+.panel.pre .intro{translate:0 calc(20*var(--s))}
+.panel.pre .quote{translate:0 calc(36*var(--s));rotate:-3deg}
+.panel.revealing .sticker{transition:opacity .2s ease-out .5s,scale .45s cubic-bezier(.34,1.56,.64,1) .5s}
+.panel.revealing h2{transition:opacity .5s ease-out .28s,translate .7s cubic-bezier(.22,.61,.36,1) .28s}
+.panel.revealing .intro{transition:opacity .5s ease-out .5s,translate .6s cubic-bezier(.22,.61,.36,1) .5s}
+.panel.revealing .quote{transition:opacity .45s ease-out .4s,translate .65s cubic-bezier(.34,1.3,.64,1) .4s,rotate .65s cubic-bezier(.34,1.3,.64,1) .4s}
+@media (prefers-reduced-motion:reduce){.panel.pre *{opacity:1!important;translate:none!important;rotate:none!important;scale:none!important}}
+
+.quote{position:absolute;left:calc(269*var(--s));top:calc(367*var(--s));width:calc(616*var(--s));padding:calc(44*var(--s)) calc(48*var(--s)) calc(30*var(--s));
+  background:var(--paper);color:var(--ink);transform:rotate(-1deg);box-shadow:1px 1px 3px rgba(0,0,0,.25);text-align:center;margin:0}
+.quote blockquote{margin:0;font-family:var(--serif);font-style:italic;font-weight:200;font-size:max(15px,calc(32*var(--s)));line-height:1.2;letter-spacing:-.01em}
+.quote figcaption{margin-top:calc(12*var(--s));font-size:max(11px,calc(13*var(--s)));line-height:1.4}
+.quote .marks{position:absolute;left:calc(-14*var(--s));top:calc(-70*var(--s));font-family:var(--serif);font-weight:300;font-style:italic;font-size:calc(160*var(--s));line-height:1;color:var(--ink);
+  -webkit-text-stroke:calc(14*var(--s)) var(--qm,var(--ac));paint-order:stroke fill;pointer-events:none}
+
+/* moments zone */
+.zone{background:var(--paper)}
+.zone .band{position:absolute;left:0;right:0;top:calc(554*var(--s));height:calc(12*var(--s));background:var(--band)}
+.zone .axis{position:absolute;left:0;right:0;top:calc(559*var(--s));height:2px;background:var(--ink)}
+.zone .start{position:absolute;left:calc(40*var(--s));top:calc(582*var(--s));font-size:calc(80*var(--s));line-height:.92;letter-spacing:-.04em}
+
+.ev{position:absolute;width:calc(320*var(--s));text-align:left;display:block;--line:1px;--ez:cubic-bezier(.22,.61,.36,1);--dur:.32s}
+.ev.top{bottom:calc(557*var(--s))}
+.ev.bottom{top:calc(560*var(--s))}
+.ev .card{position:relative;padding-left:calc(14*var(--s))}
+/* stem: dashed 1px always there; solid 2px fades in on top — no border-width change, so no layout shift */
+.ev .card::before,.ev .card::after{content:"";position:absolute;top:0;bottom:0;left:0;pointer-events:none}
+.ev .card::before{width:2px;left:-.5px;background:repeating-linear-gradient(to bottom,var(--ink) 0 3px,transparent 3px 6px)}
+.ev .card::after{width:2px;left:-.5px;background:var(--ink);opacity:0;transition:opacity var(--dur) var(--ez)}
+.ev.top .card{padding-top:calc(16*var(--s));padding-bottom:calc(64*var(--s))}
+.ev.bottom .card{padding-top:calc(64*var(--s));padding-bottom:calc(16*var(--s))}
+.ev .inner{display:flex;flex-direction:column;align-items:flex-start;gap:calc(14*var(--s));transition:transform var(--dur) var(--ez);will-change:transform;backface-visibility:hidden;transform:translate3d(0,0,0)}
+.print{width:calc(178*var(--s));height:calc(138*var(--s));padding:calc(5*var(--s));background:var(--white);box-shadow:0 0 0 rgba(0,0,0,0);transition:transform var(--dur) var(--ez),box-shadow var(--dur) var(--ez);will-change:transform;backface-visibility:hidden;transform:rotate(0) translateZ(0);outline:1px solid transparent}
+.print img{display:block;width:100%;height:100%;object-fit:cover}
+.ev .tag{font-style:normal;background:var(--evc);transition:background-color var(--dur) var(--ez),color var(--dur) var(--ez)}
+.ev h3{margin:0;font-size:calc(62*var(--s));line-height:.78;letter-spacing:-.025em;color:var(--ink);overflow-wrap:break-word;max-width:100%}
+.ev .dot{position:absolute;left:calc(-11*var(--s) + .5px);width:calc(22*var(--s));height:calc(22*var(--s));border-radius:50%;display:grid;place-items:center;z-index:2;isolation:isolate}
+/* coloured ring grows on hover (22→30); the centre keeps its size */
+.ev .dot::before{content:"";position:absolute;inset:0;border-radius:50%;background:var(--evc);z-index:-1;transition:transform var(--dur) var(--ez);will-change:transform;backface-visibility:hidden}
+.ev .dot::after{content:"";width:calc(14*var(--s));height:calc(14*var(--s));border-radius:50%;background:var(--paper);box-shadow:inset 0 0 0 2px var(--ink);transition:background-color var(--dur) var(--ez)}
+.ev.top .dot{bottom:calc(-11*var(--s))}
+.ev.bottom .dot{top:calc(-11*var(--s))}
+.ev:hover .card::after,.ev:focus-visible .card::after{opacity:1}
+.ev.top:hover .inner,.ev.top:focus-visible .inner{transform:translate3d(0,calc(-16*var(--s)),0)}
+.ev.bottom:hover .inner,.ev.bottom:focus-visible .inner{transform:translate3d(0,calc(16*var(--s)),0)}
+.ev:hover .tag,.ev:focus-visible .tag{background:var(--ink);color:var(--evc)}
+.ev:hover .dot::before,.ev:focus-visible .dot::before{transform:scale(1.3636)}
+.ev:hover .dot::after,.ev:focus-visible .dot::after{background:var(--ink)}
+.ev:hover .print,.ev:focus-visible .print{transform:rotate(-2deg) translateZ(0);box-shadow:2px 6px 12px rgba(0,0,0,.25)}
+.ev:focus-visible{outline:none}
+/* scroll reveal (Obama Oral History–style): dot pops on the axis → stem draws out from the axis → card rises in from the axis side */
+.ev .card::before,.ev .card::after{transform-origin:50% 100%}
+.ev.bottom .card::before,.ev.bottom .card::after{transform-origin:50% 0}
+.ev.pre .card::before,.ev.pre .card::after{transform:scaleY(0)}
+.ev.pre .dot{transform:scale(0)}
+.ev.pre .inner{opacity:0}
+.ev.top.pre .inner{transform:translate3d(0,calc(28*var(--s)),0)}
+.ev.bottom.pre .inner{transform:translate3d(0,calc(-28*var(--s)),0)}
+.ev.revealing .dot{transition:transform .35s cubic-bezier(.34,1.56,.64,1)}
+.ev.revealing .card::before{transition:transform .45s cubic-bezier(.65,0,.35,1) .05s}
+.ev.revealing .inner{transition:opacity .4s ease-out .2s,transform .55s cubic-bezier(.22,.61,.36,1) .18s}
+@media (prefers-reduced-motion:reduce){.ev.pre .card::before,.ev.pre .card::after,.ev.pre .dot,.ev.pre .inner{transform:none;opacity:1}}
+
+
+/* outro */
+.outro{width:calc(1728*var(--s));background:var(--ink);color:var(--paper)}
+.outro .hl{position:absolute;left:calc(96*var(--s));top:calc(150*var(--s));display:flex;flex-direction:column;align-items:flex-start}
+.outro .hl span{background:var(--yellow);color:var(--ink);padding:0 calc(12*var(--s)) calc(2*var(--s));font-family:var(--serif);font-style:italic;font-weight:200;font-size:max(15px,calc(32*var(--s)));line-height:1.2;letter-spacing:-.01em}
+.outro .src{position:absolute;left:calc(108*var(--s));top:calc(330*var(--s));font-size:max(11px,calc(13*var(--s)));line-height:1.4}
+.outro .closing{position:absolute;left:calc(96*var(--s));top:calc(520*var(--s));width:calc(760*var(--s));display:flex;flex-direction:column;gap:calc(24*var(--s))}
+.outro .closing h2{margin:0;font-size:calc(64*var(--s));line-height:.92;letter-spacing:0}
+.outro .closing p{margin:0;max-width:calc(640*var(--s));font-size:max(13px,calc(19*var(--s)));line-height:1.5}
+.outro .closing .it{font-family:var(--serif);font-style:italic;font-weight:200;font-size:max(15px,calc(32*var(--s)));line-height:1.2;letter-spacing:-.01em}
+.outro .big{position:absolute;left:calc(960*var(--s));top:calc(140*var(--s));width:calc(700*var(--s));margin:0;font-size:calc(168*var(--s));line-height:.88;letter-spacing:0;color:var(--yellow)}
+.outro .act{position:absolute;left:calc(960*var(--s));top:calc(800*var(--s));display:flex;flex-direction:column;align-items:flex-start;gap:calc(26*var(--s))}
+.btn-y{display:inline-flex;align-items:center;gap:14px;background:var(--yellow);color:var(--ink);text-decoration:none;border-radius:40px;padding:calc(16*var(--s)) calc(28*var(--s));font-family:var(--bay-b);font-size:max(15px,calc(26*var(--s)));line-height:1;letter-spacing:.02em;text-transform:uppercase}
+.btn-y:hover{background:#ffdc85}
+.lbl{font-size:max(10px,calc(12*var(--s)));line-height:1.2;letter-spacing:.08em;text-transform:uppercase;font-weight:700;opacity:.6}
+.places{display:flex;flex-wrap:wrap;gap:10px}
+.places a{border:1.5px solid var(--paper);border-radius:40px;padding:calc(9*var(--s)) calc(18*var(--s));text-decoration:none;font-family:var(--bay-b);text-transform:uppercase;font-size:max(13px,calc(26*var(--s)));line-height:1;letter-spacing:.02em}
+.places a:hover{background:var(--paper);color:var(--ink)}
+
+/* era navigator — floating pill (Figma: Era Nav) */
+.eranav{position:absolute;left:max(24px,calc(24px + env(safe-area-inset-left,0px)));bottom:calc(24px + env(safe-area-inset-bottom,0px));z-index:20;display:flex;align-items:center;gap:21px;
+  height:69px;padding:7px 42px 7px 32px;background:var(--paper);border:1.5px solid #000;border-radius:100px;max-width:calc(100vw - 48px)}
+.eranav .jt,.ename{font-family:var(--serif);font-weight:200;font-size:20px;line-height:1.4;letter-spacing:-.02em;white-space:nowrap}
+.ename{--ez:cubic-bezier(.65,0,.35,1);font-style:italic;position:relative;display:block;flex:0 0 auto;height:28px;width:0;margin-left:-25px;opacity:0;overflow:hidden;
+  transition:width .55s var(--ez),margin-left .55s var(--ez),opacity .3s ease}
+.ename.show{margin-left:-4px;opacity:1}
+.ename .inner{position:absolute;left:4px;top:0;height:28px;display:flex;gap:2px;white-space:nowrap}
+.ename .enum{position:relative;display:block;height:28px;overflow:hidden;flex:0 0 auto;transition:width .45s var(--ez)}
+.ename .enum .d{position:absolute;left:0;top:0;transition:transform .45s var(--ez),opacity .35s ease}
+.ename .etxt{display:block;will-change:opacity,transform,filter}
+.ename .etxt.go-out{transition:opacity .12s ease-in,transform .12s ease-in}
+.ename .etxt.go-in{transition:opacity .28s ease-out,transform .28s ease-out,filter .28s ease-out}
+.ename .meas{position:absolute;visibility:hidden;left:0;top:0}
+.ename .enum,.ename .dash{display:none}
+@media (prefers-reduced-motion:reduce){.ename,.ename *{transition:none!important}}
+.etrack{position:relative;flex:0 0 auto;width:448px;height:52px}
+.segs{position:absolute;left:0;top:22px;height:10px;display:flex;gap:2px}
+.seg{position:relative;width:48px;height:10px;flex:0 0 auto}
+.seg::before{content:"";position:absolute;left:0;right:0;top:3px;height:4px;background:var(--c);transition:top .2s ease-out,height .2s ease-out}
+.seg.on::before,.seg:hover::before{top:0;height:10px}
+.seg::after{content:"";position:absolute;inset:-14px 0}
+.playhead{position:absolute;top:18px;left:0;width:3px;height:18px;background:var(--ink);pointer-events:none;transition:left .12s linear}
+
+/* drawer */
+.scrim{position:fixed;inset:0;z-index:30;background:rgba(26,26,26,.5);opacity:0;pointer-events:none;transition:opacity .25s ease-out}
+.drawer{position:fixed;top:0;right:0;bottom:0;z-index:31;width:max(400px,calc(572*var(--s)));max-width:100vw;background:var(--dbg);color:var(--dfg);
+  transform:translateX(102%);visibility:hidden;transition:transform .32s cubic-bezier(.2,.7,.2,1),visibility 0s linear .32s;display:flex;flex-direction:column;box-shadow:-10px 0 40px rgba(0,0,0,.18)}
+.is-open .scrim{opacity:1;pointer-events:auto}
+.is-open .drawer{transform:none;visibility:visible;transition:transform .32s cubic-bezier(.2,.7,.2,1),visibility 0s,background-color .4s ease,color .4s ease}
+/* moving between events in the open overview: old content slides out against the direction, new content slides in, staggered */
+.dbody.d-out>*{opacity:0;transform:translateX(calc(var(--dir,1)*-24px));transition:opacity .16s ease-in,transform .16s ease-in}
+.dbody.d-pre>*{opacity:0;transform:translateX(calc(var(--dir,1)*40px));transition:none}
+.dbody.d-pre .dimg .pr{transform:rotate(-6deg) translateY(12px);transition:none}
+.dbody.d-in>*{transition:opacity .35s ease-out,transform .5s cubic-bezier(.22,.61,.36,1)}
+.dbody.d-in>:nth-child(2){transition-delay:.06s}
+.dbody.d-in>:nth-child(3){transition-delay:.12s}
+.dbody.d-in .dimg .pr{transition:transform .6s cubic-bezier(.34,1.4,.64,1) .18s}
+.dnav .t,.dnav .meta{transition:opacity .2s ease}
+.dnav.d-swap .t,.dnav.d-swap .meta{opacity:0;transition:opacity .12s ease-in}
+/* opening the overview: while the panel slides in, its content rises in, staggered; prev/next bar slides up */
+.dbody.d-opre>*{opacity:0;transform:translateY(28px);transition:none}
+.dbody.d-opre .dimg .pr{transform:rotate(-6deg) translateY(12px);transition:none}
+.dbody.d-open>*{transition:opacity .4s ease-out .14s,transform .6s cubic-bezier(.22,.61,.36,1) .14s}
+.dbody.d-open>:nth-child(2){transition-delay:.22s}
+.dbody.d-open>:nth-child(3){transition-delay:.3s}
+.dbody.d-open .dimg .pr{transition:transform .7s cubic-bezier(.34,1.4,.64,1) .38s}
+.dnav.d-opre button{translate:0 100%;transition:none}
+.dnav.d-open button{transition:background-color .2s,translate .5s cubic-bezier(.22,.61,.36,1) .24s}
+.dnav.d-open button+button{transition-delay:0s,.3s}
+.dclose-pre .close{opacity:0;scale:.6}
+.dclose-in .close{transition:opacity .3s ease-out .3s,scale .45s cubic-bezier(.34,1.56,.64,1) .3s}
+
+.dbody{flex:1 1 auto;overflow-y:auto;overflow-x:hidden;padding:calc(68*var(--s)) max(24px,calc(58*var(--s))) 32px;display:flex;flex-direction:column;gap:calc(32*var(--s))}
+.ddate{font-family:var(--serif);font-weight:200;font-size:max(15px,calc(20*var(--s)));line-height:1.4;letter-spacing:-.01em}
+.dbody h2{margin:calc(18*var(--s)) 0 0;font-size:calc(var(--dts)*var(--s));line-height:.7;letter-spacing:-.035em;padding-right:calc(40*var(--s))}
+.dtext{margin:0;font-size:max(14px,calc(16*var(--s)));line-height:1.5;max-width:62ch}
+.dimg{position:relative;align-self:center;width:min(100%,calc(429*var(--s)));margin:calc(8*var(--s)) 0 0;padding-bottom:calc(56*var(--s))}
+.dimg .back{position:absolute;left:6%;right:0;top:28%;bottom:0;background:var(--dac)}
+.dimg .back figcaption{position:absolute;left:calc(18*var(--s));bottom:calc(14*var(--s));right:calc(18*var(--s));font-size:max(11px,calc(13*var(--s)));line-height:1.47;color:var(--ink)}
+.dimg .pr{position:relative;background:var(--white);padding:calc(12*var(--s));transform:rotate(-2deg);box-shadow:1px 2px 6px rgba(0,0,0,.25)}
+.dimg .pr img{display:block;width:100%;aspect-ratio:393/300;object-fit:cover}
+.close{position:absolute;top:calc(24*var(--s) + env(safe-area-inset-top,0px));right:max(24px,calc(27*var(--s)));width:55px;height:55px;border-radius:50%;background:var(--paper);display:grid;place-items:center;color:var(--ink);box-shadow:0 0 0 1.5px var(--ink)}
+.close:hover{background:var(--white)}
+.dnav{flex:0 0 auto;display:grid;grid-template-columns:1fr 1fr;gap:0;border-top:1px solid var(--dline,transparent);background:var(--dbg);padding-bottom:env(safe-area-inset-bottom,0px)}
+.dnav button{background:var(--ink);color:var(--paper);min-height:96px;padding:18px 20px;display:flex;flex-direction:column;justify-content:center;gap:6px;text-align:left;transition:background-color .2s}
+.dnav button:hover{background:var(--ink-2)}
+.dnav .nx{text-align:right;align-items:flex-end}
+.dnav .meta{display:flex;align-items:center;gap:8px;font-family:var(--serif);font-weight:200;font-size:17px;line-height:normal;letter-spacing:.01em;color:var(--nc)}
+.dnav .arr{width:16px;height:16px;border-radius:50%;background:var(--nc);display:grid;place-items:center}
+.dnav .arr svg{width:9px;height:8px}
+.dnav .t{font-size:26px;line-height:1;letter-spacing:0;text-transform:uppercase}
+.dnav button[hidden]{display:none}
+.dnav.single{grid-template-columns:1fr}
+
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* phones: vertical reading order */
+@media (max-width:900px){
+  :root{--s:.5px}
+  body{overflow-x:hidden;overflow-y:auto}
+  .ev .inner{min-width:0}
+  .app{position:static}
+  .scroller{position:static;overflow:visible}
+  .track{display:block;width:auto;height:auto}
+  .track>section{height:auto;overflow:hidden;width:auto}
+  .topnav{position:sticky;top:0;background:var(--paper);padding:12px max(16px,env(safe-area-inset-right,0px)) 12px max(16px,env(safe-area-inset-left,0px));border-bottom:1px solid var(--ink)}
+  body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:25;background:var(--paper)}
+  .brand span+span,.menu{display:none}
+  .cta-top{padding:9px 14px}
+  .panel{min-height:auto;padding:150px max(16px,env(safe-area-inset-right,0px)) 40px max(16px,env(safe-area-inset-left,0px));display:flex;flex-direction:column;gap:24px}
+  .panel .num{font-size:300px;left:-20px;top:-60px}
+  .panel .head{position:relative;left:auto;top:auto;transform:none;width:auto;margin-top:80px;display:flex;flex-direction:column;align-items:flex-start;gap:20px}
+  .panel .ln{width:auto;white-space:normal}
+  .sticker{position:relative;left:auto;top:auto;order:-1;font-size:20px;line-height:26px;padding:8px 18px;border-radius:40px}
+  .panel h2{font-size:calc(var(--ts)*.34px)}
+  .panel .intro,.panel .head.below .intro{position:static;width:auto;font-size:18px}
+  .panel .quote{bottom:auto}
+  .panel .sticker,.panel .quote{translate:none;cursor:auto;touch-action:auto;user-select:auto}
+  .quote{position:relative;left:auto;top:auto;width:auto;margin:30px 0 0;padding:30px 22px 20px}
+  .quote .marks{font-size:110px;top:-52px;-webkit-text-stroke:9px var(--qm,var(--ac))}
+  .zone{width:auto!important;padding:24px max(16px,env(safe-area-inset-right,0px)) 32px max(16px,env(safe-area-inset-left,0px))}
+  .zone .band{left:max(16px,env(safe-area-inset-left,0px));right:auto;top:0;bottom:0;width:8px;height:auto}
+  .zone .axis{left:calc(max(16px,env(safe-area-inset-left,0px)) + 3px);right:auto;top:0;bottom:0;width:2px;height:auto}
+  .zone .start{position:relative;left:auto;top:auto;padding-left:28px;font-size:44px;display:block;margin-bottom:12px}
+  .ev,.ev.top,.ev.bottom{position:relative;left:auto!important;top:auto;bottom:auto;width:auto;margin:0 0 18px 0;padding-left:28px}
+  .ev .card,.ev.top .card,.ev.bottom .card{border-left:0;padding:0}
+  .ev .card::before,.ev .card::after{display:none}
+  .ev .dot,.ev.top .dot,.ev.bottom .dot{left:-24px;top:4px;bottom:auto;width:16px;height:16px}
+  .ev .dot::after{width:10px;height:10px}
+  .ev h3{font-size:32px}
+  .print{width:178px;height:138px;padding:5px}
+  .ev.top:hover .inner,.ev.bottom:hover .inner{transform:none}
+  .outro{padding:40px max(16px,env(safe-area-inset-right,0px)) 120px max(16px,env(safe-area-inset-left,0px));display:flex;flex-direction:column;gap:28px}
+  .outro .hl,.outro .src,.outro .closing,.outro .big,.outro .act{position:static;width:auto}
+  .outro .big{font-size:64px;order:-1}
+  .outro .closing h2{font-size:34px}
+  .eranav{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(12px + env(safe-area-inset-bottom,0px));padding:7px 18px;gap:0;height:56px}
+  .eranav .jt,.ename{display:none}
+  .etrack{width:min(448px,calc(100vw - 72px));height:40px}
+  .segs{top:15px;width:100%}
+  .seg{flex:1 1 0;width:auto}
+  .playhead{display:none}
+  .drawer{width:100vw}
+  .dbody h2{font-size:calc(var(--dts)*.42px)}
+}
+
+/* ===================== LAB EXPERIMENTS ===================== */
+
+/* 4 · paper documents in the overview */
+.doc{position:relative;margin:calc(4*var(--s)) 0 0;align-self:stretch;background:var(--paper);color:var(--ink);
+  padding:calc(30*var(--s)) calc(30*var(--s)) calc(24*var(--s));rotate:.8deg;box-shadow:1px 2px 6px rgba(0,0,0,.22);
+  background-image:repeating-linear-gradient(0deg,transparent 0 calc(27*var(--s) - 1px),rgba(26,26,26,.06) calc(27*var(--s) - 1px) calc(27*var(--s)));
+  font-family:"Courier Prime","Courier New",monospace}
+.doc[hidden]{display:none}
+.doc::before{content:"";position:absolute;top:calc(-14*var(--s));left:50%;width:calc(110*var(--s));height:calc(30*var(--s));translate:-50% 0;rotate:-3deg;background:rgba(253,249,249,.7);box-shadow:0 1px 2px rgba(0,0,0,.15)}
+.doc .court{font-size:max(11px,calc(12*var(--s)));letter-spacing:.14em;text-transform:uppercase;text-align:center;line-height:1.4}
+.doc .cite{font-size:max(11px,calc(12*var(--s)));font-style:italic;text-align:center;margin-top:calc(4*var(--s));line-height:1.4}
+.doc .by{font-size:max(11px,calc(12*var(--s)));text-align:center;margin:calc(12*var(--s)) 0 calc(14*var(--s));padding-bottom:calc(12*var(--s));border-bottom:1px solid rgba(26,26,26,.35);line-height:1.4}
+.doc p{margin:0;font-size:max(13px,calc(15*var(--s)));line-height:calc(27*var(--s))}
+.doc mark{color:inherit;background:linear-gradient(rgba(255,208,95,.85),rgba(255,208,95,.85)) no-repeat 0 60%/0% 78%;-webkit-box-decoration-break:clone;box-decoration-break:clone;padding:0 .1em;transition:background-size 1s cubic-bezier(.65,0,.35,1) .55s}
+.doc.lit mark{background-size:100% 78%}
+.doc .xc{margin-top:calc(14*var(--s));font-size:max(10px,calc(11*var(--s)));letter-spacing:.12em;text-transform:uppercase;opacity:.6}
+.dbody.d-open>:nth-child(4){transition-delay:.38s}
+.dbody.d-in>:nth-child(4){transition-delay:.18s}
+
+
+
+@media (max-width:900px){.doc{rotate:0deg}}
+@media (prefers-reduced-motion:reduce){.doc mark{transition:none}}
+
+/* ---------- R2 · era list from the Era Nav label */
+.ename{cursor:pointer;border-radius:6px}
+/* underline draws in from the left on hover, and leaves off to the right */
+.ename .etxt{position:relative}
+.ename .etxt::after{content:"";position:absolute;left:0;right:0;bottom:3px;height:1px;background:currentColor;transform:scaleX(0);transform-origin:100% 50%;transition:transform .4s cubic-bezier(.65,0,.35,1)}
+.ename:hover .etxt::after,.ename[aria-expanded="true"] .etxt::after,.ename:focus-visible .etxt::after{transform:scaleX(1);transform-origin:0 50%}
+@media (prefers-reduced-motion:reduce){.ename .etxt::after{transition:none}}
+.ename:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.eramenu{position:absolute;right:0;bottom:calc(100% + 12px);min-width:340px;margin:0;padding:10px;list-style:none;background:var(--paper);border:1.5px solid #000;border-radius:22px;
+  box-shadow:0 14px 34px rgba(0,0,0,.18);transform-origin:90% 100%;opacity:0;scale:.96;translate:0 8px;pointer-events:none;transition:opacity .18s ease,scale .22s cubic-bezier(.34,1.56,.64,1),translate .22s ease}
+.eramenu.on{opacity:1;scale:1;translate:0 0;pointer-events:auto}
+.eramenu button{display:flex;align-items:center;gap:12px;width:100%;padding:9px 12px;border:0;border-radius:12px;background:none;text-align:left;cursor:pointer;color:var(--ink);
+  font-family:var(--serif);font-weight:200;font-size:19px;line-height:1.2;letter-spacing:-.02em}
+.eramenu button .n{font-style:normal;width:22px;opacity:.55}
+.eramenu button .c{flex:0 0 auto;width:22px;height:6px;background:var(--c)}
+.eramenu button:hover,.eramenu button:focus-visible{background:rgba(26,26,26,.07);outline:none}
+.eramenu button[aria-current="true"]{font-style:italic}
+.eramenu button[aria-current="true"] .c{height:12px}
+/* ---------- R2 · keyboard cheat sheet */
+.keys{position:fixed;right:24px;bottom:110px;z-index:40;width:360px;padding:18px 20px;background:var(--ink);color:var(--paper);border-radius:18px;font-size:14px;line-height:1.5;
+  opacity:0;translate:0 10px;pointer-events:none;transition:opacity .2s,translate .25s}
+.keys.on{opacity:1;translate:0 0;pointer-events:auto}
+.keys h4{margin:0 0 10px;font-family:var(--serif);font-style:italic;font-weight:200;font-size:20px}
+.keys dl{display:grid;grid-template-columns:118px 1fr;gap:8px 14px;margin:0;align-items:center}
+.keys dd{margin:0}
+.keys dt{white-space:nowrap}
+.keys kbd{display:inline-block;min-width:20px;padding:1px 6px;border:1px solid rgba(253,249,249,.45);border-radius:5px;font-family:var(--sans);font-size:12px;text-align:center}
+.keyhint{position:fixed;right:24px;bottom:104px;z-index:21;font-size:12px;color:var(--ink);opacity:.55;pointer-events:none;transition:opacity .4s}
+.keyhint kbd{display:inline-block;padding:0 5px;border:1px solid currentColor;border-radius:4px;font-family:var(--sans)}
+.keyhint.gone{opacity:0}
+/* ---------- R2 · progress payoff at the end */
+.outro .hl span{background-image:linear-gradient(var(--yellow),var(--yellow));background-repeat:no-repeat;background-color:transparent!important;background-size:100% 100%}
+.outro.pre-pay .hl span{background-size:0% 100%;color:transparent}
+.outro.pay .hl span{transition:background-size .7s cubic-bezier(.65,0,.35,1),color .3s ease .45s}
+.outro.pay .hl span:nth-child(2){transition-delay:.25s,.7s}
+.outro.pay .hl span:nth-child(3){transition-delay:.5s,.95s}
+.outro.pay .hl span:nth-child(4){transition-delay:.75s,1.2s}
+.outro.pre-pay .big{opacity:0;translate:0 calc(60*var(--s))}
+.outro.pay .big{transition:opacity .6s ease-out 1.1s,translate .9s cubic-bezier(.22,.61,.36,1) 1.1s}
+@media (max-width:900px){.keys,.keyhint,.eramenu{display:none}}
+@media (prefers-reduced-motion:reduce){.outro.pre-pay .hl span{background-size:100% 100%;color:inherit}.outro.pre-pay .big{opacity:1;translate:none}}
+
+
+/* ---------- R3 · pattern pills on every event (always visible). Hovering a pill previews its thread across the timeline; clicking follows it */
+.ev .ptags{display:flex;flex-wrap:wrap;gap:6px;margin-top:calc(-2*var(--s))}
+.ev .ptags span{font-family:var(--serif);font-style:italic;font-weight:200;font-size:max(13px,calc(18*var(--s)));letter-spacing:-.01em;line-height:1;padding:calc(5*var(--s)) calc(14*var(--s));border:1px solid var(--ink);border-radius:100px;background:transparent;color:var(--ink);white-space:nowrap;cursor:pointer;
+  transition:background-color .22s ease}
+/* the text never changes colour: the outgoing copy is ink, the incoming copy is paper, and the fill fades in behind the roll */
+.ev .ptags span:hover,.ptn-on .ev .ptags span.on{background:var(--ink)}
+.ev .ptags span:hover{transition-duration:.1s}
+/* pill hover: the name rolls up and a fresh copy rolls in from below.
+   The clip lives on the inner wrapper, so the pill can carry an invisible taller hit area: the event's own 16px hover nudge
+   moves the pill, and without it the cursor would slip off the pill */
+.ev .ptags span{position:relative;display:inline-flex}
+.ev .ptags span::before{content:"";position:absolute;left:0;right:0;top:0;bottom:0}
+/* the hit area grows only on the side the 16px nudge moves away from, and only once the event is hovered — so it never reaches into the title */
+.ev.bottom:hover .ptags span::before{top:calc(-17*var(--s))}
+.ev.top:hover .ptags span::before{bottom:calc(-17*var(--s))}
+.ev .ptags .r{display:block;overflow:hidden;height:1.4em;line-height:1.4;font-weight:inherit;padding:0 .2em;margin:0 -.2em}
+.ev .ptags .rr{display:flex;flex-direction:column;gap:.3em;font-weight:inherit;transition:transform .38s cubic-bezier(.22,1,.36,1)}
+.ev .ptags .rr i{display:block;font-style:italic;height:1.4em}
+.ev .ptags .rr i+i{color:var(--paper)}
+.ev .ptags span:hover .rr,.ptn-on .ev .ptags span.on .rr{transform:translateY(-1.7em)}
+@media (prefers-reduced-motion:reduce){.ev .ptags .rr{transition:none}}
+.ptn-pv .zone .ev:not(.pv){opacity:.3}
+/* matching events' date tags draw a ring that grows in (not on the event under the cursor, which has its own hover state) */
+.zone .ev .tag{box-shadow:0 0 0 0 var(--ink);transition:background-color var(--dur) var(--ez),color var(--dur) var(--ez),box-shadow .35s cubic-bezier(.22,1,.36,1)}
+.ptn-pv .zone .ev.pv:not(:hover) .tag{box-shadow:0 0 0 calc(2*var(--s)) var(--ink)}
+.ptn-pv .seg:not(.pv){opacity:.3}
+/* events outside the previewed / followed pattern lose their dot (it shrinks away; grows back with a small overshoot), so the timeline reads clean between the ones that match */
+.ev .dot{transition:transform .38s cubic-bezier(.34,1.56,.64,1),opacity .3s ease}
+.ptn-pv .zone .ev:not(.pv) .dot,.ptn-on .zone .ev:not(.pm) .dot{opacity:0;transform:scale(0);transition:transform .28s cubic-bezier(.55,0,.75,.2),opacity .24s ease .04s}
+@media (max-width:900px){.ev .ptags span{font-size:14px;padding:3px 11px}}
+/* ---------- R3 · pattern threads */
+.ptn{position:absolute;right:max(24px,calc(24px + env(safe-area-inset-right,0px)));bottom:calc(24px + env(safe-area-inset-bottom,0px));z-index:20;display:flex;align-items:center;gap:14px;height:69px;padding:0 14px 0 30px;
+  background:var(--paper);border:1.5px solid #000;border-radius:100px;font-family:var(--serif);font-weight:200;font-size:20px;letter-spacing:-.02em;color:var(--ink)}
+.ptn .open{display:flex;align-items:center;gap:10px;background:none;border:0;padding:0;font:inherit;color:inherit;cursor:pointer;height:100%}
+.ptn .open svg{width:12px;height:12px;transition:rotate .2s}
+.ptn .open:focus-visible{outline:2px solid var(--ink);outline-offset:6px;border-radius:100px}
+.ptn .open[aria-expanded="true"] svg{rotate:180deg}
+.ptn .name{font-style:italic}
+.ptn{gap:0!important}
+/* controls slide open: the pill's width follows their max-width, the label's width animates to the new name */
+.ptn .ctl{display:flex;align-items:center;gap:6px;max-width:0;margin-left:0;opacity:0;overflow:hidden;pointer-events:none;
+  transition:max-width .5s cubic-bezier(.22,1,.36,1),margin-left .5s cubic-bezier(.22,1,.36,1),opacity .25s ease}
+.ptn.on .ctl{max-width:240px;margin-left:14px;opacity:1;pointer-events:auto;transition:max-width .5s cubic-bezier(.22,1,.36,1),margin-left .5s cubic-bezier(.22,1,.36,1),opacity .3s ease .12s}
+.ptn .rb{scale:.6;opacity:0;transition:background-color .2s,scale .4s cubic-bezier(.34,1.56,.64,1),opacity .2s ease}
+.ptn.on .rb{scale:1;opacity:1}
+.ptn.on .rb.pv{transition-delay:0s,.14s,.14s}.ptn.on .rb.nx{transition-delay:0s,.2s,.2s}.ptn.on .rb.x{transition-delay:0s,.26s,.26s}
+.ptn .lab,.ptn .cnt{display:inline-block;overflow:hidden;white-space:nowrap;vertical-align:middle;line-height:1.4;padding:0 .15em;margin:0 -.15em;transition:width .55s cubic-bezier(.65,0,.35,1)}
+.ptn .ft{display:inline-block;will-change:opacity,transform,filter}
+.ptn .ft.go-out{transition:opacity .12s ease-in,transform .12s ease-in}
+.ptn .ft.go-in{transition:opacity .28s ease-out,transform .28s ease-out,filter .28s ease-out}
+/* closed pill: more room after the chevron */
+.ptn{transition:padding-right .5s cubic-bezier(.22,1,.36,1)}
+.ptn:not(.on){padding-right:26px}
+.ptn .meas{position:absolute;visibility:hidden;white-space:nowrap;pointer-events:none}
+@media (prefers-reduced-motion:reduce){.ptn,.ptn .ctl,.ptn .rb,.ptn .lab,.ptn .cnt,.ptn .ft{transition:none!important}}
+.ptn .cnt{font-family:var(--sans);font-size:13px;opacity:.6;min-width:44px;text-align:center}
+.ptn .rb{width:40px;height:40px;border-radius:50%;border:0;background:var(--ink);color:var(--paper);display:grid;place-items:center;cursor:pointer;transition:background-color .2s}
+.ptn .rb:hover{background:var(--ink-2)}
+.ptn .rb.x{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+.ptn .rb.x:hover{background:rgba(26,26,26,.07)}
+.ptn .rb svg{width:12px;height:12px}
+/* ---- two pills: [ count ‹ › ✕ ] appears to the left of [ Pattern name ⌃ ], so the name pill never jumps */
+.ptn{background:none!important;border:0!important;padding:0!important;height:auto!important;gap:0!important;transition:none!important}
+.ptn .open{height:69px;padding:0 26px 0 30px;background:var(--paper);border:1.5px solid #000;border-radius:100px;box-sizing:border-box}
+.ptn .ctl{order:-1;height:69px;box-sizing:border-box;background:var(--paper);border:0 solid #000;border-radius:100px;padding:0;margin:0;gap:6px;
+  max-width:0;opacity:0;scale:.92;transform-origin:100% 50%;overflow:hidden;pointer-events:none;
+  transition:max-width .5s cubic-bezier(.22,1,.36,1),padding .5s cubic-bezier(.22,1,.36,1),margin .5s cubic-bezier(.22,1,.36,1),border-width .2s ease,opacity .25s ease,scale .45s cubic-bezier(.22,1,.36,1)}
+.ptn.on .ctl{max-width:260px;padding:0 14px 0 22px;margin:0 10px 0 0;border-width:1.5px;opacity:1;scale:1;pointer-events:auto}
+.ptn .rb{scale:.6;opacity:0;transition:background-color .2s,scale .4s cubic-bezier(.34,1.56,.64,1),opacity .2s ease}
+.ptn.on .rb{scale:1;opacity:1}
+.ptn.on .rb.pv{transition-delay:0s,.14s,.14s}.ptn.on .rb.nx{transition-delay:0s,.2s,.2s}.ptn.on .rb.x{transition-delay:0s,.26s,.26s}
+.ptn .cnt{margin-right:4px}
+/* label change: width eases out fast so the incoming name lands in a box that's already wide enough; no sideways drift, so nothing is clipped */
+.ptn .lab,.ptn .cnt{transition:width .5s cubic-bezier(.22,1,.36,1)}
+/* ---- ✕ lives in the name pill: while a pattern is on, the chevron gives way to ✕ (the name itself still opens the menu) */
+.ptn .np{display:flex;align-items:center;height:69px;box-sizing:border-box;padding:0 26px 0 30px;background:var(--paper);border:1.5px solid #000;border-radius:100px;transition:padding .5s cubic-bezier(.22,1,.36,1)}
+.ptn .open{height:100%!important;padding:0!important;background:none!important;border:0!important;border-radius:0!important}
+.ptn .open:focus-visible{outline:2px solid var(--ink);outline-offset:4px;border-radius:6px!important}
+.ptn .open svg{width:12px;flex:0 0 auto;transition:width .4s cubic-bezier(.22,1,.36,1),opacity .2s ease,rotate .2s,margin .4s cubic-bezier(.22,1,.36,1)}
+.ptn.on .open svg{width:0;opacity:0;margin-left:-10px}
+.ptn .np .rb.x{width:0;height:38px;margin-left:0;border-width:0;overflow:hidden;scale:.6;opacity:0;pointer-events:none;
+  transition:width .4s cubic-bezier(.22,1,.36,1),margin .4s cubic-bezier(.22,1,.36,1),border-width .15s,scale .15s ease-in,opacity .1s ease,background-color .2s}
+.ptn.on .np{padding-right:14px}
+.ptn.on .np .rb.x{width:38px;margin-left:12px;border-width:1.5px;scale:1;opacity:1;pointer-events:auto;transition:width .45s cubic-bezier(.22,1,.36,1),margin .45s cubic-bezier(.22,1,.36,1),border-width .2s,scale .4s cubic-bezier(.34,1.56,.64,1) .12s,opacity .2s ease .12s,background-color .2s}
+.ptn:not(.on) .open svg{transition:width .4s cubic-bezier(.22,1,.36,1) .08s,opacity .25s ease .2s,rotate .2s,margin .4s cubic-bezier(.22,1,.36,1) .08s}
+.ptn.on .ctl{padding:0 14px 0 22px}
+.ptnmenu{position:absolute;right:0;bottom:calc(100% + 12px);width:400px;margin:0;padding:10px;list-style:none;background:var(--paper);border:1.5px solid #000;border-radius:22px;box-shadow:0 14px 34px rgba(0,0,0,.18);
+  transform-origin:90% 100%;opacity:0;scale:.96;translate:0 8px;pointer-events:none;transition:opacity .18s ease,scale .22s cubic-bezier(.34,1.56,.64,1),translate .22s ease}
+.ptnmenu.on{opacity:1;scale:1;translate:0 0;pointer-events:auto}
+.ptnmenu button{display:grid;grid-template-columns:1fr auto;gap:2px 12px;width:100%;padding:10px 14px;border:0;border-radius:14px;background:none;text-align:left;cursor:pointer;color:var(--ink)}
+.ptnmenu button:hover,.ptnmenu button:focus-visible,.ptnmenu button[aria-checked="true"]{background:rgba(26,26,26,.07);outline:none}
+.ptnmenu .t{font-family:var(--serif);font-weight:200;font-size:20px;letter-spacing:-.02em}
+.ptnmenu button[aria-checked="true"] .t{font-style:italic}
+.ptnmenu .n{font-family:var(--sans);font-size:13px;opacity:.6;align-self:center}
+.ptnmenu .d{grid-column:1/-1;font-size:13px;line-height:1.35;opacity:.7}
+.ev{transition:opacity .35s ease}
+.ptn-on .zone .ev:not(.pm){opacity:.13}
+.ptn-on .zone .ev:not(.pm) .card{pointer-events:none}
+.ptn-on .ev.pm:not(:hover) .tag{box-shadow:0 0 0 calc(2*var(--s)) var(--ink)}
+.seg{transition:opacity .3s}
+.ptn-on .seg:not(.pm){opacity:.22}
+.dpat{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:calc(24*var(--s))}
+.dpat button{position:relative;display:inline-flex;border:1px solid var(--dfg);background:transparent;color:var(--dfg);border-radius:100px;padding:calc(5*var(--s)) calc(14*var(--s));cursor:pointer;
+  font-family:var(--serif);font-style:italic;font-weight:200;font-size:max(14px,calc(18*var(--s)));letter-spacing:-.01em;line-height:1;transition:background-color .22s ease}
+.dpat button:hover,.dpat button[aria-pressed="true"]{background:var(--dfg)}
+.dpat button:hover{transition-duration:.1s}
+.dpat button:focus-visible{outline:2px solid var(--dfg);outline-offset:3px}
+.dpat .r{display:block;overflow:hidden;height:1.4em;line-height:1.4;padding:0 .2em;margin:0 -.2em}
+.dpat .rr{display:flex;flex-direction:column;gap:.3em;transition:transform .38s cubic-bezier(.22,1,.36,1)}
+.dpat .rr i{display:block;font-style:italic;height:1.4em}
+.dpat .r,.dpat .rr,.dpat .rr i{font-weight:inherit}
+.dpat .rr i+i{color:var(--dbg)}
+.dpat button:hover .rr,.dpat button[aria-pressed="true"] .rr{transform:translateY(-1.7em)}
+@media (prefers-reduced-motion:reduce){.dpat .rr{transition:none}}
+.dnav .inp{display:block;overflow:hidden;max-height:30px;font-family:var(--serif);font-style:italic;font-weight:200;font-size:17px;line-height:1.2;margin-top:2px;opacity:.75;animation:inpIn .45s cubic-bezier(.22,1,.36,1) .22s both}
+.dnav .inp.grow{animation:inpGrow .42s cubic-bezier(.22,1,.36,1) both,inpIn .45s cubic-bezier(.22,1,.36,1) .2s both}
+.dnav .inp.shrink{animation:inpShrink .32s cubic-bezier(.4,0,.2,1) both}
+@keyframes inpGrow{from{max-height:0;margin-top:0}to{max-height:30px;margin-top:2px}}
+@keyframes inpShrink{from{max-height:30px;margin-top:2px;opacity:.75}to{max-height:0;margin-top:0;opacity:0}}
+@keyframes inpIn{from{opacity:0;translate:0 8px}to{opacity:.75;translate:0 0}}
+@media (prefers-reduced-motion:reduce){.dnav .inp,.dnav .inp.grow,.dnav .inp.shrink{animation:none}}
+/* arrow sits on the date's optical centre (Editorial's figures ride high in their line box) */
+.dnav .meta{line-height:1}
+.dnav .arr{position:relative;top:-.1em}
+@media (max-width:900px){
+ .ptn{left:50%;right:auto;translate:-50% 0;bottom:calc(80px + env(safe-area-inset-bottom,0px));height:48px;padding:0 8px 0 20px;font-size:16px;position:fixed}
+ .ptn .np{height:48px;padding:0 18px 0 20px}.ptn.on .np{padding-right:6px}.ptn .ctl{height:48px}.ptn.on .np .rb.x{width:32px;height:32px;margin-left:8px}.ptn.on .ctl{padding:0 6px 0 14px;margin-right:6px}.ptn .rb{width:34px;height:34px}
+ .ptnmenu{width:min(92vw,400px);right:50%;translate:50% 8px}.ptnmenu.on{translate:50% 0}}
+
+/* ---------- the ending (Figma: pink page + dark close) */
+.outro{width:calc(733*var(--s) + 100vw);background:var(--ink);color:var(--paper);display:flex;--ac:var(--green)}
+.outro .see,.outro .end{position:relative;height:100%;flex:none}
+.outro .see{width:calc(733*var(--s));background:var(--pink);color:var(--ink);z-index:0}
+.outro .end{width:100vw;z-index:1;background:var(--ink);box-shadow:calc(-30px - 30px*var(--lift,0)) 0 calc(40px + 60px*var(--lift,0)) rgba(0,0,0,calc(.42*var(--lift,0)))}
+/* depth: the last slide slides over the pink page, which drifts back and darkens underneath */
+.outro .see h2,.outro .see p{translate:var(--tx,0px) 0}
+.outro .see .osk{translate:calc(var(--dx,0px) + var(--tx,0px)) var(--dy,0px)}
+.outro .see::after{content:"";position:absolute;inset:0;background:#0d0d0d;opacity:var(--dim,0);pointer-events:none;z-index:8}
+.outro .see h2{position:absolute;left:calc(47*var(--s));top:calc(71*var(--s));width:calc(480*var(--s));margin:0;font-size:calc(140*var(--s));line-height:.7;letter-spacing:-.04em}
+.outro .see h2 .bb,.outro .see h2 .bl,.outro .end .big span{letter-spacing:inherit}
+.outro .see p{position:absolute;left:calc(47*var(--s));top:calc(496*var(--s));width:calc(472*var(--s));margin:0;font-size:max(13px,calc(19*var(--s)));line-height:1.5}
+.outro .see p.last{top:auto;bottom:calc(47*var(--s));width:calc(430*var(--s));font-size:calc(62*var(--s));line-height:.72;letter-spacing:-.025em}
+.osk{position:absolute;z-index:2;padding:calc(16.8*var(--s)) calc(33.6*var(--s));border-radius:calc(73*var(--s));background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='1.6' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='120' height='120' filter='url(%23n)' opacity='.11'/%3E%3C/svg%3E"),var(--c);
+ box-shadow:1px 1px 2px rgba(0,0,0,.25);transform:rotate(var(--r));font-family:var(--serif);font-style:italic;font-weight:200;font-size:calc(30*var(--s));line-height:calc(36*var(--s));letter-spacing:-.03em;color:var(--t,#1e1e1e);white-space:nowrap}
+.outro .big{position:absolute;left:calc(248*var(--s));top:calc(223*var(--s));width:calc(770*var(--s));margin:0;font-size:calc(180*var(--s));line-height:.7;letter-spacing:-.04em;color:var(--paper)}
+.outro .cta{position:absolute;left:calc(248*var(--s));top:calc(648*var(--s));display:inline-flex;align-items:center;gap:14px;padding:calc(18*var(--s)) calc(28*var(--s)) calc(16*var(--s));border-radius:5px;background:var(--pink);color:var(--ink);text-decoration:none;font-size:max(14px,calc(18*var(--s)));line-height:1.36;transition:background-color .2s ease}
+.outro .cta svg{transition:translate .3s cubic-bezier(.22,1,.36,1)}
+.outro .cta:hover{background:#ffe0f2}.outro .cta:hover svg{translate:5px 0}
+.outro .cta:focus-visible,.outro .places a:focus-visible{outline:2px solid var(--pink);outline-offset:3px}
+.outro .quote{left:calc(895*var(--s));top:calc(474*var(--s));padding-bottom:calc(32*var(--s));box-shadow:2px 3px 6px rgba(0,0,0,.25);translate:var(--dx,0px) var(--dy,0px);cursor:grab;user-select:none;-webkit-user-select:none;touch-action:none}
+.outro .quote figcaption{margin-top:calc(16*var(--s))}
+.outro .drag{translate:var(--dx,0px) var(--dy,0px);cursor:grab;user-select:none;-webkit-user-select:none;touch-action:none}
+.outro .drag.dragging{cursor:grabbing;scale:1.04;rotate:var(--tilt,0deg);transition:scale .18s ease-out,rotate .18s ease-out,box-shadow .18s ease-out;box-shadow:4px 10px 22px rgba(0,0,0,.28)}
+.outro .drag.dropped{transition:scale .35s cubic-bezier(.34,1.56,.64,1),rotate .35s cubic-bezier(.34,1.56,.64,1),box-shadow .3s ease-out}
+.outro .places{position:absolute;left:calc(2*var(--s));right:calc(2*var(--s));bottom:calc(2*var(--s));height:calc(128*var(--s));display:flex;gap:calc(2*var(--s))}
+.outro .places a{flex:1 1 0;display:flex;align-items:center;justify-content:space-between;padding:0 calc(37*var(--s));background:var(--paper);color:var(--ink);text-decoration:none;transition:background-color .25s ease}
+.outro .places .pn{font-size:calc(90*var(--s));line-height:.7;letter-spacing:-.04em;padding-top:calc(8*var(--s))}
+.outro .places .pc{flex:none;width:calc(58*var(--s));height:calc(58*var(--s));min-width:36px;min-height:36px;border:1.5px solid var(--ink);border-radius:50%;display:grid;place-items:center;transition:background-color .25s ease,color .25s ease}
+.outro .places .pc svg{width:calc(24*var(--s));height:calc(24*var(--s));min-width:16px;min-height:16px;transition:translate .35s cubic-bezier(.22,1,.36,1)}
+.outro .places a{border:0;border-radius:0;font-family:inherit;text-transform:none;letter-spacing:0;font-size:inherit}
+.outro .places a:hover{background:var(--pink);color:var(--ink)}
+/* the bottom bar steps aside while the places row is on screen */
+@keyframes barOut{to{opacity:0;translate:0 calc(100% + 40px);visibility:hidden}}
+@keyframes barIn{from{opacity:0;translate:0 calc(100% + 40px)}}
+body.at-end .eranav,body.at-end .ptn{animation:barOut .45s cubic-bezier(.55,0,.75,.2) forwards;pointer-events:none}
+body.back-end .eranav,body.back-end .ptn{animation:barIn .55s cubic-bezier(.22,1,.36,1)}
+.outro .places a:hover .pc{background:var(--ink);color:var(--paper)}
+.outro .places a:hover .pc svg{translate:2px -2px}
+/* arrival */
+.outro .pre-pay .osk{opacity:0;scale:1.3}
+.outro .pay .osk{transition:opacity .2s ease-out,scale .45s cubic-bezier(.34,1.56,.64,1)}
+.outro .pay .osk:nth-of-type(1){transition-delay:.25s}.outro .pay .osk:nth-of-type(2){transition-delay:.45s}.outro .pay .osk:nth-of-type(3){transition-delay:.65s}
+.outro .pre-pay .big{opacity:0;translate:0 calc(60*var(--s))}
+.outro .pay .big{transition:opacity .6s ease-out .1s,translate .9s cubic-bezier(.22,.61,.36,1) .1s}
+.outro .pre-pay .cta{opacity:0;translate:0 calc(20*var(--s))}
+.outro .pay .cta{transition:opacity .5s ease-out .55s,translate .7s cubic-bezier(.22,.61,.36,1) .55s,background-color .2s ease}
+.outro .pre-pay .quote{opacity:0;translate:0 calc(36*var(--s));rotate:-3deg}
+.outro .pay .quote{transition:opacity .45s ease-out .7s,translate .65s cubic-bezier(.34,1.3,.64,1) .7s,rotate .65s cubic-bezier(.34,1.3,.64,1) .7s}
+.outro .pre-pay .places a{opacity:0;translate:0 calc(40*var(--s))}
+.outro .pay .places a{transition:opacity .4s ease-out,translate .6s cubic-bezier(.22,.61,.36,1),background-color .25s ease}
+.outro .pay .places a:nth-child(1){transition-delay:.9s,.9s,0s}.outro .pay .places a:nth-child(2){transition-delay:.98s,.98s,0s}.outro .pay .places a:nth-child(3){transition-delay:1.06s,1.06s,0s}.outro .pay .places a:nth-child(4){transition-delay:1.14s,1.14s,0s}
+@media (max-width:900px){
+  .outro{width:auto;display:block;padding:0}
+  .outro .end{box-shadow:none}.outro .see::after{display:none}
+  .outro .see,.outro .end{width:auto;height:auto;padding:40px max(16px,env(safe-area-inset-right,0px)) 40px max(16px,env(safe-area-inset-left,0px));display:flex;flex-direction:column;gap:22px}
+  .outro .end{padding-bottom:120px}
+  .outro .see h2,.outro .see p,.outro .see p.last,.outro .big,.outro .cta,.outro .quote,.outro .places{position:static;width:auto;left:auto;top:auto;bottom:auto;right:auto}
+  .outro .see h2{font-size:64px}.outro .see p.last{font-size:36px}.outro .big{font-size:72px}
+  .outro .see .stks{display:flex}
+  .outro .see{display:block}.outro .see h2{margin-bottom:24px}.outro .see p{margin-top:18px}.outro .see p.last{margin-top:30px}
+  .osk{position:relative;left:auto!important;top:auto!important;display:inline-block;margin:0 4px 10px 0!important;font-size:20px;line-height:26px;padding:8px 18px;border-radius:40px;margin:0 6px 0 0}
+  .outro .drag,.outro .quote{translate:none;cursor:auto;touch-action:auto;user-select:auto}
+  .outro .cta{align-self:flex-start}
+  .outro .quote{margin:30px 0 0;padding:30px 22px 20px}
+  .outro .places{height:auto;flex-direction:column;gap:2px;margin:0 calc(-1*max(16px,env(safe-area-inset-left,0px)))}
+  .outro .places a{padding:22px 20px}.outro .places .pn{font-size:48px}
+}
+@media (prefers-reduced-motion:reduce){.outro .pre-pay *{opacity:1!important;translate:none!important;scale:none!important;rotate:none!important}}
+
+/* overview picture, Figma 509:1630 — all values are shares of the 453×423 block */
+.dimg{align-self:stretch;width:100%;max-width:none;aspect-ratio:453/423;height:auto;margin:calc(4*var(--s)) 0 0;padding:0}
+.dimg .back{left:8.17%;right:auto;top:26.71%;bottom:auto;width:88.3%;height:67.14%;border-radius:4px;box-shadow:1px 1px 1px rgba(0,0,0,.15)}
+.dimg .back figcaption{left:4.25%;right:auto;top:81.3%;bottom:auto;width:58.25%;font-size:max(11px,calc(13*var(--s)));line-height:1.47}
+.dimg .pr{position:absolute;left:5.3%;top:1.42%;width:92.05%;box-sizing:border-box;padding:2.65%;border-radius:4px;transform:rotate(-2.1deg);box-shadow:1.2px 1.2px 2.4px rgba(0,0,0,.25)}
+.dimg .pr img{border-radius:0}
+
+/* ---------- overview pictures: Figma 582:51874 — one row of slides, dots underneath, drag to move */
+.dimg{aspect-ratio:auto;height:auto;margin:calc(4*var(--s)) 0 0;padding:0;position:relative}
+.dimg .vp{position:relative;container-type:inline-size;overflow:hidden;margin:0 calc(-1*max(24px,calc(58*var(--s))));padding:0 max(24px,calc(58*var(--s)));touch-action:pan-y;--pad:max(24px,calc(58*var(--s)))}
+.dimg .trk{display:flex;align-items:flex-start;height:calc(var(--cur,470)*100cqw/454);gap:calc(var(--pad) + 24px);transition:translate .55s cubic-bezier(.22,1,.36,1),height .55s cubic-bezier(.22,1,.36,1);will-change:translate}
+.dimg .trk.dragging{transition:none}
+.dimg .sl{flex:none;position:relative;width:100%;height:calc(var(--sh,470)*100cqw/454);--u:calc(100cqw/454)}
+.dimg .sl .back{position:absolute;left:calc(var(--bl)*var(--u));top:calc(var(--bt)*var(--u));width:calc(var(--bw)*var(--u));height:calc(var(--bh)*var(--u));right:auto;bottom:auto;
+ rotate:var(--br,0deg);background:var(--dac);border-radius:4px;box-shadow:1px 1px 1px rgba(0,0,0,.15)}
+.dimg .sl .back figcaption{position:absolute;left:calc(var(--cl)*var(--u));top:calc(var(--ct)*var(--u));width:calc(var(--cw,233)*var(--u));right:auto;bottom:auto;font-family:var(--sans);font-size:max(11px,calc(13*var(--u)));line-height:1.4;color:var(--dcapt,var(--ink))}
+.dimg .sl .pr{position:absolute;left:calc(var(--pl)*var(--u));top:calc(var(--pt)*var(--u));width:calc(var(--pw)*var(--u));height:calc(var(--ph)*var(--u));padding:calc(var(--pp)*var(--u));box-sizing:border-box;
+ transform:none;rotate:var(--pr,0deg);background:var(--white);border-radius:4px;box-shadow:1.2px 1.2px 2.4px rgba(0,0,0,.25)}
+.dimg .sl .pr img{display:block;width:100%;height:100%;aspect-ratio:auto;object-fit:cover;-webkit-user-drag:none;user-select:none;pointer-events:none}
+.dimg .vp,.dimg .vp *{user-select:none;-webkit-user-select:none}
+@media (hover:hover){.dimg.multi .vp,.dimg.multi .vp *{cursor:none}}
+body.pic-drag,body.pic-drag *{user-select:none!important;-webkit-user-select:none!important}
+.dimg .drag{position:absolute;left:0;top:0;z-index:3;padding:calc(5*var(--s)) 17px;border-radius:26px;background:var(--ink);color:var(--white);font-family:var(--serif);font-weight:200;font-size:max(15px,calc(20*var(--s)));line-height:1.4;
+ pointer-events:none;opacity:0;scale:.6;translate:var(--mx,50%) var(--my,50%);transition:opacity .2s ease,scale .3s cubic-bezier(.34,1.56,.64,1);white-space:nowrap}
+.dimg.multi .vp:hover .drag{opacity:1;scale:1}
+.dimg.multi .vp.held .drag{scale:.9}
+@media (hover:none){.dimg .drag{display:none}}
+.dimg .sel{display:flex;justify-content:center;gap:6px;margin-top:10px}
+.dimg .sel button{width:13px;height:13px;padding:0;border:1px solid var(--dsel,var(--ink));border-radius:50%;background:none;cursor:pointer;display:grid;place-items:center}
+.dimg .sel button::after{content:"";width:9px;height:9px;border-radius:50%;background:var(--dsel,var(--ink));scale:0;transition:scale .3s cubic-bezier(.34,1.56,.64,1)}
+.dimg .sel button[aria-selected="true"]::after{scale:1}
+.dimg .sel button:focus-visible{outline:2px solid var(--dsel,var(--ink));outline-offset:2px}
+.dimg:not(.multi) .sel{display:none}
+
+.print{position:relative}
+.print img{filter:grayscale(1) contrast(1.3) brightness(1.04);image-rendering:auto}
+/* a very fine print screen on top, so the photos still read as printed matter without losing detail */
+.print::after{content:"";position:absolute;inset:calc(5*var(--s));pointer-events:none;mix-blend-mode:multiply;opacity:.28;
+ background:radial-gradient(circle at 50% 50%,rgba(0,0,0,.22) 0 .55px,transparent .75px) 0 0/2.5px 2.5px}
+@media (max-width:900px){.print::after{inset:5px}}
+.dbody{scrollbar-width:none}
+.dbody::-webkit-scrollbar{display:none}
+.dimg .back,.dimg .sl .back{background:var(--dcap,var(--dac))}
+.dnav button:not([hidden])+button:not([hidden]){border-left:1px solid var(--dline,transparent)}
+.dnav button[hidden]+button,.dnav button:has(+button[hidden]){grid-column:1/-1}
+/* longer titles step down to stay within 4 lines; cards fit one row of pattern tags */
+@media (min-width:901px){.ev{width:calc(340*var(--s))}.ev.sm h3{font-size:calc(46*var(--s))}}
+/* event titles on the timeline: 72% line height */
+.ev h3{line-height:.72}
+
+.quote .marks{position:absolute;left:calc(-33*var(--s));top:calc(-47*var(--s));width:calc(102*var(--s));height:calc(82*var(--s));font-size:0;-webkit-text-stroke:0;rotate:1deg;
+ overflow:visible;filter:drop-shadow(0 1px 1px rgba(0,0,0,.25));pointer-events:none}
+.quote .marks .qo{stroke:var(--qo,var(--qm,var(--ac)));fill:var(--qo,var(--qm,var(--ac)))}
+.quote .marks .qi{fill:var(--qi,#1A1A1A)}
+/* eras 03, 05, 07: black outline, the era's bright accent inside */
+.panel.qinv .quote{--qo:#1A1A1A;--qi:var(--ac)}
+@media (max-width:900px){.quote .marks{width:72px;height:58px;left:-18px;top:-30px}}
+
+/* site menu (shared with the rest of the site) */
+.sp-sheet{position:fixed;inset:0;z-index:200;background:var(--ink);color:var(--paper);display:flex;flex-direction:column;padding:16px 20px 28px;visibility:hidden;opacity:0;transition:opacity .25s ease-out,visibility 0s linear .25s;overflow-y:auto}
+.sp-sheet.open{visibility:visible;opacity:1;transition:opacity .25s ease-out}
+.sp-sheet-top{display:flex;justify-content:space-between;align-items:center}
+.sp-sheet .sp-brand{display:flex;gap:28px;font-size:clamp(13px,1vw,17px);line-height:1.42;white-space:nowrap;text-decoration:none}
+.sp-close{width:72px;height:34px;border-radius:20px;background:var(--paper);color:var(--ink);font-size:13px;letter-spacing:.08em;text-transform:uppercase;font-weight:700}
+.sp-sheet nav{margin:auto 0;padding:clamp(24px,5vh,60px) clamp(0px,3vw,48px) 0;display:flex;flex-direction:column}
+.sp-sheet nav a{display:flex;align-items:baseline;gap:clamp(14px,2vw,32px);text-decoration:none;font-family:var(--bay-b);text-transform:uppercase;font-size:clamp(52px,11vh,136px);line-height:.92;padding:.06em 0;transform:translateY(24px);opacity:0}
+.sp-sheet.open nav a{transform:none;opacity:1;transition:transform .6s cubic-bezier(.22,.61,.36,1) calc(var(--i)*50ms + 80ms),opacity .4s ease-out calc(var(--i)*50ms + 80ms),color .15s}
+.sp-sheet nav a span{font-family:var(--serif);font-style:italic;font-weight:200;font-size:.22em;text-transform:none;color:var(--c);min-width:2.2em}
+.sp-sheet nav a:hover,.sp-sheet nav a[aria-current]{color:var(--c)}
+.sp-places{display:flex;flex-wrap:wrap;gap:10px;padding:28px clamp(0px,3vw,48px) 0}
+.sp-places a{display:inline-block;border:1.5px solid currentColor;border-radius:40px;padding:9px 18px 7px;text-decoration:none;font-family:var(--bay-b);text-transform:uppercase;font-size:clamp(18px,1.55vw,26px);line-height:1;letter-spacing:.02em}
+.sp-places a:hover{background:var(--paper);color:var(--ink)}
+@media (max-width:900px){.sp-sheet .sp-brand span+span{display:none}.menu{display:grid!important;width:58px}}
+@media (prefers-reduced-motion:reduce){.sp-sheet,.sp-sheet nav a{transition:none!important}}
+[hidden]:not([hidden=until-found i]){display:none!important}
+
+/* ---- phone and tablet, per the studio's responsive frames (Dec 7): menu left, CTA right, brand hidden; compact era navigator */
+.mnav{display:none}
+@media (max-width:900px){
+  .topnav{padding:14px max(16px,env(safe-area-inset-right,0px)) 14px max(16px,env(safe-area-inset-left,0px))}
+  .topnav .brand{display:none}
+  .topnav .menu{display:flex!important;flex-direction:column;gap:8px;align-items:center;justify-content:center;width:72px;height:44px;border-radius:120px;filter:drop-shadow(1.2px 1.2px .35px rgba(0,0,0,.25))}
+  .topnav .menu i{width:32px;height:1px;box-shadow:none}
+  .topnav .menu i::after{content:"";display:block;width:32px;height:1px;margin-top:8px;background:var(--paper)}
+  .topnav .cta-top{padding:9px 14px;font-size:13px;line-height:24px}
+  .eranav{display:none!important}
+  .mnav{display:flex;position:fixed;z-index:22;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom,0px));align-items:center;justify-content:space-between;gap:10px;padding:12px 12px 12px 24px;border:1.5px solid var(--ink);border-radius:100px;background:var(--paper);color:var(--ink);font-family:var(--serif);font-weight:200;font-size:13px;line-height:1.4;transition:opacity .3s ease,translate .45s cubic-bezier(.22,1,.36,1)}
+  .mnav .ml{display:flex;gap:6px;min-width:0;font-style:italic;letter-spacing:-.02em}
+  .mnav .ml b{font-weight:200;flex:none}
+  .mnav .ml span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .mnav .mc{display:flex;align-items:center;gap:8px;flex:none}
+  .mnav .mn{white-space:nowrap;letter-spacing:-.01em}
+  .mnav button{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--ink);display:grid;place-items:center;flex:none;transition:background-color .2s,color .2s,scale .2s}
+  .mnav button.nx{background:var(--ink);color:var(--paper)}
+  .mnav button:active{scale:.94}
+  .mnav button:disabled{opacity:.3}
+  body.at-end .mnav,body.is-open .mnav{opacity:0;translate:0 calc(100% + 30px);pointer-events:none}
+  .ptn:not(.on){display:none}
+  .ptn{bottom:calc(92px + env(safe-area-inset-bottom,0px))}
+}
+@media (prefers-reduced-motion:reduce){.mnav{transition:none}}
 </style>
 </head>
 <body>
-<nav class="pcpnav"><div class="cwrap">
-  <a class="pcplogo" href="pcp-home.html">ADVANCEMENT PROJECT <em>&middot; PEOPLE-CENTERED POWER</em></a>
-  <div class="pcplinks"><a href="how-it-happens.html">How It Happens</a><a href="place-houston.html">Places</a><a href="history.html" class="on">Timeline</a><a href="tracker.html">Tracker</a><a href="voices.html">Voices</a></div>
-  <a class="pcpcta" href="find-your-campaign.html">Find your campaign</a>
-</div></nav>
-<nav class="botnav" id="botnav" aria-label="Era navigation"><div class="bwrap">
-  <span class="bnlab">Jump to</span>
-  <div class="bnitems erabar"><a href="#era1"><span class="bnum">1</span><span class="blab">Pre-1865</span></a><a href="#era2"><span class="bnum">2</span><span class="blab">1865–1877</span></a><a href="#era3"><span class="bnum">3</span><span class="blab">1875–1900</span></a><a href="#era4"><span class="bnum">4</span><span class="blab">1896–1940s</span></a><a href="#era5"><span class="bnum">5</span><span class="blab">1950s–1970s</span></a><a href="#era6"><span class="bnum">6</span><span class="blab">1980s–1990s</span></a><a href="#era7"><span class="bnum">7</span><span class="blab">2000s–2010s</span></a><a href="#era8"><span class="bnum">8</span><span class="blab">2020–2024</span></a><a href="#era9"><span class="bnum">9</span><span class="blab">2020s–Now</span></a></div>
-  <div class="bntools">
-    <button id="eprev">&larr;</button>
-    <button id="enext">&rarr;</button>
-    <button id="etop">&uarr; Top</button>
+
+<div class="app" id="app">
+  <header class="topnav">
+    <a class="brand" href="pcp-home.html" style="text-decoration:none"><span>Advancement Project</span><span>People-centered power</span></a>
+    <button class="menu" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="sheet"><i></i></button>
+    <a class="cta-top" href="find-your-campaign.html">Find your campaign</a>
+  </header>
+  <div class="scroller" id="scroller" tabindex="0" aria-label="Timeline, 1619 to now. Scroll sideways or use the arrow keys.">
+    <div class="track" id="track"></div>
   </div>
-</div></nav>
+  <nav class="eranav" aria-label="Jump to era">
+    <span class="jt">Jump to</span>
+    <div class="etrack" id="etrack"><div class="segs" id="segs"></div><div class="playhead" id="playhead"></div></div>
+    <span class="ename" id="ename" aria-live="polite" role="button" tabindex="0" aria-haspopup="menu" aria-expanded="false" aria-controls="eramenu" title="Jump to an era"><span class="inner"><span class="enum" id="enumBox"></span><span class="dash">–</span><span class="etxt" id="etxt"></span></span><span class="meas" id="emeas"></span></span>
+  </nav>
+</div>
+
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="dTitle" aria-hidden="true">
+  <button class="close" id="closeBtn" aria-label="Close"><svg width="18" height="18" viewBox="0 0 18 18"><path d="M1 1L17 17M17 1L1 17" stroke="currentColor" stroke-width="2"/></svg></button>
+  <div class="dbody" id="dbody">
+    <div><div class="ddate" id="dDate"></div><h2 class="bay" id="dTitle"></h2></div>
+    <p class="dtext" id="dText"></p>
+    <figure class="dimg" id="dImg" hidden><div class="vp"><div class="trk" id="dTrk"></div><span class="drag" aria-hidden="true">Drag</span></div><div class="sel" id="dSel" role="tablist" aria-label="Pictures"></div></figure>
+    <figure class="doc" id="dDoc" hidden></figure>
+  </div>
+  <div class="dnav" id="dnav">
+    <button id="dPrev"><span class="meta"><span class="arr"><svg viewBox="0 0 9 8"><path d="M9 4H1.5M1.5 4L4.5 1M1.5 4L4.5 7" stroke="#1A1A1A" stroke-width="1.4" fill="none"/></svg></span><span class="d"></span></span><span class="t bay"></span></button>
+    <button id="dNext" class="nx"><span class="meta"><span class="d"></span><span class="arr"><svg viewBox="0 0 9 8"><path d="M0 4H7.5M7.5 4L4.5 1M7.5 4L4.5 7" stroke="#1A1A1A" stroke-width="1.4" fill="none"/></svg></span></span><span class="t bay"></span></button>
+  </div>
+</aside>
+<aside class="keys" id="keys" aria-label="Keyboard shortcuts"><h4>Getting around</h4><dl><dt><kbd>←</kbd> <kbd>→</kbd></dt><dd>Previous / next event</dd><dt><kbd>⇧</kbd>+<kbd>←</kbd> <kbd>→</kbd></dt><dd>Previous / next era</dd><dt><kbd>1</kbd>–<kbd>9</kbd></dt><dd>Jump to an era</dd><dt><kbd>Home</kbd> <kbd>End</kbd></dt><dd>Start / the end</dd><dt><kbd>Space</kbd></dt><dd>Next screen (<kbd>⇧</kbd> back)</dd><dt><kbd>Enter</kbd></dt><dd>Open the focused event</dd><dt><kbd>?</kbd></dt><dd>Show / hide this</dd></dl></aside>
+<div class="keyhint" id="keyhint" aria-hidden="true">Press <kbd>?</kbd> for shortcuts</div>
 
 
-
-<header class="top"><div class="wrap">
-  <div class="eyebrow">150 years</div>
-  <h1>The methods have changed.<br>The purpose has not.</h1>
-  <p class="stand">Every era on this timeline begins the same way: a community builds something. Then the decision gets ripped from their reach. Read it end to end. There is a direct line from slavery through to today&rsquo;s growing efforts to steal decisionmaking power from Black and brown communities.</p>
-</div></header>
-
-<main class="wrap">
-
-<!-- ERA 1 -->
-<section class="era" id="era1">
-  <div class="era-head"><span class="era-num">1</span><span class="era-name">Pre-Civil War</span><span class="era-dates">Pre-1865</span></div>
-  <p class="eraintro">Before there was a fight over local power, there was a system built to make sure Black people had none at all. Every mechanism that follows &mdash; the override, the takeover, the appointed board &mdash; is a descendant of this arrangement.</p>
-  <div class="entry">
-    <div class="date">Pre-1865</div>
-    <div>
-      <h3>The original power grab</h3>
-      <p>Before 1865, Black people in the United States had no legal personhood. Slavery meant total control over Black life, enforced by law and upheld by violence. Black people were denied all rights to self-governance, land ownership, and power. Plantation owners in the South exercised total legal and economic control. State and local governments were organized entirely around the preservation of white supremacy.</p>
-    </div>
+<div class="sp-sheet" id="sheet" role="dialog" aria-modal="true" aria-label="Site menu">
+  <div class="sp-sheet-top">
+    <a class="sp-brand" href="pcp-home.html"><span>Advancement Project</span><span>People-centered power</span></a>
+    <button class="sp-close" id="sheetClose">Close</button>
   </div>
-</section>
-
-<!-- ERA 2 -->
-<section class="era" id="era2">
-  <div class="era-head"><span class="era-num">2</span><span class="era-name">The Reconstruction Era</span><span class="era-dates">1865–1877</span></div>
-  <p class="eraintro">For a brief window, Black communities across the South built and ran things: schools, hospitals, town governments, local law. This era is the high-water mark of what was possible &mdash; and the beginning of the legal architecture built to end it.</p>
-      <div class="tlfigs one"><figure><img src="img/timeline/freedmens-school-1868.jpg" alt="A freedmen&rsquo;s school, 1868. National Museum of African American History and Culture" loading="lazy"><figcaption>A freedmen&rsquo;s school, 1868. National Museum of African American History and Culture</figcaption></figure></div>
-  <div class="entry">
-    <div class="date">April 9, 1865</div>
-    <div>
-      <h3>The End of the Civil War</h3>
-      <p>Communities of newly freed and formerly enslaved people began building power for themselves. They built schools and hospitals. They gained political, social, and economic power. They were elected to local and state offices, passed legislation, voted, and organized for one another.</p>
-      <div class="tlfigs"><figure><img src="img/timeline/louisiana-delegates-1868.jpg" alt="Oscar J. Dunn and African American delegates to the Louisiana constitutional convention, 1868" loading="lazy"><figcaption>Oscar J. Dunn and African American delegates to the Louisiana constitutional convention, 1868</figcaption></figure><figure><img src="img/timeline/first-black-congressmen-1872.jpg" alt="&ldquo;The first colored senator and representatives&rdquo; in Congress, 1872" loading="lazy"><figcaption>&ldquo;The first colored senator and representatives&rdquo; in Congress, 1872</figcaption></figure><figure><img src="img/timeline/sc-legislature.jpg" alt="Members of South Carolina&rsquo;s first legislature after the war" loading="lazy"><figcaption>Members of South Carolina&rsquo;s first legislature after the war</figcaption></figure></div>
-    </div>
+  <nav aria-label="Main">
+    <a href="how-it-happens.html" style="--i:0;--c:var(--pink)"><span>01</span>How It Happens</a>
+    <a href="place-houston.html" style="--i:1;--c:var(--purple)"><span>02</span>Places</a>
+    <a href="history.html" aria-current="page" style="--i:2;--c:var(--yellow)"><span>03</span>Timeline</a>
+    <a href="tracker.html" style="--i:3;--c:var(--green)"><span>04</span>Tracker</a>
+    <a href="voices.html" style="--i:4;--c:var(--blue)"><span>05</span>Voices</a>
+  </nav>
+  <div class="sp-places">
+    <a href="place-houston.html">Houston</a><a href="place-jackson.html">Jackson</a><a href="place-virginia.html">Virginia</a><a href="place-stlouis.html">St. Louis</a>
   </div>
-  <div class="entry">
-    <div class="date">April 14, 1865</div>
-    <div>
-      <h3>The Assassination of Abraham Lincoln · Presidency of Andrew Johnson</h3>
-      <p>Reconstruction formally began when Andrew Johnson was sworn in as the 17th President. Johnson outlined how new state governments would be created. States could manage their own affairs — and some former Confederate states used that latitude to enact the Black codes, laws intended to maintain white supremacy as the law of the land. The codes required Black people to sign yearly labor contracts, guaranteeing white employers cheap and steady labor, and reestablished plantation discipline and control.</p>
-    </div>
-  </div>
-  <div class="entry">
-    <div class="date">1868</div>
-    <div>
-      <h3>&ldquo;Dillon&rsquo;s Rule&rdquo; Introduced</h3>
-      <p>Introduced in a decision by Iowa Supreme Court Justice John F. Dillon, Dillon&rsquo;s Rule holds that localities have only the governing powers a state has explicitly given them by law. Otherwise they have no decisionmaking power whatsoever.</p>
-      <a class="anchorlink" href="place-virginia.html">&rarr; this is Virginia&rsquo;s story</a>
-    </div>
-  </div>
-  <div class="entry">
-    <div class="date">April 13, 1873</div>
-    <div>
-      <h3>The Colfax Massacre</h3>
-      <p>During disputes over the gubernatorial and local parish elections, Black men occupied and set out to defend the courthouse in Colfax, Louisiana, in an attempt to prevent a white supremacist takeover of their local governance. In response, a large white mob &mdash; including members of the Ku Klux Klan and former Confederate soldiers &mdash; surrounded them, fired a cannon, and set fire to the courthouse. Around 150 Black men were murdered defending local power. The Colfax massacre was the deadliest single incident of racial violence of the Reconstruction era.</p>
-      <div class="tlfigs one"><figure><img src="img/timeline/colfax-1873.jpg" alt="The Colfax Massacre, 1873" loading="lazy"><figcaption>The Colfax Massacre, 1873</figcaption></figure></div>
-    </div>
-  </div>
-  <div class="entry">
-    <div class="date">1876</div>
-    <div>
-      <h3>United States v. Cruikshank</h3>
-      <p>After the Colfax massacre, the United States Supreme Court ruled that the federal government could not prosecute private individuals for violating Black citizens&rsquo; rights. According to the Court, the power to protect Black citizens against white supremacist violence and stolen power was held solely by state governments &mdash; which in many places were led near exclusively by white supremacists. Federal protection withdrew, and the states that had just been recaptured were handed sole authority over the people they were disenfranchising.</p>
-    </div>
-  </div>
-</section>
-
-<!-- ERA 3 -->
-<section class="era" id="era3">
-  <div class="era-head"><span class="era-num">3</span><span class="era-name">Post-Reconstruction / “Redemption”</span><span class="era-dates">1875–1900</span></div>
-  <p class="eraintro">The backlash was organized, armed, and legislative. Having lost at the local level, white power moved the decision upward &mdash; to state legislatures and state constitutions, out of reach of the communities it was aimed at.</p>
-  <blockquote class="sidequote">&ldquo;It is one of the oldest tricks in their book.&rdquo;<cite>&mdash; <em>From The Roots</em>, Advancement Project</cite></blockquote>
-  <div class="entry">
-    <div class="date">1875</div>
-    <div>
-      <h3>The First Home Rule State: Missouri</h3>
-      <p>Home rule is the opposite of Dillon&rsquo;s Rule. Home rule allows local governments within a state to largely govern themselves &mdash; but the state keeps the power to deny a locality&rsquo;s authority on certain issues. Missouri&rsquo;s new constitution was the first ever to break from Dillon&rsquo;s Rule, allowing cities with more than 85,000 residents to frame and adopt their own local charters and laws. St. Louis became the first city to take it up.</p>
-      </div>
-  </div>
-  <div class="entry">
-    <div class="date">1875</div>
-    <div>
-      <h3>“Redeemers” Dismantle Local Governance</h3>
-      <p>White paramilitary coalitions across the country calling themselves “Redeemers” took back control of state legislatures and used them to abolish township governments, violently destroying the multiracial democracy Black communities were beginning to build. They rewrote state constitutions to eliminate Black-led governance. Their strategy was disenfranchisement, retrenchment, and the weakening of Black power in order to rebuild their own.</p>
-    </div>
-  </div>
-  <div class="entry">
-    <div class="date">1890</div>
-    <div>
-      <h3>The Mississippi Constitution</h3>
-      <p>Mississippi wrote a constitution designed to disenfranchise Black voters and strip them of any say in their daily lives without explicitly saying so — poll taxes, literacy tests, an understanding clause. Within twenty years, state after state copied it nearly word for word. <strong>One state writes a template; the rest adopt it.</strong></p>
-    </div>
-  </div>
-  <div class="entry">
-    <div class="date">1898</div>
-    <div>
-      <h3>The Wilmington Coup</h3>
-      <p>A duly elected, multiracial local government in Wilmington, North Carolina was overthrown by armed force. Officials were driven out of the city at gunpoint, Black residents were massacred, and the state's largest Black-majority city was permanently remade. It is the only successful coup d'état against a local government in American history.</p>
-    </div>
-  </div>
-</section>
-
-<!-- ERA 4 -->
-<section class="era" id="era4">
-  <div class="era-head"><span class="era-num">4</span><span class="era-name">Jim Crow Era</span><span class="era-dates">1896–1940s</span></div>
-  <p class="eraintro">Jim Crow is usually told as a story of signs and segregated rooms. It was also a story about who was allowed to govern. The court decisions and state constitutions of this era made state override of local Black political power routine rather than exceptional.</p>
-  <div class="entry">
-    <div class="date">1896</div>
-    <div>
-      <h3>Plessy v. Ferguson</h3>
-      <p>The United States Supreme Court ruled that &ldquo;separate but equal&rdquo; was constitutional &mdash; and in so doing not only approved separate bathrooms, separate schools and other overt practices of racial segregation and humiliation, but underscored the broad police power of state governments to control and regulate local health, safety and public order. Plessy established the legal architecture that made state override of local Black political power routine rather than exceptional.</p>
-      <div class="tlfigs"><figure><img src="img/timeline/plessy-judgment-1896.jpg" alt="The judgment in Plessy v. Ferguson, 1896" loading="lazy"><figcaption>The judgment in <em>Plessy v. Ferguson</em>, 1896</figcaption></figure><figure><img src="img/timeline/segregated-waiting-room-1930s.jpg" alt="Sign from a segregated waiting room, 1930s. National Museum of African American History and Culture" loading="lazy"><figcaption>Sign from a segregated waiting room, 1930s. National Museum of African American History and Culture</figcaption></figure></div>
-    </div>
-  </div>
-  <div class="entry">
-    <div class="date">1901</div>
-    <div>
-      <h3>The Alabama Constitution</h3>
-      <p>Written explicitly — by its framers' own stated admission — to establish white supremacy, and drafted to strip local governing authority so thoroughly that Alabama counties still cannot act without state legislative permission today.</p>
-      <a class="anchorlink" href="place-virginia.html">&rarr; a throughline to the legal regime in Virginia</a>
-    </div>
-  </div>
-  <div class="entry">
-    <div class="date">1944</div>
-    <div>
-      <h3>Right to Work Laws</h3>
-      <p>In Florida and Arkansas, a series of laws designed to strip workers of the power to organize made it harder for workers to form unions and negotiate for wages, benefits, and conditions. Rooted in racial capitalism, designed to keep Black and white workers from organizing together for power, and promoted by corporate-funded groups and segregationist politicians. These laws were an early example of how state laws were used to steal local Black and brown power.</p>
-      </div>
-  </div>
-</section>
-
-<!-- ERA 5 -->
-<section class="era" id="era5">
-  <div class="era-head"><span class="era-num">5</span><span class="era-name">Civil Rights Movement</span><span class="era-dates">1950s–1970s</span></div>
-  <p class="eraintro">As Black communities won at the ballot box and in the courts, states answered by taking the decisions away from the places where those wins were happening &mdash; schools, workplaces, city councils.</p>
-  <blockquote class="sidequote">&ldquo;The methods have changed but the purpose remains the same.&rdquo;<cite>&mdash; <em>From The Roots</em>, Advancement Project</cite></blockquote>
-  <div class="entry">
-    <div class="date">1953</div>
-    <div>
-      <h3>Landmark Reforms Surrounding Home Rule</h3>
-      <p>The American Municipal Association — later the National League of Cities — published the most recent proposed reform of home rule, prompting states to update their constitutions and broaden local initiative power. <em>Modern Constitutional Provisions for Municipal Home Rule</em> reversed the traditional Dillon's Rule assumption, holding that home rule should be a default rather than something states granted. But it also held that states should keep broad authority to structure or override local law.</p>
-      </div>
-  </div>
-  <div class="entry">
-    <div class="date">1956–1959</div>
-    <div>
-      <h3>Massive Resistance</h3>
-      <p>After <em>Brown v. Board of Education</em> overruled <em>Plessy v. Ferguson</em> and ruled that &ldquo;separate,&rdquo; segregated schools were in fact not &ldquo;equal,&rdquo; Virginia&rsquo;s legislature stripped local school boards of the authority to desegregate and seized control of pupil assignment statewide. When some localities moved to integrate anyway, the state closed their public schools entirely rather than let a local decision stand.</p>
-      <div class="tlfigs one"><figure><img src="img/timeline/segregationist-voting-guide-1957.jpg" alt="A segregationist voting guide, 1957" loading="lazy"><figcaption>A segregationist voting guide, 1957</figcaption></figure></div>
-      <a class="anchorlink" href="place-virginia.html">&rarr; The continuing fight for home rule in Virginia</a>
-      <a class="anchorlink" href="place-houston.html">&rarr; The active state takeover of schools in Houston</a>
-    </div>
-  </div>
-  <div class="entry">
-    <div class="date">1975–1980</div>
-    <div>
-      <h3>Mobile v. Bolden Upholds Voting Maps that Dilute Black Votes</h3>
-      <p>In 1975, the Non-Partisan Voters&rsquo; League sued, alleging that Mobile, Alabama&rsquo;s at-large form of government diluted the local Black vote in violation of the 15th Amendment&rsquo;s extension of voting rights to freed slaves and the Voting Rights Act. An at-large government elects council members by the entire city population rather than by district. The United States Supreme Court, however, rejected the lawsuit and held &mdash; against all evidence to the contrary &mdash; that at-large elections are racially neutral.</p>
-    </div>
-  </div>
-</section>
-
-<!-- ERA 6 -->
-<section class="era" id="era6">
-  <div class="era-head"><span class="era-num">6</span><span class="era-name">The Rise of Capitalism and Corporations</span><span class="era-dates">1980s–1990s</span></div>
-  <p class="eraintro">Corporations discovered what segregationists already knew: if you cannot win in a city, you can go over its head. Industry money turned the override from a political weapon into a business strategy.</p>
-  <div class="entry">
-    <div class="date">1980s</div>
-    <div>
-      <h3>Smoke Bans</h3>
-      <p>When local governments began adopting smoke-free public areas for public health, the tobacco industry responded by promoting and using the same laws that enabled stolen power to protect its own bottom line. Many of the anti-smoking regulations they targeted were in majority-Black cities.</p>
-    </div>
-  </div>
-  <div class="entry">
-    <div class="date">1989</div>
-    <div>
-      <h3>New Jersey takes over Jersey City schools</h3>
-      <p>The first state takeover of a local school district in American history. Within a decade the mechanism had spread to Cleveland, Baltimore, Chicago, Detroit, and dozens more — overwhelmingly districts serving Black and brown students. <strong></strong></p>
-      <a class="anchorlink" href="place-houston.html">&rarr; Explore how this is happening in Houston today</a>
-    </div>
-  </div>
-</section>
-
-<!-- ERA 7 -->
-<section class="era" id="era7">
-  <div class="era-head"><span class="era-num">7</span><span class="era-name">ALEC and Nationalized Preemption</span><span class="era-dates">2000s–2010s</span></div>
-  <p class="eraintro"><strong>The American Legislative Exchange Council &mdash; ALEC &mdash;</strong> is a powerful lobbying group responsible for a significant number of preemption bills across the country. It drafts what it calls &ldquo;model policies&rdquo; and sends them to multiple states. You can usually tell ALEC is behind a bill when numerous states introduce legislation on the same topic in almost identical language. ALEC rose to power in the 1980s and 1990s, and became increasingly involved in blocking growth and reform in labor, housing, gun control and climate movements in the 21st century.</p>
-  <blockquote class="sidequote">&ldquo;None of this is random.&rdquo;<cite>&mdash; <em>From The Roots</em>, Advancement Project</cite></blockquote>
-  <div class="entry">
-    <div class="date">2000s</div>
-    <div>
-      <h3>The Fight for $15 Movement</h3>
-      <p>Local movements to raise the minimum wage began appearing across the country. ALEC responded by offering strategic planning to state lawmakers who opposed higher wages on how to use state law to override local decisionmaking. Since the movement was named, 25 states have passed legislation overriding higher local minimum wages.</p>
-      </div>
-  </div>
-  <div class="entry">
-    <div class="date">2011</div>
-    <div>
-      <h3>Florida Passes their Landmark Punitive Firearms Law</h3>
-      <p>Florida passed a bill threatening lawsuits against city officials who enact gun safety rules. Now located in section 790.33 of the Florida Statutes, the law severely restricts local authority over firearms. Any existing or future local action is declared null and void, and local officials who attempt to legislate can be held personally liable and removed from office.</p>
-      </div>
-  </div>
-  <div class="entry">
-    <div class="date">2011–2014</div>
-    <div>
-      <h3>Michigan's emergency managers · Flint</h3>
-      <p>Michigan gave the state power to install appointed emergency managers who could override or replace elected local government outright. At the peak of this effort, a majority of Michigan&rsquo;s Black residents lived under a government they had not elected &mdash; while most white residents remained in control of their lives and decisions. In Flint, an appointed manager&rsquo;s decision poisoned the city&rsquo;s water supply. Voters repealed the law by referendum in 2012; the legislature passed a near-identical replacement weeks later.</p>
-      <a class="anchorlink" href="place-jackson.html">&rarr; Explore the current state takeover of majority-Black Jackson, Mississippi&rsquo;s water, courts and police</a>
-    </div>
-  </div>
-  <div class="entry">
-    <div class="date">2016</div>
-    <div>
-      <h3>Arizona Passes SB 1487</h3>
-      <p>Arizona passed a law allowing the state to withhold funding from “noncompliant” cities: localities that pass legislation or take official action the state considers in violation of state law or the constitution (read: disapproves of).</p>
-      </div>
-  </div>
-</section>
-
-<!-- ERA 8 -->
-<section class="era" id="era8">
-  <div class="era-head"><span class="era-num">8</span><span class="era-name">Preemption on the Rise</span><span class="era-dates">2020–2024</span></div>
-  <p class="eraintro">The uprisings of 2020 were met with legislative backlash. This is the period when the volume becomes impossible to explain as coincidence: hundreds of bills a session, filed across dozens of states, on the same handful of subjects.</p>
-  <div class="entry">
-    <div class="date">Summer–Fall 2020</div>
-    <div>
-      <h3>Legislative Backlash Follows Uprisings After George Floyd's Death</h3>
-      <p>Millions saw the video of the murder of George Floyd, a Black man in Minneapolis, at the hands of police. They took to the streets against racism and police violence. While the overwhelming majority of protests were peaceful, states responded by passing laws blocking police reform at the local level.</p>
-    </div>
-  </div>
-  <div class="entry">
-    <div class="date">Late 2020</div>
-    <div>
-      <h3>COVID-19 Denialism Risks Public Health Protections Nationwide</h3>
-      <p>The pandemic produced temporary protections for millions, including a federal eviction moratorium that kept families housed. As patience wore thin, the moratorium and other public health rules — including local mask mandates — were challenged in courts and legislatures. Mask bans have often been used as anti-protest legislation, and some states passed bans with no public health exemption at all.</p>
-    </div>
-  </div>
-  <div class="entry">
-    <div class="date">2022–2024</div>
-    <div>
-      <h3>Legislative Sessions Feature a Severe Uptick in Preemption Bills</h3>
-      <p>Preemption legislation exploded across the country: 42 states introduced more than 650 bills. They banned water breaks for outdoor workers in Florida, stripped local control over housing and labor in Texas (HB 2127), and banned teaching students about race and gender in history. These bills increasingly carried criminal penalties, fines, and funding threats for anyone who legislated on issues their state had put off-limits.</p>
-    </div>
-  </div>
-</section>
-
-<!-- ERA 9 -->
-<section class="era" id="era9">
-  <div class="era-head"><span class="era-num">9</span><span class="era-name">The Current Landscape</span><span class="era-dates">2020s–Now</span></div>
-  <p class="eraintro">This is now. The takeovers on this list are running today, in real cities, against people who are still organizing against them.</p>
-  <blockquote class="sidequote">&ldquo;In a democratic environment, that would be us. However, in this takeover environment, our voices have been displaced.&rdquo;<cite>&mdash; Toshiba Dixon, Houston parent</cite></blockquote>
-  <div class="entry">
-    <div class="date">2020s–Now</div>
-    <div>
-      <h3>Rises in Educational Preemption</h3>
-      <p>At least 15 states have passed laws banning or restricting what public schools may teach about race, gender, or systemic oppression. These efforts whitewash the nation's history and silence local school boards run by, or serving, communities of color.</p>
-    </div>
-  </div>
-  <div class="entry">
-    <div class="date">2023</div>
-    <div>
-      <h3>Texas takes Houston · Mississippi takes Jackson's courts</h3>
-      <p>The Texas Education Agency removed Houston&rsquo;s elected school board and installed a Board of Managers it appointed, to steal power from local schools educating 180,000+ students, most of them Black and Latine. In the same period, Mississippi&rsquo;s HB 1020 installed state-appointed judges and prosecutors in Hinds County (Jackson) and expanded a state-controlled police force.</p>
-      <a class="anchorlink" href="place-houston.html">&rarr; Educational theft in Houston</a>
-    <a class="anchorlink" href="place-jackson.html">&rarr; State police takeover in Jackson, Mississippi</a>
-    </div>
-  </div>
-  <div class="entry">
-    <div class="date">January 20, 2025</div>
-    <div>
-      <h3>Endless Legislative Attacks on Communities Through Preemption</h3>
-      <p>As of May 2025, the Local Solutions Support Center had tracked more than 685 introduced preemption bills, with 58 passed and 24 awaiting governors' signatures. Immigration enforcement is the largest single category of bills passed: many states have banned their cities from declaring themselves sanctuary jurisdictions or from refusing 287(g) agreements — the arrangements that pull local police and sheriffs into federal immigration enforcement. Other categories include bans on DEI programs in higher education, public health, “Death Star” bills that eliminate local authority across a wide range of issues at once, and elections.</p>
-    </div>
-  </div>
-  <div class="entry">
-    <div class="date">March 26, 2025</div>
-    <div>
-      <h3>Missouri State Legislature Passes HB 495</h3>
-      <p>HB 495 seized control of the St. Louis Metropolitan Police Department and handed it to a state-appointed board, meaning the state now runs a city's police department. The state also controls police funding and limits the oversight the community fought for after the killing of 18-year-old Michael Brown in 2014. St. Louis is a predominantly Black city whose majority-white state legislature now controls its police department.</p>
-    </div>
-  </div>
-</section>
-
-<section class="pullrow">
-  <p class="pull">Preemption is being used today just as it was post-Reconstruction — for silencing Black and brown communities and stopping us from fighting for justice, power, and local autonomy.</p>
-  <p style="color:var(--muted);font-size:13.5px;margin-top:16px">— <em>From The Roots</em>, Advancement Project</p>
-</section>
-
-</main>
-
-
-<section class="mv" id="whythese" style="color:#EDE3D2"><h2>One more thing you should be able to see from here.</h2>
-  <p>The cities on the receiving end of stolen power are disproportionately Black, brown, and immigrant. The legal mechanism has been aimed at the same communities for a hundred and fifty years — through Reconstruction, Redemption, Jim Crow, right-to-work, Massive Resistance, emergency managers, and into this legislative session.</p>
-  <div class="banner"><p>It is a racial-control story wearing a partisan suit.</p></div></section>
-<footer class="pcpfoot">
-  <div class="fclose"><div class="cwrap"><p>They don&rsquo;t attack what doesn&rsquo;t matter.</p></div></div>
-  <div class="fgrid">
-    <div><h4>The site</h4>
-      <a href="how-it-happens.html">How It Happens</a><a href="history.html">Timeline</a><a href="tracker.html">Tracker</a><a href="voices.html">Voices</a><a href="find-your-campaign.html">Find your campaign</a></div>
-    <div><h4>Places</h4><a href="place-houston.html">Houston</a><a href="place-jackson.html">Jackson</a><a href="place-virginia.html">Virginia</a><a href="place-stlouis.html">St. Louis</a></div>
-    <div><h4>Read</h4>
-      <a href="#">From The Roots &mdash; the zine</a><a href="history.html">The preemption timeline</a><a href="#">For journalists</a><a href="#">Sample testimony</a></div>
-    <div><h4>Join</h4>
-      <a href="find-your-campaign.html">Campaigns near you</a><a href="#">Campaign updates</a><a href="#">Partner with us</a><a href="#">Tell us your story</a></div>
-    <div><h4>Advancement Project</h4>
-      <a href="about.html">About this project</a><a href="#">Contact</a><a href="#">Espa&ntilde;ol &mdash; the full site</a><a href="#">Accessibility</a></div>
-  </div>
-  <div class="fbase"><div class="cwrap">
-    <span>Advancement Project &middot; People-Centered Power &middot; built with Zealous</span>
-    <span>Prototype &middot; September 2026</span>
-  </div></div>
-</footer>
+</div>
 <script>
-(function(){
-  var eras=[].slice.call(document.querySelectorAll('section.era'));
-  var chips=[].slice.call(document.querySelectorAll('#botnav .erabar a'));
-  function current(){
-    var idx=0;
-    eras.forEach(function(el,i){ if(el.getBoundingClientRect().top<=200) idx=i; });
-    return idx;
-  }
-  function jump(i){
-    i=Math.max(0,Math.min(eras.length-1,i));
-    eras[i].scrollIntoView({behavior:'smooth'});
-  }
-  document.getElementById('enext').onclick=function(){jump(current()+1)};
-  document.getElementById('eprev').onclick=function(){jump(current()-1)};
-  document.getElementById('etop').onclick=function(){window.scrollTo({top:0,behavior:'smooth'})};
-  function tick(){
-    var c=current();
-    chips.forEach(function(a,i){a.classList.toggle('on',i===c)});
-  }
-  window.addEventListener('scroll',tick,{passive:true}); tick();
+(function(){var d=document,sheet=d.getElementById('sheet'),mb=d.getElementById('menuBtn'),cb=d.getElementById('sheetClose');
+function set(o){sheet.classList.toggle('open',o);mb.setAttribute('aria-expanded',o);(o?cb:mb).focus();}
+mb.addEventListener('click',function(){set(true)});cb.addEventListener('click',function(){set(false)});
+/* while the menu is open, keep the timeline's own keyboard and wheel controls quiet */
+['keydown','keyup','wheel'].forEach(function(t){window.addEventListener(t,function(e){if(!sheet.classList.contains('open'))return;if(t==='keydown'&&e.key==='Escape')set(false);e.stopImmediatePropagation();},true);});
+})();
+</script>
+<script>
+const IMG={"congress": "img/timeline/congress.jpg", "colfax": "img/timeline/colfax.jpg", "plessy": "img/timeline/plessy.jpg", "voting": "img/timeline/voting.jpg", "congressOv": "img/timeline/congressOv.webp", "dunn": "img/timeline/dunn.webp", "radicals": "img/timeline/radicals.webp"};
+Object.assign(IMG,{"auction": "img/timeline/auction.webp", "smith": "img/timeline/smith.webp", "slave": "img/timeline/slave.webp", "johnson": "img/timeline/johnson.webp", "laws": "img/timeline/laws.webp", "postcard": "img/timeline/postcard.webp", "dillon": "img/timeline/dillon.webp", "waite": "img/timeline/waite.webp", "missouri": "img/timeline/missouri.webp", "toc": "img/timeline/toc.webp", "farm": "img/timeline/farm.webp", "school": "img/timeline/school.webp", "union": "img/timeline/union.webp", "klan": "img/timeline/klan.webp", "wilm": "img/timeline/wilm.webp", "mont": "img/timeline/mont.webp", "button": "img/timeline/button.webp", "sign": "img/timeline/sign.webp", "brown": "img/timeline/brown.webp", "sncc": "img/timeline/sncc.webp", "bolden": "img/timeline/bolden.webp", "fight": "img/timeline/fight.webp", "m09": "img/timeline/m09.webp", "f13": "img/timeline/f13.webp", "t17": "img/timeline/t17.webp", "h18": "img/timeline/h18.webp", "d20": "img/timeline/d20.webp", "m21": "img/timeline/m21.webp", "k22": "img/timeline/k22.webp", "g23": "img/timeline/g23.webp", "e24": "img/timeline/e24.webp", "t26": "img/timeline/t26.webp", "sinc": "img/timeline/sinc.webp", "hisd": "img/timeline/hisd.webp", "guard": "img/timeline/guard.webp", "pai": "img/timeline/pai.webp", "usace": "img/timeline/usace.webp", "jnk": "img/timeline/jnk.webp", "dc": "img/timeline/dc.webp", "jam": "img/timeline/jam.webp", "pd": "img/timeline/pd.webp", "ht0": "img/timeline/ht0.png", "ht2": "img/timeline/ht2.png", "ht3": "img/timeline/ht3.png", "ht5": "img/timeline/ht5.png", "ht6": "img/timeline/ht6.png", "ht7": "img/timeline/ht7.png", "ht9": "img/timeline/ht9.png", "ht11": "img/timeline/ht11.png", "ht13": "img/timeline/ht13.png", "ht15": "img/timeline/ht15.png", "ht18": "img/timeline/ht18.png", "ht22": "img/timeline/ht22.png", "ht8": "img/timeline/ht8.png", "ht12": "img/timeline/ht12.png", "ht16": "img/timeline/ht16.png", "ht17": "img/timeline/ht17.png", "ht19": "img/timeline/ht19.png", "ht20": "img/timeline/ht20.png", "ht21": "img/timeline/ht21.png", "ht23": "img/timeline/ht23.png", "ht25": "img/timeline/ht25.png", "ht26": "img/timeline/ht26.png", "ht27": "img/timeline/ht27.png", "ht28": "img/timeline/ht28.png", "ht1": "img/timeline/ht1.png", "ht4": "img/timeline/ht4.png", "ht10": "img/timeline/ht10.png", "ht14": "img/timeline/ht14.png"});
+const C={ink:'#1A1A1A',paper:'#FDF9F9',green:'#85D590',pink:'#FFCFEB',blue:'#ABD1FF',pinkHot:'#FFA8DD',pinkNum:'#FCCDE9',coral:'#FF957C',purple:'#D396FF',yellow:'#FFD05F'};
+const ERAS=[
+ {name:'Pre-Civil War',yrs:'Pre-1865',bg:C.ink,ac:C.coral,band:C.coral,ev:C.coral,x0:560,zmin:1280,fg:C.paper,title:'PRECivil\nWar',ts:214,start:'PRE 1865',
+  intro:'Before there was a fight over local power, there was a system built to make sure Black people had none at all. Every mechanism that follows — the override, the takeover, the appointed board — is a descendant of this arrangement.'},
+ {name:'The Reconstruction Era',yrs:'1865–1877',bg:C.green,ac:C.pink,nc:C.pinkNum,band:C.green,ev:C.green,fg:C.ink,title:'the\nreCONSTRUCTion\nera',ts:150,start:'1865',
+  intro:'For a brief window, Black communities across the South built and ran things: schools, hospitals, town governments, local law. This era is the high-water mark of what was possible — and the beginning of the legal architecture built to end it.'},
+ {name:'Post-Reconstruction / “Redemption”',yrs:'1875–1900',bg:C.pink,ac:C.green,band:C.pink,ev:C.pink,fg:C.ink,title:'POSTreconstruction.\n“Redemption”',ts:180,start:'1875',
+  q:['It is one of the oldest tricks in their book.','From The Roots, Advancement Project'],
+  intro:'The backlash was organized, armed, and legislative. Having lost at the local level, white power moved the decision upward — to state legislatures and state constitutions, out of reach of the communities it was aimed at.'},
+ {name:'Jim Crow Era',yrs:'1896–1940s',bg:C.blue,ac:C.coral,band:C.blue,ev:C.blue,fg:C.ink,title:'JIM CROW\nera',ts:180,start:'1896',
+  intro:'Jim Crow is usually told as a story of signs and segregated rooms. It was also a story about who was allowed to govern. The court decisions and state constitutions of this era made state override of local Black political power routine rather than exceptional.'},
+ {name:'Civil Rights Movement',yrs:'1950s–1970s',bg:C.coral,ac:C.blue,band:C.coral,ev:C.coral,fg:C.ink,title:'civil rights\nMOVEMENT',ts:180,start:'1953',
+  q:['The methods have changed but the purpose remains the same.','From The Roots, Advancement Project'],
+  intro:'As Black communities won at the ballot box and in the courts, states answered by taking the decisions away from the places where those wins were happening — schools, workplaces, city councils.'},
+ {name:'The Rise of Capitalism and Corporations',yrs:'1980s–1990s',bg:C.purple,ac:C.yellow,band:C.purple,ev:C.purple,fg:C.ink,title:'the rise of\nCAPITALISM AND\nCORPORATIONS',ts:150,start:'1980',high:true,
+  intro:'Corporations discovered what segregationists already knew: if you cannot win in a city, you can go over its head. Industry money turned the override from a political weapon into a business strategy.'},
+ {name:'ALEC and Nationalized Preemption',yrs:'2000s–2010s',bg:C.yellow,ac:C.purple,band:C.yellow,ev:C.yellow,fg:C.ink,title:'ALEC and\nnationalized\nPREEMPTION',ts:150,start:'2000',
+  q:['None of this is random.','From The Roots, Advancement Project'],
+  intro:'The American Legislative Exchange Council — ALEC — drafts “model policies” and sends them to multiple states. You can usually tell ALEC is behind a bill when numerous states introduce legislation on the same topic in almost identical language.'},
+ {name:'Preemption on the Rise',yrs:'2020–2024',bg:C.green,ac:C.pink,band:C.green,ev:C.green,fg:C.ink,title:'PREEMPTION\non the rise',ts:180,start:'2020',
+  intro:'The uprisings of 2020 were met with legislative backlash. This is the period when the volume becomes impossible to explain as coincidence: hundreds of bills a session, filed across dozens of states, on the same handful of subjects.'},
+ {name:'The Current Landscape',yrs:'2020s–Now',bg:C.ink,ac:C.pink,nc:C.pink,qm:C.green,band:C.pink,ev:C.pink,fg:C.paper,title:'the current\nLANDSCAPE',ts:180,start:'2020s',
+  q:['In a democratic environment, that would be us. However, in this takeover environment, our voices have been displaced.','Toshiba Dixon, Houston parent'],
+  intro:'This is now. The takeovers on this list are running today, in real cities, against people who are still organizing against them.'}
+];
+// [era, date, title (UPPER = heavy, lower = light), short label, text, image key, caption]
+const EV=[
+[0,'Pre-1865','the ORIGINAL POWER GRAB','the original POWER GRAB','Before 1865, Black people in the United States had no legal personhood. Slavery meant total control over Black life, enforced by law and upheld by violence. Black people were denied all rights to self-governance, land ownership, and power. Plantation owners in the South exercised total legal and economic control. State and local governments were organized entirely around the preservation of white supremacy.'],
+[1,'April 9, 1865','the end of the CIVIL WAR','the end of the CIVIL WAR','Communities of newly freed and formerly enslaved people began building power for themselves. They built schools and hospitals. They gained political, social, and economic power. They were elected to local and state offices, passed legislation, voted, and organized for one another.','congress','“The first colored senator and representatives” in Congress, 1872'],
+[1,'April 14, 1865','the assassination of abraham LINCOLN · presidency of andrew JOHNSON','the ASSASSINATION','Reconstruction formally began when Andrew Johnson was sworn in as the 17th President. Johnson outlined how new state governments would be created. States could manage their own affairs — and some former Confederate states used that latitude to enact the Black codes, laws intended to maintain white supremacy as the law of the land. The codes required Black people to sign yearly labor contracts, guaranteeing white employers cheap and steady labor, and reestablished plantation discipline and control.'],
+[1,'1868','“DILLON’S RULE” introduced','“DILLON’S RULE”','Introduced in a decision by Iowa Supreme Court Justice John F. Dillon, Dillon’s Rule holds that localities have only the governing powers a state has explicitly given them by law. Otherwise they have no decisionmaking power whatsoever.'],
+[1,'April 13, 1873','the COLFAX MASSACRE','the COLFAX MASSACRE','During disputes over the gubernatorial and local parish elections, Black men occupied and set out to defend the courthouse in Colfax, Louisiana, in an attempt to prevent a white supremacist takeover of their local governance. In response, a large white mob — including members of the Ku Klux Klan and former Confederate soldiers — surrounded them, fired a cannon, and set fire to the courthouse. Around 150 Black men were murdered defending local power. The Colfax massacre was the deadliest single incident of racial violence of the Reconstruction era.','colfax','The Colfax Massacre, 1873'],
+[1,'1876','united states v. CRUIKSHANK','u.s. v. CRUIKSHANK','After the Colfax massacre, the United States Supreme Court ruled that the federal government could not prosecute private individuals for violating Black citizens’ rights. According to the Court, the power to protect Black citizens against white supremacist violence and stolen power was held solely by state governments — which in many places were led near exclusively by white supremacists. Federal protection withdrew, and the states that had just been recaptured were handed sole authority over the people they were disenfranchising.'],
+[2,'1875','the first HOME RULE state: MISSOURI','missouri HOME RULE','Home rule is the opposite of Dillon’s Rule. Home rule allows local governments within a state to largely govern themselves — but the state keeps the power to deny a locality’s authority on certain issues. Missouri’s new constitution was the first ever to break from Dillon’s Rule, allowing cities with more than 85,000 residents to frame and adopt their own local charters and laws. St. Louis became the first city to take it up.'],
+[2,'1875','“REDEEMERS” dismantle local governance','the “REDEEMERS”','White paramilitary coalitions across the country calling themselves “Redeemers” took back control of state legislatures and used them to abolish township governments, violently destroying the multiracial democracy Black communities were beginning to build. They rewrote state constitutions to eliminate Black-led governance. Their strategy was disenfranchisement, retrenchment, and the weakening of Black power in order to rebuild their own.'],
+[2,'1890','the MISSISSIPPI CONSTITUTION','mississippi CONSTITUTION','Mississippi wrote a constitution designed to disenfranchise Black voters and strip them of any say in their daily lives without explicitly saying so — poll taxes, literacy tests, an understanding clause. Within twenty years, state after state copied it nearly word for word. One state writes a template; the rest adopt it.'],
+[2,'1898','the WILMINGTON COUP','the WILMINGTON COUP','A duly elected, multiracial local government in Wilmington, North Carolina was overthrown by armed force. Officials were driven out of the city at gunpoint, Black residents were massacred, and the state’s largest Black-majority city was permanently remade. It is the only successful coup d’état against a local government in American history.'],
+[3,'1896','PLESSY v. FERGUSON','PLESSY v. FERGUSON','The United States Supreme Court ruled that “separate but equal” was constitutional — and in so doing not only approved separate bathrooms, separate schools and other overt practices of racial segregation and humiliation, but underscored the broad police power of state governments to control and regulate local health, safety and public order. Plessy established the legal architecture that made state override of local Black political power routine rather than exceptional.','plessy','The judgment in Plessy v. Ferguson, 1896'],
+[3,'1901','the ALABAMA CONSTITUTION','alabama CONSTITUTION','Written explicitly — by its framers’ own stated admission — to establish white supremacy, and drafted to strip local governing authority so thoroughly that Alabama counties still cannot act without state legislative permission today.'],
+[3,'1944','RIGHT TO WORK laws','RIGHT TO WORK laws','In Florida and Arkansas, a series of laws designed to strip workers of the power to organize made it harder for workers to form unions and negotiate for wages, benefits, and conditions. Rooted in racial capitalism, designed to keep Black and white workers from organizing together for power, and promoted by corporate-funded groups and segregationist politicians. These laws were an early example of how state laws were used to steal local Black and brown power.'],
+[4,'1953','landmark reforms surrounding HOME RULE','HOME RULE reforms','The American Municipal Association — later the National League of Cities — published the most recent proposed reform of home rule, prompting states to update their constitutions and broaden local initiative power. Modern Constitutional Provisions for Municipal Home Rule reversed the traditional Dillon’s Rule assumption, holding that home rule should be a default rather than something states granted. But it also held that states should keep broad authority to structure or override local law.'],
+[4,'1956–1959','MASSIVE RESISTANCE','MASSIVE RESISTANCE','After Brown v. Board of Education overruled Plessy v. Ferguson and ruled that “separate,” segregated schools were in fact not “equal,” Virginia’s legislature stripped local school boards of the authority to desegregate and seized control of pupil assignment statewide. When some localities moved to integrate anyway, the state closed their public schools entirely rather than let a local decision stand.','voting','A segregationist voting guide, 1957'],
+[4,'1975–1980','MOBILE v. BOLDEN upholds voting maps that dilute black votes','MOBILE v. BOLDEN','In 1975, the Non-Partisan Voters’ League sued, alleging that Mobile, Alabama’s at-large form of government diluted the local Black vote in violation of the 15th Amendment’s extension of voting rights to freed slaves and the Voting Rights Act. An at-large government elects council members by the entire city population rather than by district. The United States Supreme Court, however, rejected the lawsuit and held — against all evidence to the contrary — that at-large elections are racially neutral.'],
+[5,'1980s','SMOKE BANS','SMOKE BANS','When local governments began adopting smoke-free public areas for public health, the tobacco industry responded by promoting and using the same laws that enabled stolen power to protect its own bottom line. Many of the anti-smoking regulations they targeted were in majority-Black cities.'],
+[5,'1989','new jersey takes over JERSEY CITY SCHOOLS','JERSEY CITY schools','The first state takeover of a local school district in American history. Within a decade the mechanism had spread to Cleveland, Baltimore, Chicago, Detroit, and dozens more — overwhelmingly districts serving Black and brown students.'],
+[6,'2000s','the FIGHT FOR $15 movement','FIGHT FOR $15','Local movements to raise the minimum wage began appearing across the country. ALEC responded by offering strategic planning to state lawmakers who opposed higher wages on how to use state law to override local decisionmaking. Since the movement was named, 25 states have passed legislation overriding higher local minimum wages.'],
+[6,'2011','florida passes their landmark PUNITIVE FIREARMS law','florida FIREARMS LAW','Florida passed a bill threatening lawsuits against city officials who enact gun safety rules. Now located in section 790.33 of the Florida Statutes, the law severely restricts local authority over firearms. Any existing or future local action is declared null and void, and local officials who attempt to legislate can be held personally liable and removed from office.'],
+[6,'2011–2014','michigan’s EMERGENCY MANAGERS · FLINT','EMERGENCY MANAGERS','Michigan gave the state power to install appointed emergency managers who could override or replace elected local government outright. At the peak of this effort, a majority of Michigan’s Black residents lived under a government they had not elected — while most white residents remained in control of their lives and decisions. In Flint, an appointed manager’s decision poisoned the city’s water supply. Voters repealed the law by referendum in 2012; the legislature passed a near-identical replacement weeks later.'],
+[6,'2016','arizona passes SB 1487','arizona SB 1487','Arizona passed a law allowing the state to withhold funding from “noncompliant” cities: localities that pass legislation or take official action the state considers in violation of state law or the constitution (read: disapproves of).'],
+[7,'Summer–Fall 2020','LEGISLATIVE BACKLASH follows uprisings after george floyd’s death','LEGISLATIVE BACKLASH','Millions saw the video of the murder of George Floyd, a Black man in Minneapolis, at the hands of police. They took to the streets against racism and police violence. While the overwhelming majority of protests were peaceful, states responded by passing laws blocking police reform at the local level.'],
+[7,'Late 2020','COVID-19 DENIALISM risks public health protections nationwide','covid-19 DENIALISM','The pandemic produced temporary protections for millions, including a federal eviction moratorium that kept families housed. As patience wore thin, the moratorium and other public health rules — including local mask mandates — were challenged in courts and legislatures. Mask bans have often been used as anti-protest legislation, and some states passed bans with no public health exemption at all.'],
+[7,'2022–2024','legislative sessions feature a severe uptick in PREEMPTION BILLS','the PREEMPTION UPTICK','Preemption legislation exploded across the country: 42 states introduced more than 650 bills. They banned water breaks for outdoor workers in Florida, stripped local control over housing and labor in Texas (HB 2127), and banned teaching students about race and gender in history. These bills increasingly carried criminal penalties, fines, and funding threats for anyone who legislated on issues their state had put off-limits.'],
+[8,'2020s–Now','rises in EDUCATIONAL PREEMPTION','EDUCATIONAL preemption','At least 15 states have passed laws banning or restricting what public schools may teach about race, gender, or systemic oppression. These efforts whitewash the nation’s history and silence local school boards run by, or serving, communities of color.'],
+[8,'2023','texas takes HOUSTON · mississippi takes JACKSON’S courts','HOUSTON and JACKSON','The Texas Education Agency removed Houston’s elected school board and installed a Board of Managers it appointed, to steal power from local schools educating 180,000+ students, most of them Black and Latine. In the same period, Mississippi’s HB 1020 installed state-appointed judges and prosecutors in Hinds County (Jackson) and expanded a state-controlled police force.'],
+[8,'January 20, 2025','ENDLESS legislative attacks on communities through preemption','ENDLESS attacks','As of May 2025, the Local Solutions Support Center had tracked more than 685 introduced preemption bills, with 58 passed and 24 awaiting governors’ signatures. Immigration enforcement is the largest single category of bills passed: many states have banned their cities from declaring themselves sanctuary jurisdictions or from refusing 287(g) agreements. Other categories include bans on DEI programs in higher education, public health, “Death Star” bills that eliminate local authority across a wide range of issues at once, and elections.'],
+[8,'March 26, 2025','missouri state legislature passes HB 495','missouri HB 495','HB 495 seized control of the St. Louis Metropolitan Police Department and handed it to a state-appointed board, meaning the state now runs a city’s police department. The state also controls police funding and limits the oversight the community fought for after the killing of 18-year-old Michael Brown in 2014. St. Louis is a predominantly Black city whose majority-white state legislature now controls its police department.']
+];
+
+Object.entries({"0": "ht0", "2": "ht2", "3": "ht3", "5": "ht5", "6": "ht6", "7": "ht7", "9": "ht9", "11": "ht11", "13": "ht13", "15": "ht15", "18": "ht18", "22": "ht22", "8": "ht8", "12": "ht12", "16": "ht16", "17": "ht17", "19": "ht19", "20": "ht20", "21": "ht21", "23": "ht23", "25": "ht25", "26": "ht26", "27": "ht27", "28": "ht28", "1": "ht1", "4": "ht4", "10": "ht10", "14": "ht14"}).forEach(([k,v])=>{EV[k][5]=v;});
+const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+// Bayard voice: uppercase runs = heavy, lowercase runs = light
+function bay(str){let out='',cur=null,buf='';const flush=()=>{if(buf)out+=`<span class="${cur==='l'?'bl':'bb'}">${esc(buf).replace(/\n/g,'<br>')}</span>`;buf='';};
+ for(const ch of str){const t=/\p{Lu}/u.test(ch)?'b':/\p{Ll}/u.test(ch)?'l':null;if(t&&cur&&t!==cur){flush();}if(t)cur=t;if(!cur)cur='b';buf+=ch;}flush();return out;}
+
+// runtime halftone (dots on a 45° grid), like the Figma plugin
+const htCache={};
+function halftone(key,fine){const ck=key+(fine?':f':'');if(htCache[ck])return Promise.resolve(htCache[ck]);return new Promise(res=>{const im=new Image();im.onload=()=>{
+ const W=im.naturalWidth,H=im.naturalHeight;const src=document.createElement('canvas');src.width=W;src.height=H;const sx=src.getContext('2d');sx.drawImage(im,0,0);const d=sx.getImageData(0,0,W,H).data;
+ const S=Math.max(1,(fine?2000:1600)/W);const out=document.createElement('canvas');out.width=W*S;out.height=H*S;const o=out.getContext('2d');o.fillStyle='#fff';o.fillRect(0,0,out.width,out.height);o.fillStyle='#111';
+ const cell=fine?Math.max(1.8,W/300):Math.max(2.4,W/170);const a=Math.PI/4,ca=Math.cos(a),sa=Math.sin(a);const R=Math.hypot(W,H);
+ for(let u=-R;u<R;u+=cell){for(let v=-R;v<R;v+=cell){const x=u*ca-v*sa+W/2,y=u*sa+v*ca+H/2;if(x<0||y<0||x>=W||y>=H)continue;const i=((y|0)*W+(x|0))*4;let l=(d[i]*.3+d[i+1]*.59+d[i+2]*.11)/255;l=Math.min(1,Math.max(0,(l-.08)*1.12));
+  const r=cell*.72*Math.sqrt(1-l);if(r<.25)continue;o.beginPath();o.arc(x*S,y*S,r*S,0,Math.PI*2);o.fill();}}
+ htCache[ck]=out.toDataURL('image/png');res(htCache[ck]);};im.src=IMG[key];});}
+
+// build strip
+const track=document.getElementById('track');const evEls=[];const eraEls=[];
+ERAS.forEach((e,i)=>{
+ const n=String(i+1).padStart(2,'0');
+ const p=document.createElement('section');p.className='panel';p.id='chapter-'+(i+1);
+ const tl=e.title.split('\n'),tTop=633.5-tl.length*e.ts*.7/2;
+ p.style.cssText=`--bg:${e.bg};--ac:${e.ac};--nc:${e.nc||e.ac};--qm:${e.qm||e.ac};--fg:${e.fg};--ts:${e.ts};--qb:${(1117-(tTop-40)).toFixed(1)}`;
+ p.setAttribute('aria-label',`Chapter ${n}: ${e.name}, ${e.yrs}`);if([2,4,6].includes(i))p.classList.add('qinv');
+ p.innerHTML=`<div class="num" aria-hidden="true">${n}</div>
+  ${e.q?`<figure class="quote"><svg class="marks" aria-hidden="true" viewBox="0 0 102 82" fill="none"><path d="M82.8291 7.59863C84.2389 6.91678 85.8644 6.81098 87.3564 7.31348C88.948 7.84954 90.2417 9.0288 90.9238 10.5635L92.8545 14.9072C94.1096 17.7313 93.0146 21.0467 90.3242 22.5674C85.1947 25.4667 79.2136 29.8376 74.6006 34.5879C73.0492 36.1855 71.7728 37.7022 70.7529 39.1143C70.9789 39.1045 71.2087 39.1006 71.4424 39.1006C75.1031 39.1006 78.6754 40.4522 81.3076 43.2559C83.9271 46.0462 85.166 49.7855 85.166 53.7891C85.166 65.4399 75.3136 72.8223 65.167 72.8223C60.3736 72.8222 55.5399 71.2411 51.8662 67.707C49.1859 65.1285 47.3977 61.7751 46.6035 57.8799C44.6001 67.1809 35.8497 72.8222 26.792 72.8223C21.9872 72.8223 17.1826 71.2321 13.5566 67.6533C9.89387 64.0381 8.0001 58.9552 8 53.0654C8 43.1124 12.3405 34.3928 18.9238 26.9697C25.4635 19.596 34.4368 13.2313 44.415 7.74316C45.8865 6.93389 47.6302 6.77762 49.2217 7.31348C50.8133 7.84953 52.108 9.02877 52.79 10.5635L54.7207 14.9072C55.9758 17.7312 54.8806 21.0466 52.1904 22.5674C47.061 25.4666 41.0798 29.8377 36.4668 34.5879C34.9153 36.1856 33.6381 37.7021 32.6182 39.1143C32.8444 39.1044 33.0746 39.1006 33.3086 39.1006C36.9694 39.1006 40.5417 40.4521 43.1738 43.2559C44.7069 44.8889 45.7662 46.8474 46.3818 48.9932C47.3845 40.7174 51.3879 33.3627 57.0576 26.9697C63.5974 19.5958 72.5714 13.2313 82.5498 7.74316L82.8291 7.59863Z" class="qo" stroke-width="14" stroke-linejoin="round"/><path d="M33.3084 45.1002C37.6528 45.1002 41.0318 48.2379 41.0318 53.789C41.0318 61.5124 34.5152 66.8222 26.7918 66.8222C19.7925 66.8222 14 62.2365 14 53.065C14 36.8942 27.9986 23.6196 47.307 13L49.2379 17.3444C38.1355 23.6196 23.4129 36.1701 23.4129 46.5484C23.4129 47.7552 23.8956 48.2379 24.861 48.2379C26.5505 48.2379 28.7227 45.1002 33.3084 45.1002ZM71.4425 45.1002C75.7869 45.1002 79.1659 48.2379 79.1659 53.789C79.1659 61.5124 72.6493 66.8222 65.1673 66.8222C58.168 66.8222 52.1341 62.2365 52.1341 53.065C52.1341 36.8942 66.1327 23.6196 85.4411 13L87.372 17.3444C76.2696 23.6196 61.547 36.1701 61.547 46.5484C61.547 47.7552 62.0297 48.2379 62.9951 48.2379C64.6846 48.2379 66.8568 45.1002 71.4425 45.1002Z" class="qi"/></svg><blockquote>${esc(e.q[0])}</blockquote><figcaption>${esc(e.q[1])}</figcaption></figure>`:''}
+  <div class="head"><h2 class="bay">${tl.map(l=>`<span class="ln">${bay(l)}</span>`).join('')}</h2><span class="sticker">${esc(e.yrs)}</span><p class="intro">${esc(e.intro)}</p></div>`;
+ track.appendChild(p);
+ const items=EV.map((x,k)=>[x,k]).filter(([x])=>x[0]===i);
+ const x0=e.x0||228;const zw=Math.max(e.zmin||900,x0+(items.length-1)*350+320+200);
+ const z=document.createElement('section');z.className='zone';z.style.cssText=`width:calc(${zw}*var(--s));--band:${e.band};--evc:${e.ev}`;
+ z.innerHTML=`<div class="band"></div><div class="axis"></div><div class="start bay">${bay(e.start)}</div>`;
+ items.forEach(([x,k],j)=>{const b=document.createElement('button');b.className='ev '+(j%2?'bottom':'top')+([2,19,22,23,24,26].includes(k)?' sm':'');b.style.left=`calc(${x0+j*350}*var(--s))`;b.dataset.k=k;
+  b.setAttribute('aria-label',`${x[1]}. ${x[2].replace(/\n/g,' ')}. Open details`);
+  b.innerHTML=`<div class="card"><div class="inner">${x[5]?`<div class="print"><img alt="" data-img="${x[5]}"></div>`:''}<span class="tag">${esc(x[1])}</span><h3 class="bay">${bay(x[2])}</h3></div><span class="dot" aria-hidden="true"></span></div>`;
+  b.addEventListener('click',()=>openD(k));z.appendChild(b);evEls[k]=b;});
+ track.appendChild(z);eraEls.push({panel:p,zone:z,len:1085+zw});
+});
+const outro=document.createElement('section');outro.className='outro';outro.innerHTML=`
+ <div class="see odrag"><h2 class="bay">${bay('One more thing you should be able to SEE from here.')}</h2>
+  <span class="osk drag" style="--c:var(--green);--r:-3deg;left:calc(432*var(--s));top:calc(291*var(--s))">Black</span><span class="osk drag" style="--c:var(--paper);--r:3.9deg;left:calc(380*var(--s));top:calc(365*var(--s))">Brown</span><span class="osk drag" style="--c:var(--ink);--t:var(--paper);--r:1.4deg;left:calc(441*var(--s));top:calc(411*var(--s))">Immigrant</span>
+  <p>The cities on the receiving end of stolen power are disproportionately Black, brown, and immigrant. The legal mechanism has been aimed at the same communities for a hundred and fifty years — through Reconstruction, Redemption, Jim Crow, right-to-work, Massive Resistance, emergency managers, and into this legislative session.</p>
+  <p class="last bay">${bay('It is a racial control story wearing a partisan suit.')}</p></div>
+ <div class="end odrag"><h2 class="big bay">${bay('They don’t ATTACK what doesn’t MATTER.')}</h2>
+  <a class="cta" href="find-your-campaign.html">Find your campaign <svg width="28" height="16" viewBox="0 0 28 16" fill="none" aria-hidden="true"><path d="M0 8H26M26 8L19 1M26 8L19 15" stroke="currentColor" stroke-width="1.2"/></svg></a>
+  <figure class="quote drag"><svg class="marks" aria-hidden="true" viewBox="0 0 102 82" fill="none"><path d="M82.8291 7.59863C84.2389 6.91678 85.8644 6.81098 87.3564 7.31348C88.948 7.84954 90.2417 9.0288 90.9238 10.5635L92.8545 14.9072C94.1096 17.7313 93.0146 21.0467 90.3242 22.5674C85.1947 25.4667 79.2136 29.8376 74.6006 34.5879C73.0492 36.1855 71.7728 37.7022 70.7529 39.1143C70.9789 39.1045 71.2087 39.1006 71.4424 39.1006C75.1031 39.1006 78.6754 40.4522 81.3076 43.2559C83.9271 46.0462 85.166 49.7855 85.166 53.7891C85.166 65.4399 75.3136 72.8223 65.167 72.8223C60.3736 72.8222 55.5399 71.2411 51.8662 67.707C49.1859 65.1285 47.3977 61.7751 46.6035 57.8799C44.6001 67.1809 35.8497 72.8222 26.792 72.8223C21.9872 72.8223 17.1826 71.2321 13.5566 67.6533C9.89387 64.0381 8.0001 58.9552 8 53.0654C8 43.1124 12.3405 34.3928 18.9238 26.9697C25.4635 19.596 34.4368 13.2313 44.415 7.74316C45.8865 6.93389 47.6302 6.77762 49.2217 7.31348C50.8133 7.84953 52.108 9.02877 52.79 10.5635L54.7207 14.9072C55.9758 17.7312 54.8806 21.0466 52.1904 22.5674C47.061 25.4666 41.0798 29.8377 36.4668 34.5879C34.9153 36.1856 33.6381 37.7021 32.6182 39.1143C32.8444 39.1044 33.0746 39.1006 33.3086 39.1006C36.9694 39.1006 40.5417 40.4521 43.1738 43.2559C44.7069 44.8889 45.7662 46.8474 46.3818 48.9932C47.3845 40.7174 51.3879 33.3627 57.0576 26.9697C63.5974 19.5958 72.5714 13.2313 82.5498 7.74316L82.8291 7.59863Z" class="qo" stroke-width="14" stroke-linejoin="round"/><path d="M33.3084 45.1002C37.6528 45.1002 41.0318 48.2379 41.0318 53.789C41.0318 61.5124 34.5152 66.8222 26.7918 66.8222C19.7925 66.8222 14 62.2365 14 53.065C14 36.8942 27.9986 23.6196 47.307 13L49.2379 17.3444C38.1355 23.6196 23.4129 36.1701 23.4129 46.5484C23.4129 47.7552 23.8956 48.2379 24.861 48.2379C26.5505 48.2379 28.7227 45.1002 33.3084 45.1002ZM71.4425 45.1002C75.7869 45.1002 79.1659 48.2379 79.1659 53.789C79.1659 61.5124 72.6493 66.8222 65.1673 66.8222C58.168 66.8222 52.1341 62.2365 52.1341 53.065C52.1341 36.8942 66.1327 23.6196 85.4411 13L87.372 17.3444C76.2696 23.6196 61.547 36.1701 61.547 46.5484C61.547 47.7552 62.0297 48.2379 62.9951 48.2379C64.6846 48.2379 66.8568 45.1002 71.4425 45.1002Z" class="qi"/></svg><blockquote>Preemption is being used today just as it was post-Reconstruction — for silencing Black and brown communities and stopping us from fighting for justice, power, and local autonomy.</blockquote><figcaption>From The Roots, Advancement Project</figcaption></figure>
+  <nav class="places" aria-label="Places on the receiving end today"><a href="place-houston.html" aria-label="Houston"><span class="pn bay">${bay('HOUston')}</span><span class="pc"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18L18 6M18 6H8M18 6V16" stroke="currentColor" stroke-width="1.5"/></svg></span></a><a href="place-jackson.html" aria-label="Jackson"><span class="pn bay">${bay('JACKson')}</span><span class="pc"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18L18 6M18 6H8M18 6V16" stroke="currentColor" stroke-width="1.5"/></svg></span></a><a href="place-virginia.html" aria-label="Virginia"><span class="pn bay">${bay('VIRginia')}</span><span class="pc"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18L18 6M18 6H8M18 6V16" stroke="currentColor" stroke-width="1.5"/></svg></span></a><a href="place-stlouis.html" aria-label="St. Louis"><span class="pn bay">${bay('ST. louis')}</span><span class="pc"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18L18 6M18 6H8M18 6V16" stroke="currentColor" stroke-width="1.5"/></svg></span></a></nav></div>`;
+track.appendChild(outro);
+document.querySelectorAll('img[data-img]').forEach(im=>{im.decoding='async';im.src=IMG[im.dataset.img];});
+
+// era track
+const segs=document.getElementById('segs');const totalLen=eraEls.reduce((a,e)=>a+e.len,0);
+ERAS.forEach((e,i)=>{const s=document.createElement('button');s.className='seg';s.style.setProperty('--c',e.band);
+ s.setAttribute('aria-label',`Jump to chapter ${i+1}: ${e.name}`);s.addEventListener('click',()=>goX(eraEls[i].panel.offsetLeft));segs.appendChild(s);});
+
+// scale + scroll
+const scroller=document.getElementById('scroller');const mq=matchMedia('(max-width:900px)');
+function setScale(){if(mq.matches){document.documentElement.style.removeProperty('--s');return;}document.documentElement.style.setProperty('--s',(scroller.clientHeight/1117)+'px');}
+setScale();addEventListener('resize',()=>{setScale();update();});
+// wheel: trackpads (small pixel deltas) scroll 1:1; notched mouse wheels glide to their target
+let wTarget=null,wRaf=0,wLast=null;
+// the glide gives way as soon as anything else moves the scroller (keys, era menu, smooth jumps)
+function wGlide(){const cur=scroller.scrollLeft;if(wLast!==null&&Math.abs(cur-wLast)>2){wTarget=null;wRaf=0;wLast=null;return;}const d=wTarget-cur;if(Math.abs(d)<3){scroller.scrollLeft=wTarget;wTarget=null;wRaf=0;wLast=null;return;}scroller.scrollLeft=cur+Math.sign(d)*Math.max(1,Math.abs(d)*.16);wLast=scroller.scrollLeft;wRaf=requestAnimationFrame(wGlide);}
+scroller.addEventListener('wheel',e=>{if(mq.matches||document.body.classList.contains('is-open'))return;if(Math.abs(e.deltaY)<=Math.abs(e.deltaX))return;e.preventDefault();
+ let d=e.deltaY*(e.deltaMode===1?40:e.deltaMode===2?scroller.clientWidth:1);const notched=e.deltaMode!==0||(Math.abs(d)>=50&&Number.isInteger(d));
+ if(!notched||reduce.matches){wTarget=null;scroller.scrollLeft+=d;return;}
+ const max=scroller.scrollWidth-scroller.clientWidth;wTarget=Math.max(0,Math.min(max,(wTarget??scroller.scrollLeft)+d*1.15));wLast=null;if(!wRaf)wRaf=requestAnimationFrame(wGlide);},{passive:false});
+const reduce=matchMedia('(prefers-reduced-motion: reduce)');
+function goX(x){if(mq.matches){window.scrollTo({top:(eraEls.find(e=>e.panel.offsetLeft===x)||{panel:{offsetTop:0}}).panel.offsetTop-60,behavior:reduce.matches?'auto':'smooth'});return;}scroller.scrollTo({left:x,behavior:reduce.matches?'auto':'smooth'});}
+const evX=k=>evEls[k].parentElement.offsetLeft+evEls[k].offsetLeft;
+// where to park the timeline while an event's overview is open: event centred in the strip the drawer leaves free,
+// but never so far right that the next chapter edges into that strip
+function placeFor(k,force){const vw=scroller.clientWidth,dw=Math.min(vw,drawer.getBoundingClientRect().width),free=vw-dw;if(free<320)return;
+ const el=evEls[k],x=evX(k),w=el.offsetWidth,zone=el.parentElement,next=zone.nextElementSibling;
+ let t=x+w/2-free/2;const maxT=next?next.offsetLeft-free:Infinity,minT=zone.offsetLeft-Math.max(0,free*.15);
+ t=Math.max(minT,Math.min(t,maxT));t=Math.max(0,Math.min(t,scroller.scrollWidth-vw));
+ const rel=x-scroller.scrollLeft,peek=next&&next.offsetLeft-scroller.scrollLeft<free;
+ if(force||peek||rel<24||rel+w>free-24)goX(t);}
+const focusLine=()=>scroller.scrollLeft+scroller.clientWidth*.4;
+function step(dir){const c=focusLine();let k;if(dir>0){k=evEls.findIndex((_,i)=>evX(i)>c+4);if(k<0){goX(outro.offsetLeft);return;}}else{for(let i=evEls.length-1;i>=0;i--){if(evX(i)<c-4){k=i;break;}}if(k===undefined){goX(0);return;}}
+ goX(evX(k)-scroller.clientWidth*.4);evEls[k].focus({preventScroll:true});}
+const playhead=document.getElementById('playhead'),ename=document.getElementById('ename');
+const enumBox=document.getElementById('enumBox'),etxt=document.getElementById('etxt'),emeas=document.getElementById('emeas'),edash=ename.querySelector('.dash');
+let lastEra=-1,nameW=0,nameShow=false,curEra=-1,nameTok=0,digit=null;
+const meas=s=>{emeas.textContent=s;return emeas.getBoundingClientRect().width;};
+function measureAll(){if(curEra<0)return;const nw=meas(String(curEra+1).padStart(2,'0'));enumBox.style.width=nw+'px';
+ nameW=Math.ceil(meas(ERAS[curEra].name))+8;}
+function fitName(){ename.style.width=(nameShow&&curEra>=0?nameW:0)+'px';}
+const tset=(el,cls,st)=>{el.className='etxt'+(cls?' '+cls:'');Object.assign(el.style,st);};
+function setName(era,dir){
+ const animate=nameShow&&curEra>=0&&!matchMedia('(prefers-reduced-motion:reduce)').matches;curEra=era;const tok=++nameTok;
+ // number: vertical odometer roll
+ const num=String(era+1).padStart(2,'0'),d=document.createElement('span');d.className='d';d.textContent=num;enumBox.appendChild(d);
+ const old=digit;digit=d;
+ if(old&&animate){d.style.transition='none';d.style.transform=`translateY(${dir*100}%)`;d.style.opacity='0';d.offsetWidth;d.style.transition='';d.style.transform='';d.style.opacity='';
+  old.style.transform=`translateY(${-dir*100}%)`;old.style.opacity='0';setTimeout(()=>old.remove(),480);}else if(old)old.remove();
+ // width (container + number box) starts immediately
+ measureAll();fitName();
+ // name: quick fade out → swap → fade in near the end of the resize
+ const name=ERAS[era].name;
+ if(!animate){tset(etxt,'',{opacity:'',transform:'',filter:''});etxt.textContent=name;return;}
+ tset(etxt,'go-out',{opacity:'0',transform:`translateX(${-dir*4}px)`,filter:''});
+ setTimeout(()=>{if(tok!==nameTok)return;etxt.textContent=name;
+  tset(etxt,'',{opacity:'0',transform:`translateX(${dir*4}px)`,filter:'blur(2px)'});etxt.offsetWidth;
+  setTimeout(()=>{if(tok!==nameTok)return;tset(etxt,'go-in',{opacity:'1',transform:'translateX(0)',filter:'blur(0)'});},210);},120);}
+document.fonts&&document.fonts.ready.then(()=>{measureAll();fitName();});
+function update(){if(mq.matches)return;const c=focusLine();
+ let era=0;eraEls.forEach((e,i)=>{if(e.panel.offsetLeft<=c)era=i;});
+ const st=eraEls[era].panel.offsetLeft,len=(era<eraEls.length-1?eraEls[era+1].panel.offsetLeft:outro.offsetLeft)-st;const frac=Math.min(1,Math.max(0,(c-st)/len));
+ const seg=segs.children[era];playhead.style.left=(seg.offsetLeft+frac*(seg.offsetWidth-3))+'px';
+ if(era!==lastEra){const dir=lastEra<0||era>lastEra?1:-1;lastEra=era;[...segs.children].forEach((s,i)=>s.classList.toggle('on',i===era));setName(era,dir);}
+ const sh=scroller.scrollLeft>=24;if(sh!==nameShow){nameShow=sh;ename.classList.toggle('show',sh);fitName();}}
+scroller.addEventListener('scroll',update,{passive:true});requestAnimationFrame(update);
+
+// drawer
+const body=document.body,drawer=document.getElementById('drawer');let cur=-1,lastFocus=null;
+const navBtn=(btn,k)=>{if(k<0||k>=EV.length){btn.hidden=true;return;}btn.hidden=false;const x=EV[k],e=ERAS[x[0]];btn.style.setProperty('--nc',e.ev);btn.querySelector('.d').textContent=x[1];btn.querySelector('.t').innerHTML=bay(x[3]);btn.onclick=()=>openD(k,true);btn.setAttribute('aria-label',(btn.id==='dPrev'?'Previous: ':'Next: ')+x[1]);};
+let dTok=0;
+function openD(k,swap){const open=body.classList.contains('is-open');if(!open)lastFocus=document.activeElement;
+ const moving=open&&cur>=0&&cur!==k&&!reduce.matches,dir=k>cur?1:-1;cur=k;const db=document.getElementById('dbody'),dn=document.getElementById('dnav');
+ if(moving){const tok=++dTok;db.style.setProperty('--dir',dir);db.classList.remove('d-in','d-pre');db.classList.add('d-out');dn.classList.add('d-swap');
+  setTimeout(()=>{if(tok!==dTok)return;fillD(k);db.scrollTop=0;db.classList.remove('d-out');db.classList.add('d-pre');void db.offsetWidth;db.classList.remove('d-pre');db.classList.add('d-in');dn.classList.remove('d-swap');
+   setTimeout(()=>{if(tok===dTok)db.classList.remove('d-in');},800);},170);}
+ else{const tok=++dTok;db.classList.remove('d-out','d-pre','d-in','d-open');dn.classList.remove('d-swap','d-open');fillD(k);db.scrollTop=0;
+  if(!open&&!reduce.matches){db.classList.add('d-opre');dn.classList.add('d-opre');drawer.classList.add('dclose-pre');void db.offsetWidth;
+   requestAnimationFrame(()=>{db.classList.replace('d-opre','d-open');dn.classList.replace('d-opre','d-open');drawer.classList.replace('dclose-pre','dclose-in');
+    setTimeout(()=>{if(tok!==dTok)return;db.classList.remove('d-open');dn.classList.remove('d-open');drawer.classList.remove('dclose-in');},1300);});}}
+ body.classList.add('is-open');drawer.setAttribute('aria-hidden','false');
+ if(!mq.matches)placeFor(k,swap);
+ setTimeout(()=>document.getElementById('closeBtn').focus({preventScroll:true}),40);}
+const CAPC={"0": "#FF957C", "1": "#FFCFEB", "2": "#FFCFEB", "3": "#FFCFEB", "4": "#FFCFEB", "5": "#FFCFEB", "6": "#85D590", "7": "#85D590", "8": "#85D590", "9": "#85D590", "10": "#FF957C", "11": "#FF957C", "12": "#FF957C", "13": "#81BAFF", "14": "#ABD1FF", "15": "#81BAFF", "16": "#FFD05F", "17": "#FFD05F", "18": "#D396FF", "19": "#D396FF", "20": "#D396FF", "21": "#D396FF", "22": "#FFCFEB", "23": "#FFCFEB", "24": "#FFCFEB", "25": "#FFCFEB", "26": "#FFCFEB", "27": "#FFCFEB", "28": "#FFCFEB"};
+const rgba=(h,a)=>'rgba('+[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)).join(',')+','+a+')';
+function fillD(k){const x=EV[k],e=ERAS[x[0]];
+ drawer.style.setProperty('--dbg',e.bg);{const cc=CAPC[k]||e.ac;drawer.style.setProperty('--dcap',cc);drawer.style.setProperty('--dcapt',cc.toUpperCase()===C.ink.toUpperCase()?C.paper:C.ink);drawer.style.setProperty('--dline',e.bg===C.ink?'rgba(253,249,249,.12)':rgba(e.bg,.45));}drawer.style.setProperty('--dfg',e.fg);drawer.style.setProperty('--dac',e.ac);drawer.style.setProperty('--dsel',e.bg===C.ink?'#fff':C.ink);
+ document.getElementById('dDate').textContent=x[1];const t=document.getElementById('dTitle');t.innerHTML=bay(x[2]);t.style.setProperty('--dts',120);
+ document.getElementById('dText').textContent=x[4];showPics(k);
+ navBtn(document.getElementById('dPrev'),k-1);navBtn(document.getElementById('dNext'),k+1);document.getElementById('dnav').classList.toggle('single',k===0||k===EV.length-1);}
+function closeD(){body.classList.remove('is-open');drawer.setAttribute('aria-hidden','true');if(cur>=0&&evEls[cur])evEls[cur].focus({preventScroll:true});else if(lastFocus)lastFocus.focus();cur=-1;}
+document.getElementById('closeBtn').onclick=closeD;document.getElementById('scrim').onclick=closeD;
+addEventListener('keydown',e=>{if(body.classList.contains('is-open')){if(e.key==='Escape')closeD();else if(e.key==='ArrowRight'&&cur<EV.length-1)openD(cur+1,true);else if(e.key==='ArrowLeft'&&cur>0)openD(cur-1,true);else if(e.key==='Tab'){const f=[...drawer.querySelectorAll('button:not([hidden])')];const i=f.indexOf(document.activeElement);if(e.shiftKey&&i<=0){f[f.length-1].focus();e.preventDefault();}else if(!e.shiftKey&&i===f.length-1){f[0].focus();e.preventDefault();}}return;}
+ if(mq.matches)return;if(e.key==='ArrowRight'){step(1);e.preventDefault();}else if(e.key==='ArrowLeft'){step(-1);e.preventDefault();}});
+
+// scroll reveal: events hide until they enter the view, then play once
+(()=>{if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+ const io=new IntersectionObserver(es=>{let n=0;es.filter(en=>en.isIntersecting).sort((x,y)=>x.boundingClientRect.left-y.boundingClientRect.left).forEach(en=>{const el=en.target;io.unobserve(el);
+  setTimeout(()=>requestAnimationFrame(()=>{el.classList.add('revealing');el.classList.remove('pre');setTimeout(()=>el.classList.remove('revealing'),900);}),n++*70);});},
+  {root:mq.matches?null:scroller,rootMargin:mq.matches?'0px 0px -6% 0px':'0px -5% 0px 0px',threshold:0});
+ evEls.forEach(el=>{el.classList.add('pre');io.observe(el);});
+})();
+
+// chapter openings reveal once when they come into view
+(()=>{if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+ const io=new IntersectionObserver(es=>es.forEach(en=>{if(!en.isIntersecting)return;const el=en.target;io.unobserve(el);
+  requestAnimationFrame(()=>{el.classList.add('revealing');el.classList.remove('pre');setTimeout(()=>el.classList.remove('revealing'),1400);});}),
+  {root:mq.matches?null:scroller,rootMargin:mq.matches?'0px 0px -15% 0px':'0px -15% 0px 0px',threshold:0});
+ eraEls.forEach(e=>{e.panel.classList.add('pre');io.observe(e.panel);});
+})();
+
+// parallax: the big chapter numeral travels slightly faster than its panel (1.12×), drifting with the scroll
+(()=>{if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+ const nums=eraEls.map(e=>({p:e.panel,n:e.panel.querySelector('.num')}));const K=-.12;let raf=0;
+ function px(){raf=0;if(mq.matches){nums.forEach(o=>o.n.style.translate='');return;}
+  const vw=scroller.clientWidth,sl=scroller.scrollLeft;
+  nums.forEach(o=>{const rel=o.p.offsetLeft-sl;if(rel>vw||rel+o.p.offsetWidth<0)return;o.n.style.translate=`${(-rel*K).toFixed(1)}px 0`;});}
+ const req=()=>{if(!raf)raf=requestAnimationFrame(px);};
+ scroller.addEventListener('scroll',req,{passive:true});addEventListener('resize',req);mq.addEventListener('change',req);px();
+})();
+
+// chapter heads: intro sits beside a short last title line, otherwise just below the title
+function layoutHeads(){eraEls.forEach(({panel})=>{const h=panel.querySelector('.head'),h2=h.querySelector('h2'),ls=h2.querySelectorAll('.ln'),it=h.querySelector('.intro');
+ if(mq.matches){h.classList.remove('below');return;}const s=scroller.clientHeight/1117;
+ const room=h2.getBoundingClientRect().width-ls[ls.length-1].getBoundingClientRect().width;h.classList.toggle('below',room<(360+40)*s);});}
+layoutHeads();document.fonts&&document.fonts.ready.then(layoutHeads);addEventListener('resize',layoutHeads);
+
+// drag the date sticker and quote card around the chapter opening (desktop layout)
+(()=>{const els=document.querySelectorAll('.panel .sticker,.panel .quote,.outro .drag');let Z=5;
+ els.forEach(el=>{let sx=0,sy=0,bx=0,by=0,id=null;
+  el.addEventListener('pointerdown',e=>{if(mq.matches||e.button>0)return;e.preventDefault();id=e.pointerId;el.setPointerCapture(id);
+   sx=e.clientX;sy=e.clientY;bx=parseFloat(el.style.getPropertyValue('--dx'))||0;by=parseFloat(el.style.getPropertyValue('--dy'))||0;
+   // whatever was picked up last sits on top (the sticker lives inside the title block, so lift that too)
+   Z++;el.style.zIndex=Z;if(el.classList.contains('sticker'))el.closest('.head').style.zIndex=Z;
+   el.classList.remove('dropped');el.style.setProperty('--tilt',(Math.random()*4-2).toFixed(1)+'deg');el.classList.add('dragging');});
+  el.addEventListener('pointermove',e=>{if(e.pointerId!==id)return;
+   const P=el.closest('.panel,.odrag').getBoundingClientRect(),r=el.getBoundingClientRect();
+   let dx=bx+e.clientX-sx,dy=by+e.clientY-sy;
+   // keep at least 40px of the sticker inside the panel
+   const cx=dx-(parseFloat(el.style.getPropertyValue('--dx'))||0),cy=dy-(parseFloat(el.style.getPropertyValue('--dy'))||0);
+   const nl=r.left+cx,nt=r.top+cy;
+   if(nl>P.right-40)dx-=nl-(P.right-40);if(nl+r.width<P.left+40)dx+=P.left+40-(nl+r.width);
+   if(nt>P.bottom-40)dy-=nt-(P.bottom-40);if(nt+r.height<P.top+40)dy+=P.top+40-(nt+r.height);
+   el.style.setProperty('--dx',dx+'px');el.style.setProperty('--dy',dy+'px');});
+  const end=e=>{if(e.pointerId!==id)return;id=null;el.classList.remove('dragging');el.classList.add('dropped');};
+  el.addEventListener('pointerup',end);el.addEventListener('pointercancel',end);
+  el.addEventListener('dblclick',()=>{el.classList.add('dropped');el.style.transition='translate .4s cubic-bezier(.22,.61,.36,1)';el.style.setProperty('--dx','0px');el.style.setProperty('--dy','0px');setTimeout(()=>el.style.transition='',450);});
+ });})();
+
+// ===================== LAB EXPERIMENTS =====================
+const LAB={
+ // paper documents (verbatim excerpts from the public record; highlight = the line that did the damage)
+ docs:{
+  3:{court:'Supreme Court of Iowa',cite:'City of Clinton v. Cedar Rapids & Missouri River R.R. Co., 24 Iowa 455 (1868)',by:'Opinion of Judge John F. Dillon',
+     pre:'Municipal corporations owe their origin to, and derive their powers and rights wholly from, the legislature. It breathes into them the breath of life, without which they cannot exist. As it creates, so may it destroy. … They are, so to phrase it, ',hl:'the mere tenants at will of the legislature.',post:''},
+  5:{court:'Supreme Court of the United States',cite:'United States v. Cruikshank, 92 U.S. 542 (1876)',by:'Opinion of Chief Justice Waite',
+     pre:'The fourteenth amendment prohibits a State from depriving any person of life, liberty, or property, without due process of law; but this ',hl:'adds nothing to the rights of one citizen as against another.',post:' It simply furnishes an additional guaranty against any encroachment by the States upon the fundamental rights which belong to every citizen as a member of society.'},
+  8:{court:'Constitution of the State of Mississippi',cite:'Adopted November 1, 1890',by:'Article 12 — Franchise · Section 244',
+     pre:'On and after the first day of January, A. D., 1892, every elector shall, in addition to the foregoing qualifications, be able to read any section of the constitution of this State; or he shall be able to understand the same when read to him, ',hl:'or give a reasonable interpretation thereof.',post:''},
+  10:{court:'Supreme Court of the United States',cite:'Plessy v. Ferguson, 163 U.S. 537 (1896)',by:'Opinion of Justice Henry Billings Brown',
+     pre:'We consider the underlying fallacy of the plaintiff’s argument to consist in the assumption that the enforced separation of the two races stamps the colored race with a badge of inferiority. If this be so, it is not by reason of anything found in the act, but ',hl:'solely because the colored race chooses to put that construction upon it.',post:''},
+  11:{court:'Constitutional Convention of Alabama',cite:'Official Proceedings, May 22, 1901',by:'Opening address of convention president John B. Knox',
+     pre:'And what is it that we want to do? Why it is within the limits imposed by the Federal Constitution, ',hl:'to establish white supremacy in this State.',post:''}},
+};
+
+// --- documents in the overview
+const dDoc=document.getElementById('dDoc');
+function fillDoc(k){const d=LAB.docs[k];dDoc.classList.remove('lit');if(!d){dDoc.hidden=true;dDoc.innerHTML='';return;}
+ dDoc.hidden=false;dDoc.innerHTML=`<div class="court">${esc(d.court)}</div><div class="cite">${esc(d.cite)}</div><div class="by">${esc(d.by)}</div><p>${esc(d.pre)}<mark>${esc(d.hl)}</mark>${esc(d.post)}</p><div class="xc">Excerpt · public record</div>`;
+ requestAnimationFrame(()=>requestAnimationFrame(()=>dDoc.classList.add('lit')));}
+// document notes removed from the overview
+
+
+
+// ===================== LAB ROUND 2 =====================
+const sections=[...eraEls.map(e=>e.panel),outro];
+const chapterX=i=>eraEls[i].panel.offsetLeft;
+function eraNow(){const c=focusLine();let era=0;eraEls.forEach((e,i)=>{if(e.panel.offsetLeft<=c)era=i;});return era;}
+
+// --- era list (opens from the Era Nav label)
+const nav=document.querySelector('.eranav');const menu=document.createElement('ul');menu.className='eramenu';menu.id='eramenu';menu.setAttribute('role','menu');
+menu.innerHTML=ERAS.map((e,i)=>`<li role="none"><button role="menuitem" data-i="${i}" style="--c:${e.band===C.ink?C.ink:e.band}"><span class="n">${String(i+1).padStart(2,'0')}</span><span class="c"></span><span>${esc(e.name)}</span></button></li>`).join('');
+nav.appendChild(menu);const enameEl=document.getElementById('ename');
+function openMenu(focusFirst){const a=eraNow();menu.querySelectorAll('button').forEach((b,i)=>b.setAttribute('aria-current',i===a?'true':'false'));menu.classList.add('on');enameEl.setAttribute('aria-expanded','true');
+ const b=menu.querySelectorAll('button')[a];if(focusFirst)b.focus();}
+function closeMenu(ret){menu.classList.remove('on');enameEl.setAttribute('aria-expanded','false');if(ret)enameEl.focus();}
+enameEl.addEventListener('click',()=>menu.classList.contains('on')?closeMenu():openMenu(false));
+enameEl.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '||e.key==='ArrowUp'){e.preventDefault();e.stopPropagation();openMenu(true);}});
+menu.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;closeMenu();b.blur();goX(chapterX(+b.dataset.i));});
+menu.addEventListener('keydown',e=>{const bs=[...menu.querySelectorAll('button')];const i=bs.indexOf(document.activeElement);e.stopPropagation();
+ if(e.key==='ArrowDown'){e.preventDefault();bs[(i+1)%bs.length].focus();}else if(e.key==='ArrowUp'){e.preventDefault();bs[(i-1+bs.length)%bs.length].focus();}
+ else if(e.key==='Escape'){e.preventDefault();closeMenu(true);}else if(e.key==='Tab'){closeMenu();}});
+document.addEventListener('pointerdown',e=>{if(menu.classList.contains('on')&&!nav.contains(e.target))closeMenu();});
+
+// --- keyboard: eras, numbers, Home/End, Space, cheat sheet
+const keysEl=document.getElementById('keys'),hint=document.getElementById('keyhint');
+setTimeout(()=>hint.classList.add('gone'),6000);
+addEventListener('keydown',e=>{if(mq.matches||document.body.classList.contains('is-open'))return;
+ if(e.target.closest&&(e.target.closest('input,textarea')||(menu.classList.contains('on')&&e.target.closest('.eramenu'))))return;
+ const k=e.key;let handled=true;
+ if(k==='?'||(k==='/'&&e.shiftKey)){keysEl.classList.toggle('on');hint.classList.add('gone');}
+ else if(k==='Escape'&&keysEl.classList.contains('on'))keysEl.classList.remove('on');
+ else if(e.shiftKey&&k==='ArrowRight'){const sx=scroller.scrollLeft;const nxt=sections.find(s=>s.offsetLeft>sx+4);goX(nxt?nxt.offsetLeft:outro.offsetLeft);}
+ else if(e.shiftKey&&k==='ArrowLeft'){const sx=scroller.scrollLeft;const prv=[...sections].reverse().find(s=>s.offsetLeft<sx-4);goX(prv?prv.offsetLeft:0);}
+ else if(/^[1-9]$/.test(k)&&!e.metaKey&&!e.ctrlKey&&!e.altKey)goX(chapterX(+k-1));
+ else if(k==='Home')goX(0);else if(k==='End')goX(scroller.scrollWidth);
+ else if(k===' '&&!(e.target.closest&&e.target.closest('button,a,[role=button]')))goX(scroller.scrollLeft+(e.shiftKey?-1:1)*scroller.clientWidth*.8);
+ else if(k==='PageDown')goX(scroller.scrollLeft+scroller.clientWidth*.8);else if(k==='PageUp')goX(scroller.scrollLeft-scroller.clientWidth*.8);
+ else handled=false;
+ if(handled){e.preventDefault();e.stopImmediatePropagation();}},true);
+
+// --- gentle snap to chapter openings when scrolling settles nearby
+(()=>{let t=0,down=false;scroller.addEventListener('pointerdown',()=>down=true);addEventListener('pointerup',()=>down=false);
+ scroller.addEventListener('scroll',()=>{clearTimeout(t);t=setTimeout(()=>{if(mq.matches||down||wTarget!==null||document.body.classList.contains('is-open'))return;
+  const vw=scroller.clientWidth,sl=scroller.scrollLeft;let best=null;
+  sections.forEach(s=>{const rel=s.offsetLeft-sl;if(rel!==0&&rel>-40&&rel<vw*.14&&(best===null||Math.abs(rel)<Math.abs(best)))best=rel;});
+  if(best!==null&&Math.abs(best)>1)scroller.scrollTo({left:sl+best,behavior:reduce.matches?'auto':'smooth'});},170);},{passive:true});})();
+
+
+
+// --- the ending plays in two beats: the stickers land on the pink page, then the headline, button and quote arrive
+(()=>{if(reduce.matches)return;outro.querySelectorAll('.see,.end').forEach(el=>{el.classList.add('pre-pay');
+ const io=new IntersectionObserver(es=>{if(!es.some(e=>e.isIntersecting))return;io.disconnect();el.classList.add('pay');el.classList.remove('pre-pay');setTimeout(()=>el.classList.remove('pay'),2200);},
+  {root:mq.matches?null:scroller,rootMargin:mq.matches?'0px 0px -25% 0px':'0px -40% 0px 0px'});io.observe(el);});})();
+(()=>{if(reduce.matches)return;const see=outro.querySelector('.see'),end=outro.querySelector('.end');let raf=0;
+ function f(){raf=0;const vw=scroller.clientWidth;
+  if(mq.matches){see.style.setProperty('--tx','0px');see.style.setProperty('--dim',0);end.style.setProperty('--lift',0);return;}
+  const rel=end.getBoundingClientRect().left-scroller.getBoundingClientRect().left;
+  // the pink page is narrower than the screen, so the cover starts once the last slide reaches it
+  const W=see.offsetWidth;
+  if(rel>=W){see.style.setProperty('--tx','0px');see.style.setProperty('--dim',0);end.style.setProperty('--lift',Math.max(0,Math.min(1,(vw-rel)/(vw-W||1)))*.6);return;}
+  const p=Math.max(0,Math.min(1,1-rel/W)),e=p*p*(3-2*p);
+  see.style.setProperty('--tx',((W-Math.max(rel,0))*.6).toFixed(1)+'px');see.style.setProperty('--dim',(.38*e).toFixed(3));
+  end.style.setProperty('--lift',(.6+.4*Math.min(1,p*2)).toFixed(3));}
+ const req=()=>{if(!raf)raf=requestAnimationFrame(f);};scroller.addEventListener('scroll',req,{passive:true});addEventListener('resize',req);f();})();
+(()=>{const pl=outro.querySelector('.places');let on=false;
+ const io=new IntersectionObserver(es=>{const v=!mq.matches&&es[es.length-1].intersectionRatio>.5;if(v===on)return;on=v;
+  document.body.classList.toggle('at-end',v);document.body.classList.toggle('back-end',!v);},{root:scroller,threshold:[0,.5,1]});io.observe(pl);})();
+
+// ===================== LAB ROUND 3 =====================
+// ---- pattern threads (editorial tags: which mechanism each event shows)
+const THREADS=[
+ {id:'override',name:'State override',d:'A state law cancels what a city or county decided.',ev:[3,10,11,12,16,18,19,21,22,23,24,25,27]},
+ {id:'takeover',name:'Takeover',d:'The state removes or replaces elected local bodies.',ev:[7,14,17,20,26,28]},
+ {id:'vote',name:'Stripping the vote',d:'Rules written so Black votes count for less — or not at all.',ev:[0,7,8,11,15]},
+ {id:'force',name:'Force',d:'Power taken by violence when the law wasn’t enough.',ev:[0,4,7,9]},
+ {id:'courts',name:'Courts sign off',d:'Judges ruling that the override is legal.',ev:[3,5,10,15]},
+ {id:'local',name:'Local power pushes back',d:'Moments when communities won control for themselves.',ev:[1,6,13,18]}];
+const threadsOf=k=>THREADS.filter(th=>th.ev.includes(k));
+const ptn=document.createElement('div');ptn.className='ptn';ptn.innerHTML=`<button class="open" type="button" aria-haspopup="menu" aria-expanded="false" aria-controls="ptnmenu"><span class="lab">Patterns</span><svg viewBox="0 0 12 12" fill="none"><path d="M1 8l5-5 5 5" stroke="currentColor" stroke-width="1.5"/></svg></button>
+ <span class="ctl"><span class="cnt" aria-live="polite"></span><button class="rb pv" type="button" aria-label="Previous in pattern"><svg viewBox="0 0 12 12" fill="none"><path d="M8 1L3 6l5 5" stroke="currentColor" stroke-width="1.6"/></svg></button><button class="rb nx" type="button" aria-label="Next in pattern"><svg viewBox="0 0 12 12" fill="none"><path d="M4 1l5 5-5 5" stroke="currentColor" stroke-width="1.6"/></svg></button><button class="rb x" type="button" aria-label="Stop following this pattern"><svg viewBox="0 0 12 12" fill="none"><path d="M2 2l8 8M10 2l-8 8" stroke="currentColor" stroke-width="1.6"/></svg></button></span>
+ <ul class="ptnmenu" id="ptnmenu" role="menu">${THREADS.map(th=>`<li role="none"><button role="menuitemradio" aria-checked="false" data-id="${th.id}"><span class="t">${esc(th.name)}</span><span class="n">${th.ev.length} events</span><span class="d">${esc(th.d)}</span></button></li>`).join('')}</ul>`;
+document.querySelector('.eranav').after(ptn);
+const pOpen=ptn.querySelector('.open'),pMenu=ptn.querySelector('.ptnmenu'),pLab=ptn.querySelector('.lab'),pCnt=ptn.querySelector('.cnt');
+{const np=document.createElement('span');np.className='np';pOpen.before(np);np.appendChild(pOpen);np.appendChild(ptn.querySelector('.rb.x'));}
+// rolling text with an animated width (same carousel as the pills): old text slides up, new text rises in; the box resizes to fit
+const pMeas=document.createElement('span');pMeas.className='meas';ptn.appendChild(pMeas);
+function rollTo(el,text,dir=1,cls=null){if(!el.querySelector('.ft')){const t0=el.textContent;el.innerHTML=`<span class="ft">${esc(t0)}</span>`;}
+ const ft=el.querySelector('.ft'),cur=ft.textContent;if(cur===text&&el.dataset.w)return;
+ if(cls)el.classList.toggle(cls[0],cls[1]);const cs=getComputedStyle(el);['fontFamily','fontSize','fontWeight','fontStyle','letterSpacing'].forEach(k=>pMeas.style[k]=cs[k]);
+ if(cls&&!reduce.matches&&cur!==text)el.classList.toggle(cls[0],!cls[1]); // keep the old style while the old text fades out
+ const fromW=el.getBoundingClientRect().width;pMeas.textContent=text;const toW=Math.ceil(pMeas.getBoundingClientRect().width+parseFloat(cs.paddingLeft)+parseFloat(cs.paddingRight))+1;
+ el.style.width=fromW+'px';el.dataset.w=1;const tok=(el._tok||0)+1;el._tok=tok;
+ if(reduce.matches||cur===text){ft.textContent=text;ft.className='ft';ft.style.cssText='';el.style.width=toW+'px';return;}
+ void el.offsetWidth;el.style.width=toW+'px';
+ ft.className='ft go-out';ft.style.opacity='0';ft.style.transform=`translateY(${-dir*3}px)`;ft.style.filter='';
+ setTimeout(()=>{if(el._tok!==tok)return;if(cls)el.classList.toggle(cls[0],cls[1]);ft.textContent=text;ft.className='ft';ft.style.opacity='0';ft.style.transform=`translateY(${dir*3}px)`;ft.style.filter='blur(2px)';void ft.offsetWidth;
+  setTimeout(()=>{if(el._tok!==tok)return;ft.className='ft go-in';ft.style.opacity='1';ft.style.transform='translateY(0)';ft.style.filter='blur(0)';},150);},120);}
+
+let thread=null,tPos=-1;
+function setMenu(o){pMenu.classList.toggle('on',o);pOpen.setAttribute('aria-expanded',o);if(o){const b=pMenu.querySelector(`[data-id="${thread?thread.id:'override'}"]`);b&&b.focus();}}
+pOpen.addEventListener('click',()=>setMenu(!pMenu.classList.contains('on')));
+document.addEventListener('pointerdown',e=>{if(pMenu.classList.contains('on')&&!ptn.contains(e.target))setMenu(false);});
+pMenu.addEventListener('keydown',e=>{const bs=[...pMenu.querySelectorAll('button')],i=bs.indexOf(document.activeElement);e.stopPropagation();
+ if(e.key==='ArrowDown'){e.preventDefault();bs[(i+1)%bs.length].focus();}else if(e.key==='ArrowUp'){e.preventDefault();bs[(i-1+bs.length)%bs.length].focus();}else if(e.key==='Escape'){setMenu(false);pOpen.focus();}});
+pMenu.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;setMenu(false);setThread(b.dataset.id,true);});
+function showT(i){if(!thread)return;tPos=(i+thread.ev.length)%thread.ev.length;const k=thread.ev[tPos];rollTo(pCnt,`${tPos+1} / ${thread.ev.length}`,1);
+ if(mq.matches){evEls[k].scrollIntoView({behavior:reduce.matches?'auto':'smooth',block:'center'});}else goX(evX(k)-scroller.clientWidth*.4);
+ evEls[k].focus({preventScroll:true});}
+function setThread(id,jump){thread=THREADS.find(th=>th.id===id)||null;document.body.classList.toggle('ptn-on',!!thread);ptn.classList.toggle('on',!!thread);
+ pMenu.querySelectorAll('button').forEach(b=>b.setAttribute('aria-checked',thread&&b.dataset.id===id?'true':'false'));
+ evEls.forEach((el,k)=>el.classList.toggle('pm',!!thread&&thread.ev.includes(k)));
+ document.querySelectorAll('.ptags span').forEach(sp=>sp.classList.toggle('on',!!thread&&sp.dataset.id===thread.id));
+ [...segs.children].forEach((s,i)=>s.classList.toggle('pm',!!thread&&thread.ev.some(k=>EV[k][0]===i)));
+ rollTo(pLab,thread?thread.name:'Patterns',thread?1:-1,['name',!!thread]);
+ if(thread&&jump){const c=focusLine();let i=thread.ev.findIndex(k=>evX(k)>c-40);if(i<0)i=0;showT(i);}
+
+ if(cur>=0&&document.body.classList.contains('is-open'))fillD(cur);}
+
+const fitters=[];addEventListener('resize',()=>fitters.forEach(f=>f()));
+// pattern pills on every event; hovering one previews that thread (other events fade, Era Nav dims eras without it)
+let pvId=null;function previewThread(id){clearTimeout(pvT);const th=THREADS.find(t=>t.id===id);if(!th)return;if(pvId===id&&document.body.classList.contains('ptn-pv'))return;pvId=id;document.body.classList.add('ptn-pv');
+ evEls.forEach((el,k)=>el.classList.toggle('pv',th.ev.includes(k)));[...segs.children].forEach((s,i)=>s.classList.toggle('pv',th.ev.some(k=>EV[k][0]===i)));}
+let pvT=0;function clearPv(){clearTimeout(pvT);pvT=setTimeout(()=>document.body.classList.remove('ptn-pv'),90);}
+setTimeout(()=>{fitters.forEach(f=>f());document.fonts&&document.fonts.ready.then(()=>fitters.forEach(f=>f()));},0);
+evEls.forEach((el,k)=>{const ths=threadsOf(k);if(!ths.length)return;const d=document.createElement('span');d.className='ptags';d.setAttribute('aria-hidden','true');
+ d.innerHTML=ths.map(th=>`<span data-id="${th.id}"><b class="r"><b class="rr"><i>${esc(th.name)}</i><i>${esc(th.name)}</i></b></b></span>`).join('');el.querySelector('.inner').appendChild(d);
+ d.addEventListener('click',e=>{const sp=e.target.closest('span[data-id]');if(!sp)return;e.stopPropagation();e.preventDefault();clearPv();setThread(thread&&thread.id===sp.dataset.id?null:sp.dataset.id,false);});
+ d.addEventListener('pointerover',e=>{const sp=e.target.closest('span[data-id]');if(sp&&!thread)previewThread(sp.dataset.id);});
+ d.addEventListener('pointerleave',clearPv);
+ // widen an event just enough that its pills sit on one row (e.g. the Redeemers' three)
+ const fit=()=>{const sc=scroller.clientHeight/1117;if(mq.matches||!sc){el.style.width='';return;}const was=d.style.flexWrap;d.style.flexWrap='nowrap';
+  const need=[...d.children].reduce((a,c)=>a+c.getBoundingClientRect().width,0)+6*(d.children.length-1);d.style.flexWrap=was;
+  const pad=parseFloat(getComputedStyle(el.querySelector('.card')).paddingLeft)||0;const u=Math.ceil((need+pad+2)/sc);
+  el.style.width=u>320?`calc(${u}*var(--s))`:'';};
+ fitters.push(fit);
+ el.setAttribute('aria-label',el.getAttribute('aria-label').replace(/\. Open details$/,`. Patterns: ${ths.map(t=>t.name).join(', ')}. Open details`));});
+
+ptn.querySelector('.pv').addEventListener('click',()=>showT(tPos-1));ptn.querySelector('.nx').addEventListener('click',()=>showT(tPos+1));
+ptn.querySelector('.x').addEventListener('click',()=>{setThread(null);pOpen.focus();});
+// while a pattern is on, the overview's prev/next follow it
+// overview title: start at 120 and step down until it takes 4 lines at most
+function fitTitle(){const t=document.getElementById('dTitle');let ts=120;t.style.setProperty('--dts',ts);
+ const lines=()=>Math.round(t.getBoundingClientRect().height/(parseFloat(getComputedStyle(t).fontSize)*.7));
+ while(lines()>4&&ts>56){ts-=4;t.style.setProperty('--dts',ts);}}
+document.fonts&&document.fonts.ready.then(()=>{if(cur>=0)fitTitle();});addEventListener('resize',()=>{if(cur>=0)fitTitle();});
+const _fillD2=fillD;fillD=function(k){_fillD2(k);fitTitle();
+ const box=document.getElementById('dTitle').parentElement;box.querySelector('.dpat')?.remove();const ths=threadsOf(k);
+ if(ths.length){const d=document.createElement('div');d.className='dpat';d.setAttribute('aria-label','Patterns');d.innerHTML=ths.map(th=>`<button type="button" data-id="${th.id}" aria-pressed="${thread&&thread.id===th.id}" aria-label="${esc(th.name)}"><b class="r"><b class="rr"><i>${esc(th.name)}</i><i aria-hidden="true">${esc(th.name)}</i></b></b></button>`).join('');
+  d.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;setThread(thread&&thread.id===b.dataset.id?null:b.dataset.id,false);});box.appendChild(d);}
+ const pv=document.getElementById('dPrev'),nx=document.getElementById('dNext');const on=!!(thread&&thread.ev.includes(k));
+ if(thread&&thread.ev.includes(k)){const i=thread.ev.indexOf(k);navBtn(pv,i>0?thread.ev[i-1]:-1);navBtn(nx,i<thread.ev.length-1?thread.ev[i+1]:-1);tPos=i;rollTo(pCnt,`${i+1} / ${thread.ev.length}`,1);
+  document.getElementById('dnav').classList.toggle('single',pv.hidden||nx.hidden);}
+ // the "in <pattern>" line: grows the button open when it first appears, collapses it when it goes, and only re-fades when it stays
+ [pv,nx].forEach(b=>{const old=b.querySelector('.inp:not(.shrink)');const want=on&&!b.hidden;
+  if(want){if(old){old.textContent='in '+thread.name;old.classList.remove('grow');old.style.animation='none';void old.offsetWidth;old.style.animation='';}
+   else{const s=document.createElement('span');s.className='inp grow';s.textContent='in '+thread.name;b.appendChild(s);}}
+  else if(old){old.classList.remove('grow');old.classList.add('shrink');setTimeout(()=>old.remove(),340);}});};
+addEventListener('keydown',e=>{if(!thread||!document.body.classList.contains('is-open'))return;const i=thread.ev.indexOf(cur);if(i<0)return;
+ if(e.key==='ArrowRight'&&i<thread.ev.length-1){e.preventDefault();e.stopImmediatePropagation();openD(thread.ev[i+1],true);}
+ else if(e.key==='ArrowLeft'&&i>0){e.preventDefault();e.stopImmediatePropagation();openD(thread.ev[i-1],true);}},true);
+
+
+// ---------- overview pictures (no halftone) — several per event sit in a row; dots + drag move between them
+const LAY={ // Figma 582:51874, in px of a 454-wide slide: back card, photo card, caption (inside the back card)
+ wide:{bl:37,bt:113,bw:400,bh:284,br:0,pl:24,pt:6,pw:417,ph:323,pr:-2.1,pp:12,cl:17,ct:231},
+ tall:{bl:79,bt:59,bw:314,bh:409,br:1.3,pl:72,pt:10,pw:305,ph:380,pr:.1,pp:6,cl:19,ct:341},
+ tall2:{bl:121,bt:90,bw:268,bh:326,br:0,pl:84,pt:35,pw:268,ph:323,pr:2.9,pp:10,cl:18,ct:273}};
+const PICS={...{"0": [["auction", {"bl": 27, "bt": 66, "bw": 400, "bh": 297, "br": 0, "pl": 18, "pt": 6, "pw": 417, "ph": 293, "pr": -2, "pp": 12, "cl": 17, "ct": 247, "cw": 320}, "Enslaved family at auction, 1861. Virginia Museum of History & Culture"], ["smith", {"bl": 77, "bt": 66, "bw": 300, "bh": 330, "br": 0, "pl": 95, "pt": 6, "pw": 264, "ph": 326, "pr": 1.5, "pp": 8, "cl": 17, "ct": 280, "cw": 266}, "Family on Smith’s Plantation, South Carolina, 1862. Library of Congress"], ["slave", {"bl": 27, "bt": 66, "bw": 400, "bh": 331, "br": 0, "pl": 18, "pt": 6, "pw": 417, "ph": 327, "pr": 2.5, "pp": 12, "cl": 17, "ct": 281, "cw": 320}, "Slave state – free state, 1850s. Library of Congress"]], "2": [["johnson", {"bl": 27, "bt": 66, "bw": 400, "bh": 331, "br": 0, "pl": 18, "pt": 6, "pw": 417, "ph": 327, "pr": -2, "pp": 12, "cl": 17, "ct": 281, "cw": 320}, "Andrew Johnson taking the oath of office, 1866. New York Public Library"], ["laws", {"bl": 77, "bt": 66, "bw": 300, "bh": 349, "br": 0, "pl": 113, "pt": 6, "pw": 228, "ph": 326, "pr": 1.5, "pp": 8, "cl": 17, "ct": 280, "cw": 266}, "Laws of the State of Mississippi, 1865. National Museum of African American History and Culture"], ["toc", {"bl": 77, "bt": 66, "bw": 300, "bh": 349, "br": 0, "pl": 118, "pt": 6, "pw": 219, "ph": 326, "pr": 2.5, "pp": 8, "cl": 17, "ct": 280, "cw": 266}, "Laws of the State of Mississippi, 1865, table of contents. National Museum of African American History and Culture"], ["postcard", {"bl": 27, "bt": 66, "bw": 400, "bh": 273, "br": 0, "pl": 18, "pt": 6, "pw": 417, "ph": 269, "pr": -1.5, "pp": 12, "cl": 17, "ct": 223, "cw": 320}, "Postcard of Southern agricultural workers. Library of Congress"]], "3": [["dillon", {"bl": 77, "bt": 66, "bw": 300, "bh": 330, "br": 0, "pl": 128, "pt": 6, "pw": 199, "ph": 326, "pr": -2, "pp": 8, "cl": 17, "ct": 280, "cw": 266}, "John F. Dillon. New York Public Library"]], "5": [["waite", {"bl": 27, "bt": 66, "bw": 400, "bh": 287, "br": 0, "pl": 18, "pt": 6, "pw": 417, "ph": 283, "pr": -2, "pp": 12, "cl": 17, "ct": 237, "cw": 320}, "Supreme Court of the United States, the Waite Court, c. 1876. Wikimedia Commons"], ["klan", {"bl": 77, "bt": 66, "bw": 300, "bh": 349, "br": 0, "pl": 102, "pt": 6, "pw": 251, "ph": 326, "pr": 1.5, "pp": 8, "cl": 17, "ct": 280, "cw": 266}, "Two members of the Klan in their disguises, 1868. Missouri Historical Society"]], "6": [["missouri", {"bl": 77, "bt": 66, "bw": 300, "bh": 330, "br": 0, "pl": 102, "pt": 6, "pw": 250, "ph": 326, "pr": -2, "pp": 8, "cl": 17, "ct": 280, "cw": 266}, "Constitutional Convention of Missouri, 1875. Missouri Historical Society"]], "7": [["union", {"bl": 77, "bt": 66, "bw": 300, "bh": 330, "br": 0, "pl": 94, "pt": 6, "pw": 266, "ph": 326, "pr": -2, "pp": 8, "cl": 17, "ct": 280, "cw": 266}, "“The Union as it was,” 1874. Library of Congress"]], "9": [["wilm", {"bl": 27, "bt": 66, "bw": 400, "bh": 205, "br": 0, "pl": 18, "pt": 6, "pw": 417, "ph": 201, "pr": -2, "pp": 12, "cl": 17, "ct": 155, "cw": 320}, "The Wilmington coup, November 1898. Library of Congress"]], "11": [["mont", {"bl": 27, "bt": 66, "bw": 400, "bh": 289, "br": 0, "pl": 18, "pt": 6, "pw": 417, "ph": 285, "pr": -2, "pp": 12, "cl": 17, "ct": 239, "cw": 320}, "The Montgomery Advertiser front page, November 12, 1901"]], "13": [["button", {"bl": 77, "bt": 66, "bw": 300, "bh": 349, "br": 0, "pl": 77, "pt": 6, "pw": 300, "ph": 326, "pr": -2, "pp": 8, "cl": 17, "ct": 280, "cw": 266}, "DC Home Rule button, 1973. National Museum of African American History and Culture"]], "15": [["bolden", {"bl": 54, "bt": 66, "bw": 347, "bh": 357, "br": 0, "pl": 45, "pt": 6, "pw": 364, "ph": 334, "pr": -2, "pp": 12, "cl": 17, "ct": 288, "cw": 313}, "Wiley Bolden at the Mobile County Courthouse, April 1981. Alabama Department of Archives and History"]], "18": [["fight", {"bl": 27, "bt": 66, "bw": 400, "bh": 323, "br": 0, "pl": 18, "pt": 6, "pw": 417, "ph": 319, "pr": -2, "pp": 12, "cl": 17, "ct": 273, "cw": 320}, "Fight for $15 banner, New York City. Sonia Singh / Labor Notes"]], "22": [["g23", {"bl": 77, "bt": 66, "bw": 300, "bh": 368, "br": 0, "pl": 70, "pt": 6, "pw": 315, "ph": 326, "pr": -2, "pp": 8, "cl": 17, "ct": 280, "cw": 266}, "George Floyd protest, Grand Army Plaza, Brooklyn, June 7, 2020. Rhododendrites, CC BY-SA 4.0, via Wikimedia Commons"]], "8": [["m09", {"bl": 77, "bt": 66, "bw": 300, "bh": 368, "br": 0, "pl": 92, "pt": 6, "pw": 270, "ph": 326, "pr": -2, "pp": 8, "cl": 17, "ct": 280, "cw": 266}, "Surviving delegates of the 1890 Mississippi Constitutional Convention, photographed after 1902. Mississippi Department of Archives and History"]], "12": [["f13", {"bl": 77, "bt": 66, "bw": 300, "bh": 368, "br": 0, "pl": 94, "pt": 6, "pw": 265, "ph": 326, "pr": -2, "pp": 8, "cl": 17, "ct": 280, "cw": 266}, "Depression-era portrait of a mother and children. Library of Congress, Prints & Photographs Division, FSA/OWI Collection"]], "16": [["t17", {"bl": 77, "bt": 66, "bw": 300, "bh": 330, "br": 0, "pl": 101, "pt": 6, "pw": 252, "ph": 326, "pr": -2, "pp": 8, "cl": 17, "ct": 280, "cw": 266}, "Tobacco Institute advertisement, via UCSF Truth Tobacco Industry Documents"]], "17": [["h18", {"bl": 77, "bt": 66, "bw": 300, "bh": 349, "br": 0, "pl": 96, "pt": 6, "pw": 262, "ph": 326, "pr": -2, "pp": 8, "cl": 17, "ct": 280, "cw": 266}, "“State Takeover in the Jersey City School District,” legislative hearing, March 10, 1993. New Jersey State Library"]], "19": [["d20", {"bl": 27, "bt": 66, "bw": 400, "bh": 325, "br": 0, "pl": 18, "pt": 6, "pw": 417, "ph": 321, "pr": -2, "pp": 12, "cl": 17, "ct": 275, "cw": 320}, "“New gun law has officials scrambling,” The Daytona Beach News-Journal, Sept. 30, 2011"]], "20": [["m21", {"bl": 77, "bt": 66, "bw": 300, "bh": 330, "br": 0, "pl": 122, "pt": 6, "pw": 210, "ph": 326, "pr": -2, "pp": 8, "cl": 17, "ct": 280, "cw": 266}, "“Were voters’ rights violated?” Muskegon Chronicle, Apr. 4, 2017"]], "21": [["k22", {"bl": 27, "bt": 66, "bw": 400, "bh": 309, "br": 0, "pl": 18, "pt": 6, "pw": 417, "ph": 305, "pr": -2, "pp": 12, "cl": 17, "ct": 259, "cw": 320}, "Tucson City Council meeting. Jude Joffe-Block/KJZZ"]], "23": [["e24", {"bl": 27, "bt": 66, "bw": 400, "bh": 341, "br": 0, "pl": 18, "pt": 6, "pw": 417, "ph": 318, "pr": -2, "pp": 12, "cl": 17, "ct": 272, "cw": 320}, "Marchers demanding an eviction freeze, Milwaukee, August 2020. Isiah Holmes/Wisconsin Examiner"]], "25": [["t26", {"bl": 27, "bt": 66, "bw": 400, "bh": 294, "br": 0, "pl": 18, "pt": 6, "pw": 417, "ph": 290, "pr": -2, "pp": 12, "cl": 17, "ct": 244, "cw": 320}, "#TeachTruth demonstrator, May 2023. Education Week"]], "26": [["sinc", {"bl": 27, "bt": 66, "bw": 400, "bh": 309, "br": 0, "pl": 18, "pt": 6, "pw": 417, "ph": 286, "pr": -2, "pp": 12, "cl": 17, "ct": 240, "cw": 320}, "Parents and students outside Sinclair Elementary protest the state takeover, Apr. 6, 2023. Douglas Sweet Jr. for The Texas Tribune"], ["hisd", {"bl": 27, "bt": 66, "bw": 400, "bh": 293, "br": 0, "pl": 18, "pt": 6, "pw": 417, "ph": 289, "pr": 1.5, "pp": 12, "cl": 17, "ct": 243, "cw": 320}, "A man is removed from a Houston ISD board meeting, 2023"], ["guard", {"bl": 27, "bt": 66, "bw": 400, "bh": 372, "br": 0, "pl": 18, "pt": 6, "pw": 417, "ph": 330, "pr": 2.5, "pp": 12, "cl": 17, "ct": 284, "cw": 320}, "Mississippi National Guard soldier carries water to a car, State Fairgrounds, Jackson, Sept. 1, 2022. Staff Sgt. Connie Jones, U.S. Army National Guard"], ["pai", {"bl": 27, "bt": 66, "bw": 400, "bh": 202, "br": 0, "pl": 18, "pt": 6, "pw": 417, "ph": 198, "pr": -1.5, "pp": 12, "cl": 17, "ct": 152, "cw": 320}, "Water distribution in Jackson, September 2022. Courtesy of People’s Advocacy Institute"], ["usace", {"bl": 27, "bt": 66, "bw": 400, "bh": 309, "br": 0, "pl": 18, "pt": 6, "pw": 417, "ph": 286, "pr": 2, "pp": 12, "cl": 17, "ct": 240, "cw": 320}, "Army Corps of Engineers staff at a Jackson water treatment plant, Sept. 26, 2022. U.S. Army Corps of Engineers"]], "27": [["jnk", {"bl": 27, "bt": 66, "bw": 400, "bh": 306, "br": 0, "pl": 18, "pt": 6, "pw": 417, "ph": 283, "pr": -2, "pp": 12, "cl": 17, "ct": 237, "cw": 320}, "No Kings rally by the Mississippi Capitol, Jackson, Oct. 18, 2025. Shaunicy Muhammad/Mississippi Free Press"], ["dc", {"bl": 27, "bt": 66, "bw": 400, "bh": 322, "br": 0, "pl": 18, "pt": 6, "pw": 417, "ph": 318, "pr": 1.5, "pp": 12, "cl": 17, "ct": 272, "cw": 320}, "No Kings day rally, Washington, D.C., Oct. 18, 2025. Ashley Murray/States Newsroom"]], "28": [["jam", {"bl": 27, "bt": 66, "bw": 400, "bh": 290, "br": 0, "pl": 18, "pt": 6, "pw": 417, "ph": 286, "pr": -2, "pp": 12, "cl": 17, "ct": 240, "cw": 320}, "Jamala Rogers leading a chant at a protest. St. Louis American"], ["pd", {"bl": 27, "bt": 66, "bw": 400, "bh": 305, "br": 0, "pl": 18, "pt": 6, "pw": 417, "ph": 282, "pr": 1.5, "pp": 12, "cl": 17, "ct": 236, "cw": 320}, "“St. Louis police takeover measure clears state Senate,” St. Louis Post-Dispatch, Mar. 12, 2025. Photo: Christian Gooden"]], "10": [["plessy", "tall"], ["sign", {"bl": 77, "bt": 66, "bw": 300, "bh": 349, "br": 0, "pl": 134, "pt": 6, "pw": 185, "ph": 326, "pr": 1.5, "pp": 8, "cl": 17, "ct": 280, "cw": 266}, "Sign from a segregated waiting room, 1930s. National Museum of African American History and Culture"]], "14": [["voting", "tall2"], ["brown", {"bl": 30, "bt": 66, "bw": 395, "bh": 357, "br": 0, "pl": 21, "pt": 6, "pw": 412, "ph": 334, "pr": 1.5, "pp": 12, "cl": 17, "ct": 288, "cw": 320}, "A mother and daughter on the steps of the Supreme Court with news of Brown v. Board. Library of Congress"], ["sncc", {"bl": 68, "bt": 66, "bw": 317, "bh": 338, "br": 0, "pl": 60, "pt": 6, "pw": 334, "ph": 334, "pr": 2.5, "pp": 12, "cl": 17, "ct": 288, "cw": 283}, "SNCC button, 1960s. National Museum of African American History and Culture"]], "4": [["colfax", "wide"]]},1:[['congressOv','wide'],['dunn','tall','Oscar J. Dunn and African American delegates to the Louisiana constitutional convention, 1868'],['radicals','tall2','Radical members of the first South Carolina legislature after the war, 1868'],["farm", {"bl": 27, "bt": 66, "bw": 400, "bh": 292, "br": 0, "pl": 18, "pt": 6, "pw": 417, "ph": 269, "pr": -1.5, "pp": 12, "cl": 17, "ct": 223, "cw": 320}, "Ransom and Sarah Williams Farmstead Project. The Dolph Briscoe Center for American History, The University of Texas at Austin"], ["school", {"bl": 27, "bt": 66, "bw": 400, "bh": 267, "br": 0, "pl": 18, "pt": 6, "pw": 417, "ph": 263, "pr": 2, "pp": 12, "cl": 17, "ct": 217, "cw": 320}, "Freedmen’s School, 1868. National Museum of African American History and Culture"]]};
+const dImgF=document.getElementById('dImg'),dTrk=document.getElementById('dTrk'),dSel=document.getElementById('dSel'),dVp=dImgF.querySelector('.vp');let pIdx=0,pN=0;
+function picsOf(k){const x=EV[k];if(PICS[k])return PICS[k].map((p,i)=>({src:p[0],lay:p[1],cap:p[2]||(i===0?x[6]:'')}));
+ if(!x[5])return [];const pt=x[5]==='plessy'?'tall':x[5]==='voting'?'tall2':'wide';return [{src:x[5],lay:pt,cap:x[6]}];}
+let pH=[];const setH=h=>dTrk.style.setProperty('--cur',h);
+function fitSl(){const f=dTrk.firstElementChild,u=f?f.offsetWidth/454:0;if(!u)return;
+ [...dTrk.children].forEach((s,i)=>{const b=s.querySelector('.back'),c=s.querySelector('figcaption'),r=s.querySelector('.pr');b.style.height='';
+  if(c){const need=c.offsetTop+c.offsetHeight+12*u;if(need>b.offsetHeight)b.style.height=need+'px';}
+  pH[i]=Math.ceil(Math.max(b.offsetTop+b.offsetHeight,r.offsetTop+r.offsetHeight)/u)+8;s.style.setProperty('--sh',pH[i]);});
+ setH(pH[pIdx]);}
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>{if(pN)fitSl();});
+function showPics(k){const ps=picsOf(k);pH=[];pN=ps.length;pIdx=0;dImgF.hidden=!pN;dImgF.classList.toggle('multi',pN>1);if(!pN){dTrk.innerHTML='';dSel.innerHTML='';return;}
+ dTrk.classList.add('dragging');dTrk.style.translate='0px 0px';
+ dTrk.innerHTML=ps.map((p,i)=>{const L=typeof p.lay==='string'?LAY[p.lay]:p.lay;pH[i]=Math.ceil(Math.max(L.pt+L.ph,L.bt+L.bh))+8;const v=Object.entries(L).map(([a,b])=>`--${a}:${/r$/.test(a)?b+'deg':b}`).join(';');
+  return `<div class="sl" style="${v};--sh:${pH[i]}" role="group" aria-roledescription="slide" aria-label="Picture ${i+1} of ${pN}"><div class="back">${p.cap?`<figcaption>${esc(p.cap)}</figcaption>`:''}</div><div class="pr"><img alt="${esc(p.cap||'')}" draggable="false" src="${IMG[p.src]}"></div></div>`;}).join('');
+ setH(pH[0]);dSel.innerHTML=ps.map((p,i)=>`<button type="button" role="tab" aria-label="Picture ${i+1}" aria-selected="${i===0}"></button>`).join('');
+ fitSl();requestAnimationFrame(()=>dTrk.classList.remove('dragging'));}
+function goPic(i){pIdx=Math.max(0,Math.min(pN-1,i));setH(pH[pIdx]);const w=dTrk.firstElementChild?dTrk.firstElementChild.offsetWidth:0,g=parseFloat(getComputedStyle(dTrk).columnGap)||0;
+ dTrk.style.translate=`${-pIdx*(w+g)}px 0px`;[...dSel.children].forEach((b,j)=>b.setAttribute('aria-selected',j===pIdx));}
+dSel.addEventListener('click',e=>{const b=e.target.closest('button');if(b)goPic([...dSel.children].indexOf(b));});
+dSel.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();e.stopPropagation();goPic(pIdx+(e.key==='ArrowRight'?1:-1));dSel.children[pIdx].focus();}});
+(()=>{let id=null,sx=0,base=0,w=1,moved=false;
+ dVp.addEventListener('pointermove',e=>{const r=dVp.getBoundingClientRect();dVp.style.setProperty('--mx',(e.clientX-r.left-36)+'px');dVp.style.setProperty('--my',(e.clientY-r.top-19)+'px');
+  if(e.pointerId!==id)return;if(e.pointerType==='mouse'&&!(e.buttons&1)){end(e);return;}const dx=e.clientX-sx;if(Math.abs(dx)>4)moved=true;
+  let x=base+dx;const min=-(pN-1)*w;if(x>0)x*=.35;else if(x<min)x=min+(x-min)*.35;dTrk.style.translate=`${x}px 0px`;const f=Math.max(0,Math.min(pN-1,-x/w)),a=Math.floor(f),c=Math.min(pN-1,a+1);setH(pH[a]+(pH[c]-pH[a])*(f-a));});
+ dVp.addEventListener('pointerdown',e=>{if(pN<2||e.button>0)return;e.preventDefault();getSelection().removeAllRanges();id=e.pointerId;try{dVp.setPointerCapture(id);}catch(_){}document.body.classList.add('pic-drag');sx=e.clientX;moved=false;
+  const s=dTrk.firstElementChild;w=s.offsetWidth+(parseFloat(getComputedStyle(dTrk).columnGap)||0);base=-pIdx*w;dTrk.classList.add('dragging');dVp.classList.add('held');});
+ function end(e){if(id===null||e.pointerId!==id)return;id=null;document.body.classList.remove('pic-drag');try{dVp.releasePointerCapture(e.pointerId);}catch(_){}dTrk.classList.remove('dragging');dVp.classList.remove('held');const dx=e.clientX-sx;
+  goPic(Math.abs(dx)>w*.15?pIdx+(dx<0?1:-1):pIdx);}
+ // finish the drag however the button is released: on the pictures, elsewhere in the page, or if capture is lost
+ dVp.addEventListener('pointerup',end);dVp.addEventListener('pointercancel',end);dVp.addEventListener('lostpointercapture',end);
+ addEventListener('pointerup',end,true);addEventListener('pointercancel',end,true);addEventListener('blur',()=>{if(id!==null)end({pointerId:id,clientX:sx});});
+ dVp.addEventListener('dragstart',e=>e.preventDefault());
+ addEventListener('resize',()=>{if(pN){fitSl();goPic(pIdx);}});})();
+</script>
+<nav class="mnav" id="mnav" aria-label="Move through the timeline">
+  <div class="ml"><b id="mNum">01</b><span id="mName"></span></div>
+  <div class="mc"><span class="mn" id="mCount" aria-live="polite"></span>
+    <button type="button" id="mPrev" aria-label="Previous event"><svg width="20" height="16" viewBox="0 0 20 16" fill="none" aria-hidden="true"><path d="M19 8H2M2 8L8.5 1.5M2 8L8.5 14.5" stroke="currentColor" stroke-width="1.5"/></svg></button>
+    <button type="button" class="nx" id="mNext" aria-label="Next event"><svg width="20" height="16" viewBox="0 0 20 16" fill="none" aria-hidden="true"><path d="M1 8H18M18 8L11.5 1.5M18 8L11.5 14.5" stroke="currentColor" stroke-width="1.5"/></svg></button>
+  </div>
+</nav>
+<script>
+/* compact navigator for phone and tablet: current era, event counter, previous / next */
+(function(){const m=matchMedia('(max-width:720px)'),num=document.getElementById('mNum'),name=document.getElementById('mName'),count=document.getElementById('mCount'),pv=document.getElementById('mPrev'),nx=document.getElementById('mNext');
+ const pad=n=>String(n).padStart(2,'0');let k=-1;
+ function line(){return innerHeight*.4;}
+ function sync(){if(!m.matches)return;const y=line();let e=0;eraEls.forEach((x,i)=>{if(x.panel.getBoundingClientRect().top<=y)e=i;});
+  k=-1;evEls.forEach((el,i)=>{if(el&&el.getBoundingClientRect().top<=y)k=i;});
+  num.textContent=pad(e+1);name.textContent=ERAS[e].name;count.textContent=pad(Math.max(k,0)+1)+' / '+EV.length;pv.disabled=k<=0&&scrollY<40;nx.disabled=k>=EV.length-1;}
+ function go(i){i=Math.max(0,Math.min(EV.length-1,i));const el=evEls[i];if(!el)return;const top=el.getBoundingClientRect().top+scrollY-90;
+  scrollTo({top,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});}
+ pv.addEventListener('click',()=>go(k<=0?0:k-1));nx.addEventListener('click',()=>go(k+1));
+ let raf=0;addEventListener('scroll',()=>{if(!raf)raf=requestAnimationFrame(()=>{raf=0;sync();});},{passive:true});addEventListener('resize',sync);m.addEventListener('change',sync);sync();
 })();
 </script>
 </body>
