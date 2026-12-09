@@ -363,6 +363,14 @@ a.pill:hover{background:var(--ink);color:var(--paper);border-color:var(--ink)}
 .prob img.ico{width:clamp(78px,9vw,150px);height:auto;transition:transform .45s var(--ez-pop)}
 .prob:hover img.ico{transform:translate(-3px,-5px) scale(1.06) rotate(-2deg)}
 .place-art img.ico{position:absolute;inset:12% 10% 10% 14%;width:76%;height:auto}
+
+/* timeline door: the copy and the axis are one dark block */
+.axiswrap{background:transparent;color:var(--paper);margin-top:clamp(20px,3vh,44px)}
+.axis::after{background:var(--paper)}
+.ev .stem{background:repeating-linear-gradient(to bottom,var(--paper) 0 3px,transparent 3px 6px)}
+.ev .tag{color:var(--ink)}
+.ev:hover .tag{background:var(--paper);color:var(--ink)}
+.ev:hover .dot::after{background:var(--evc)}
 </style>
 </head>
 <body>
