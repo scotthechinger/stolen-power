@@ -364,13 +364,29 @@ a.pill:hover{background:var(--ink);color:var(--paper);border-color:var(--ink)}
 .prob:hover img.ico{transform:translate(-3px,-5px) scale(1.06) rotate(-2deg)}
 .place-art img.ico{position:absolute;inset:12% 10% 10% 14%;width:76%;height:auto}
 
-/* timeline door: the copy and the axis are one dark block */
-.axiswrap{background:transparent;color:var(--paper);margin-top:clamp(20px,3vh,44px)}
-.axis::after{background:var(--paper)}
-.ev .stem{background:repeating-linear-gradient(to bottom,var(--paper) 0 3px,transparent 3px 6px)}
-.ev .tag{color:var(--ink)}
-.ev:hover .tag{background:var(--paper);color:var(--ink)}
-.ev:hover .dot::after{background:var(--evc)}
+/* timeline door: one compact yellow block; the eight moments run behind the copy as a backdrop */
+.d2{--bg:var(--yellow);--fg:var(--ink);--nc:#F8C546;padding-bottom:clamp(72px,11vh,150px)}
+.d2 .grid{z-index:2}
+.d2 .hl{--hc:var(--paper)}
+.d2 .btn.on-ink{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.d2 .btn.on-ink:hover{background:var(--ink-2)}
+.axiswrap{position:absolute;inset:0 0 0 50%;z-index:0;margin:0;background:transparent;color:var(--ink);overflow:hidden;pointer-events:none;opacity:.42}
+.axis{min-width:0;width:100%;height:100%}
+.axis::before{background:linear-gradient(90deg,var(--green) 0 25%,var(--pink) 25% 37.5%,var(--blue) 37.5% 50%,var(--coral) 50% 62.5%,var(--paper) 62.5% 75%,var(--green) 75% 100%)}
+.ev h3{display:none}
+.ev .print{width:min(100%,190px);mix-blend-mode:multiply;background:transparent;box-shadow:none}
+/* the line runs along the bottom edge so it never crosses the copy; moments rise from it at two heights */
+.axis{--ly:calc(100% - clamp(30px,5vh,56px))}
+.axis::before,.axis::after{top:var(--ly)}
+.ev .dot{top:var(--ly)}
+.ev.top .stem,.ev.bot .stem{top:10%;bottom:calc(100% - var(--ly));transform-origin:50% 100%}
+.ev.bot .stem{top:44%}
+.ev.top .inner{top:10%;bottom:auto}
+.ev.bot .inner{top:44%;bottom:auto}
+.js .ev.pre .stem{transform:scaleY(0)}
+.axis{padding:0 clamp(12px,2vw,36px)}
+/* one column: the backdrop sits behind the highlighted line and button, below the copy */
+@media (max-width:900px){.axiswrap{inset:auto 0 0 0;height:36%;opacity:.3}.axis{width:100%;min-width:0}.ev .print{display:none}}
 </style>
 </head>
 <body>
@@ -513,14 +529,14 @@ a.pill:hover{background:var(--ink);color:var(--paper);border-color:var(--ink)}
       <a class="next lbl" href="#tracker" style="margin-top:0">Next · 03 Tracker ↓</a>
     </div>
   </div>
-  <div class="axiswrap" tabindex="0" role="region" aria-label="Eight moments, 1865 to 2025">
+  <div class="axiswrap" aria-hidden="true">
     <div class="axis" id="axis">
       <div class="ev top" style="--evc:var(--green);--i:0"><span class="stem"></span><span class="dot"></span><div class="inner"><div class="print"><img src="img/tl-1865.webp" alt="A freedmen's school, 1868" loading="lazy" width="420" height="320"></div><span class="tag">1865</span><h3>communities build</h3></div></div>
       <div class="ev bot" style="--evc:var(--green);--i:1"><span class="stem"></span><span class="dot"></span><div class="inner"><span class="tag">1875</span><h3>Redeemers dismantle</h3><div class="print"><img src="img/tl-1875.webp" alt="Engraving of the aftermath of the Colfax massacre, 1873" loading="lazy" width="420" height="320"></div></div></div>
       <div class="ev top" style="--evc:var(--pink);--i:2"><span class="stem"></span><span class="dot"></span><div class="inner"><div class="print"><img src="img/tl-1898.webp" alt="A crowd in front of a burned building in Wilmington, 1898" loading="lazy" width="420" height="320"></div><span class="tag">1898</span><h3>Wilmington</h3></div></div>
       <div class="ev bot" style="--evc:var(--blue);--i:3"><span class="stem"></span><span class="dot"></span><div class="inner"><span class="tag">1944</span><h3>right-to-work</h3></div></div>
       <div class="ev top" style="--evc:var(--coral);--i:4"><span class="stem"></span><span class="dot"></span><div class="inner"><div class="print"><img src="img/tl-1956.webp" alt="A 1957 segregationist voting guide" loading="lazy" width="420" height="320"></div><span class="tag">1956</span><h3>Massive Resistance</h3></div></div>
-      <div class="ev bot" style="--evc:var(--yellow);--i:5"><span class="stem"></span><span class="dot"></span><div class="inner"><span class="tag">2011</span><h3>emergency managers</h3></div></div>
+      <div class="ev bot" style="--evc:var(--paper);--i:5"><span class="stem"></span><span class="dot"></span><div class="inner"><span class="tag">2011</span><h3>emergency managers</h3></div></div>
       <div class="ev top" style="--evc:var(--green);--i:6"><span class="stem"></span><span class="dot"></span><div class="inner"><span class="tag">2023</span><h3>Houston · Jackson</h3></div></div>
       <div class="ev bot" style="--evc:var(--green);--i:7"><span class="stem"></span><span class="dot"></span><div class="inner"><span class="tag">2025</span><h3>St. Louis</h3></div></div>
     </div>
