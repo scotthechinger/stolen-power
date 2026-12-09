@@ -109,7 +109,12 @@ a.pill:hover{background:var(--ink);color:var(--paper);border-color:var(--ink)}
 .hero-low{margin-top:clamp(28px,3.4vw,64px)}
 .hero-sub{position:relative;z-index:3;width:min(100%,54vw);max-width:900px}
 .hero-sub .lead{margin:0 0 clamp(18px,1.8vw,30px)}
-.ast{text-decoration:none;font-style:normal;font-weight:300;padding:0 .08em}
+.ast{color:inherit;text-decoration:underline;text-decoration-thickness:.07em;text-underline-offset:.14em;cursor:pointer;white-space:nowrap}
+.ast-go{display:inline-flex;align-items:center;justify-content:center;width:.78em;height:.78em;margin:0 .12em 0 .16em;border-radius:50%;background:var(--ink);color:var(--paper);vertical-align:.06em;transition:transform .25s var(--ez-out),background .2s}
+.ast-go svg{width:58%;height:58%;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;animation:astbob 1.8s ease-in-out infinite}
+.ast:hover .ast-go,.ast:focus-visible .ast-go{transform:translateY(.1em);background:var(--coral)}
+@keyframes astbob{0%,100%{transform:translateY(-8%)}50%{transform:translateY(12%)}}
+@media (prefers-reduced-motion:reduce){.ast-go svg{animation:none}}
 .btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:clamp(20px,3vh,32px)}
 .stolen .btn{background:var(--yellow);border-color:var(--yellow);color:var(--ink)}
 .stolen .btn.ghost{background:transparent;border-color:var(--paper);color:var(--paper)}
@@ -428,7 +433,7 @@ a.pill:hover{background:var(--ink);color:var(--paper);border-color:var(--ink)}
   <div class="hero-low">
     <div class="hero-sub">
       <p class="lead">Across the country, state governments are taking away our right, as Black and brown communities, to govern ourselves. They take over our schools. They seize our police departments and our water. They overrule what we voted for.</p>
-      <p class="hl"><span>This<a class="ast" href="#whatitis" title="What this is called">*</a> is a 150-year-old strategy being deployed more aggressively than ever before. <b>But communities are fighting back.</b></span></p>
+      <p class="hl"><span><a class="ast" href="#whatitis" aria-label="This: jump to what it is called">This*<i class="ast-go" aria-hidden="true"><svg viewBox="0 0 12 12"><path d="M6 2v7.4M2.6 6.2 6 9.6l3.4-3.4"/></svg></i></a> is a 150-year-old strategy being deployed more aggressively than ever before. <b>But communities are fighting back.</b></span></p>
       <div class="btns">
         <a class="btn" href="how-it-happens.html">Watch video <i>→</i></a>
         <a class="btn ghost" href="#toc">Learn more <i>→</i></a>
