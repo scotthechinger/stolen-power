@@ -468,18 +468,18 @@ td.notes{max-width:34em}
 .prob:hover img.ico{transform:translate(-3px,-5px) scale(1.06) rotate(-2deg)}
 .place-art img.ico{position:absolute;inset:12% 10% 10% 14%;width:76%;height:auto}
 </style>
-</head>
+<style id="sp-brand">@font-face{font-family:"SP Bayard";src:url(fonts/BAYARD-Regular.woff2) format("woff2");font-display:swap}.sp-wm{display:inline-flex;align-items:center;gap:0;font-family:"SP Bayard","Anton",Impact,sans-serif;font-size:clamp(27px,2.2vw,38px);line-height:1;letter-spacing:.015em;white-space:nowrap;color:inherit;text-decoration:none}.sp-wm i{font-style:normal;text-transform:lowercase;background:#1C1C1C;color:#FFFDF8;padding:.13em .2em .03em .22em}.sp-wm b{font-weight:400;text-transform:uppercase;background:#FFD05F;color:#1C1C1C;padding:.13em .22em .03em;rotate:-4deg;translate:-.05em .04em;position:relative;transition:rotate .3s cubic-bezier(.3,1.5,.5,1),translate .3s cubic-bezier(.3,1.5,.5,1)}a:hover>.sp-wm b,a:focus-visible>.sp-wm b{rotate:5deg;translate:.16em -.14em}.brand,.sp-brand,.the-header__name{text-decoration:none;align-items:center}.sp-nav-r{display:flex;align-items:center;justify-content:flex-end;gap:10px}.sp-about{display:inline-block;box-sizing:border-box;border:1.5px solid currentColor;color:inherit;text-decoration:none;white-space:nowrap;padding:11.5px 24px;font-size:clamp(13px,1vw,17px);line-height:inherit;transition:background-color .2s,color .2s}.sp-about:hover{background:#1C1C1C;color:#FFFDF8;border-color:#1C1C1C}.hero-dark .topnav:not(.solid) .sp-about:hover{background:#FFFDF8;color:#1C1C1C;border-color:#FFFDF8}a.sp-ab{background:#FFD05F!important;color:#1C1C1C!important;border-color:#FFD05F!important}.the-header__tagline{display:none!important}@media (max-width:640px){.topnav .sp-about,.top .sp-about,.the-header .sp-about{display:none}.sp-wm{font-size:24px}}@media (prefers-reduced-motion:reduce){.sp-wm b{transition:none}}</style></head>
 <body class="">
 
 <header class="topnav" id="topnav">
-  <a class="brand" href="pcp-home.html"><span>Advancement Project</span><span>People-centered power</span></a>
+  <a class="brand" href="pcp-home.html" aria-label="Stolen Power, home"><span class="sp-wm"><i>Stolen</i><b>Power</b></span></a>
   <button class="menu" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="sheet"><i></i></button>
-  <div class="nav-r"><a class="cta-top" href="find-your-campaign.html">Find your campaign</a></div>
+  <div class="nav-r sp-nav-r"><a class="sp-about" href="about.html">About</a><a class="cta-top" href="find-your-campaign.html">Find your campaign</a></div>
 </header>
 
 <div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="Site menu">
   <div class="sheet-top">
-    <a class="brand" href="pcp-home.html"><span>Advancement Project</span><span>People-centered power</span></a>
+    <a class="brand" href="pcp-home.html" aria-label="Stolen Power, home"><span class="sp-wm"><i>Stolen</i><b>Power</b></span></a>
     <button class="close" id="closeBtn">Close</button>
   </div>
   <nav aria-label="Main">
@@ -490,7 +490,7 @@ td.notes{max-width:34em}
     <a href="voices.html" style="--i:4;--c:var(--blue)"><span>05</span>Voices</a>
   </nav>
   <div class="places">
-    <a class="pill" href="place-houston.html">Houston</a><a class="pill" href="place-jackson.html">Jackson</a><a class="pill" href="place-virginia.html">Virginia</a>
+    <a class="pill" href="place-houston.html">Houston</a><a class="pill" href="place-jackson.html">Jackson</a><a class="pill" href="place-virginia.html">Virginia</a><a class="pill sp-ab" href="about.html">About</a>
   </div>
 </div>
 
