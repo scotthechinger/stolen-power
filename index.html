@@ -271,7 +271,8 @@ a.pill:hover{background:var(--ink);color:var(--paper);border-color:var(--ink)}
 .jump{position:fixed;left:24px;bottom:24px;z-index:30;display:flex;align-items:center;gap:20px;height:64px;padding:7px 30px 7px 28px;background:var(--paper);border:1.5px solid #000;border-radius:100px;max-width:calc(100vw - 48px);translate:0 140%;transition:translate .55s var(--ez-out)}
 .jump.show{translate:0 0}
 .jump .jt,.jump .jn{font-family:var(--serif);font-weight:200;font-size:20px;line-height:1.4;letter-spacing:-.02em;white-space:nowrap}
-.jump .jn{font-style:italic;min-width:7.4em;transition:opacity .2s}
+.jump .jn{font-style:italic;min-width:8.6em;transition:opacity .2s}
+.jump .jn.peek{opacity:.6}
 .segs{display:flex;gap:2px}
 .seg{position:relative;width:46px;height:38px;flex:0 0 auto}
 .seg::before{content:"";position:absolute;left:0;right:0;top:17px;height:4px;background:var(--c);transition:top .2s ease-out,height .2s ease-out}
@@ -703,10 +704,21 @@ a.pill:hover{background:var(--ink);color:var(--paper);border-color:var(--ink)}
       doors.forEach(function(s,i){ var r=s.getBoundingClientRect(); if(r.top<=mid&&r.bottom>mid) k=i; });
       if(k===cur) return; cur=k;
       segs.forEach(function(s,i){ s.classList.toggle('on',i===k); if(i===k) s.setAttribute('aria-current','true'); else s.removeAttribute('aria-current'); });
-      jn.textContent=k<0?'':('0'+(k+1)+' '+doors[k].dataset.name);
+      jn.dataset.cur=k<0?'':('0'+(k+1)+' '+doors[k].dataset.name);
+      if(jn.dataset.lock===jn.dataset.cur) delete jn.dataset.lock;
+      if(!jn.dataset.hover&&!jn.dataset.lock) jn.textContent=jn.dataset.cur;
     },{threshold:[0,.25,.5,.75,1],rootMargin:'-49% 0px -49% 0px'});
     doors.forEach(function(s){so.observe(s)});
   }
+  /* hovering a colour names its section; leaving goes back to where you are; clicking switches straight away */
+  segs.forEach(function(s){
+    var name=s.getAttribute('aria-label');
+    function show(){ jn.dataset.hover='1'; jn.textContent=name; jn.classList.toggle('peek',name!==(jn.dataset.lock||jn.dataset.cur)); }
+    function back(){ delete jn.dataset.hover; jn.textContent=jn.dataset.lock||jn.dataset.cur||''; jn.classList.remove('peek'); }
+    s.addEventListener('mouseenter',show); s.addEventListener('focus',show);
+    s.addEventListener('mouseleave',back); s.addEventListener('blur',back);
+    s.addEventListener('click',function(){ delete jn.dataset.hover; jn.classList.remove('peek'); jn.dataset.lock=name; jn.textContent=name; clearTimeout(jn._t); jn._t=setTimeout(function(){ delete jn.dataset.lock; if(!jn.dataset.hover) jn.textContent=jn.dataset.cur||''; },3000); });
+  });
 
 
   /* hero: POWER starts out of its slot. Drag it home, tap it, or press Enter. */
