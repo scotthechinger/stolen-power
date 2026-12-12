@@ -699,16 +699,18 @@ a.pill:hover{background:var(--ink);color:var(--paper);border-color:var(--ink)}
   /* jump pill: which section are we in */
   var doors=[].slice.call(d.querySelectorAll('.door')), segs=[].slice.call(d.querySelectorAll('.seg')), jn=d.getElementById('jn');
   if('IntersectionObserver' in window){
-    var cur=-1, so=new IntersectionObserver(function(){
-      var mid=innerHeight*0.5, k=-1;
-      doors.forEach(function(s,i){ var r=s.getBoundingClientRect(); if(r.top<=mid&&r.bottom>mid) k=i; });
+    var cur=-1, tick=0, pick=function(){
+      tick=0; var mid=innerHeight*0.5, k=-1;
+      doors.forEach(function(s,i){ if(s.getBoundingClientRect().top<=mid) k=i; });
+      /* the first section is named as soon as its top edge comes into view */
+      if(k<0&&doors[0]&&doors[0].getBoundingClientRect().top<innerHeight) k=0;
       if(k===cur) return; cur=k;
       segs.forEach(function(s,i){ s.classList.toggle('on',i===k); if(i===k) s.setAttribute('aria-current','true'); else s.removeAttribute('aria-current'); });
       jn.dataset.cur=k<0?'':('0'+(k+1)+' '+doors[k].dataset.name);
       if(jn.dataset.lock===jn.dataset.cur) delete jn.dataset.lock;
       if(!jn.dataset.hover&&!jn.dataset.lock) jn.textContent=jn.dataset.cur;
-    },{threshold:[0,.25,.5,.75,1],rootMargin:'-49% 0px -49% 0px'});
-    doors.forEach(function(s){so.observe(s)});
+    }, sched=function(){ if(!tick) tick=requestAnimationFrame(pick); };
+    addEventListener('scroll',sched,{passive:true}); addEventListener('resize',sched); addEventListener('load',pick); pick();
   }
   /* hovering a colour names its section; leaving goes back to where you are; clicking switches straight away */
   segs.forEach(function(s){
