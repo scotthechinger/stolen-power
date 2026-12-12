@@ -385,7 +385,7 @@ svg.us{width:100%;height:auto;display:block;overflow:visible}
 @keyframes pulse{0%{transform:scale(.5);opacity:.6}100%{transform:scale(1.7);opacity:0}}
 .pin .dot{fill:var(--coral);stroke:var(--ink);stroke-width:2;transform-box:fill-box;transform-origin:center;transition:transform .3s var(--ez-pop),fill .2s}
 .pin.past .dot{fill:#8a8a8a}
-.pin text{font-family:var(--bay-b);font-size:17px;text-transform:uppercase;fill:var(--ink);paint-order:stroke;stroke:var(--paper);stroke-width:4px;stroke-linejoin:round;pointer-events:none}
+.pin text{font-family:var(--bay-b);font-size:17px;text-transform:uppercase;fill:var(--ink);paint-order:stroke;stroke:var(--paper);stroke-width:4px;stroke-linejoin:round;pointer-events:all}
 .pin:hover .dot,.pin:focus .dot{transform:scale(1.4)} .pin.on .dot{transform:scale(1.7);fill:var(--ink)}
 .pin.on .halo{animation:none;opacity:.7;transform:scale(1.5)}
 .pin.dim{opacity:.18}
@@ -567,6 +567,21 @@ PINS.forEach(function(d){
   el.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();show(d.id)}});
   g.appendChild(el);
 });
+/* easier to hit on a phone: the city name counts as part of the pin, the touch area grows as the map shrinks,
+   and a tap anywhere near a pin picks the nearest one */
+(function(){
+  var svg=g.ownerSVGElement, VB=975;
+  function size(){ var w=svg.getBoundingClientRect().width||VB, r=Math.max(16,Math.min(64,24*VB/w)); g.querySelectorAll('.hit').forEach(function(c){c.setAttribute('r',r.toFixed(1))}); return r; }
+  size(); addEventListener('resize',size);
+  svg.addEventListener('click',function(e){
+    var pt=svg.createSVGPoint(); pt.x=e.clientX; pt.y=e.clientY;
+    var m=svg.getScreenCTM(); if(!m) return; pt=pt.matrixTransform(m.inverse());
+    var best=null, bd=Infinity, lim=size()*1.15;
+    PINS.forEach(function(d){ if(!d.xy) return; var el=g.querySelector('[data-id="'+d.id+'"]'); if(!el||el.classList.contains('dim')) return;
+      var k=Math.hypot(d.xy[0]-pt.x,d.xy[1]-pt.y); if(k<bd){bd=k;best=d;} });
+    if(best&&bd<=lim) show(best.id);
+  });
+})();
 /* the cards the empty state points to: every pin, as a list */
 (function(){
   var c=document.getElementById('cards'), groups=[['now','Happening now','var(--coral)'],['past','How we got here','#c9c9c9']];

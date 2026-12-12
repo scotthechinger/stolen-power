@@ -273,6 +273,7 @@ a.pill:hover{background:var(--ink);color:var(--paper);border-color:var(--ink)}
 .jump .jt,.jump .jn{font-family:var(--serif);font-weight:200;font-size:20px;line-height:1.4;letter-spacing:-.02em;white-space:nowrap}
 .jump .jn{font-style:italic;min-width:8.6em;transition:opacity .2s}
 .jump .jn.peek{opacity:.6}
+.jump .jn.tip{font-style:normal;font-family:var(--sans,inherit);font-size:14px;letter-spacing:0;opacity:.75}
 .segs{display:flex;gap:2px}
 .seg{position:relative;width:46px;height:38px;flex:0 0 auto}
 .seg::before{content:"";position:absolute;left:0;right:0;top:17px;height:4px;background:var(--c);transition:top .2s ease-out,height .2s ease-out}
@@ -327,9 +328,9 @@ a.pill:hover{background:var(--ink);color:var(--paper);border-color:var(--ink)}
   .menu{width:58px}
   .hero{padding-top:124px}
   .hero .eyebrow{top:78px}
-  .hero h1{font-size:clamp(96px,39vw,250px);margin:0}
+  .hero h1{font-size:clamp(88px,36vw,250px);margin:0}
   .hero h1 .row{flex-direction:column;align-items:flex-start;gap:.07em}
-  .stolen .piece{translate:var(--dx,33vw) var(--dy,-5vw);rotate:var(--rot,9deg)}
+  .stolen .piece{translate:var(--dx,9vw) var(--dy,-13vw);rotate:var(--rot,8deg)}
   .hero-sub{width:100%}
   .hint{left:0;translate:0 0}
   .crowd{position:relative;width:100%;height:48vw;margin:10px 0 calc(clamp(48px,7vh,96px)*-1)}
@@ -699,14 +700,16 @@ a.pill:hover{background:var(--ink);color:var(--paper);border-color:var(--ink)}
   /* jump pill: which section are we in */
   var doors=[].slice.call(d.querySelectorAll('.door')), segs=[].slice.call(d.querySelectorAll('.seg')), jn=d.getElementById('jn');
   if('IntersectionObserver' in window){
-    var cur=-1, tick=0, pick=function(){
+    var cur=-2, tick=0, pick=function(){
       tick=0; var mid=innerHeight*0.5, k=-1;
       doors.forEach(function(s,i){ if(s.getBoundingClientRect().top<=mid) k=i; });
       /* the first section is named as soon as its top edge comes into view */
       if(k<0&&doors[0]&&doors[0].getBoundingClientRect().top<innerHeight) k=0;
       if(k===cur) return; cur=k;
       segs.forEach(function(s,i){ s.classList.toggle('on',i===k); if(i===k) s.setAttribute('aria-current','true'); else s.removeAttribute('aria-current'); });
-      jn.dataset.cur=k<0?'':('0'+(k+1)+' '+doors[k].dataset.name);
+      /* on phones the bar has no "Jump to" label, so before the first section it says what the colours are for */
+      jn.dataset.cur=k<0?(matchMedia('(max-width:900px)').matches?'\u2190 Skip ahead':''):('0'+(k+1)+' '+doors[k].dataset.name);
+      jn.classList.toggle('tip',k<0);
       if(jn.dataset.lock===jn.dataset.cur) delete jn.dataset.lock;
       if(!jn.dataset.hover&&!jn.dataset.lock) jn.textContent=jn.dataset.cur;
     }, sched=function(){ if(!tick) tick=requestAnimationFrame(pick); };
