@@ -47,3 +47,14 @@ sub('tracker.html',[('{bill:"HB 479 / SB 718",state:"FL"','{bill:"HB 479",state:
  ('{bill:"SB 718 / HB 479",state:"FL"','{bill:"SB 718",state:"FL"'),
  ('{bill:"SB 685 / HB 3881",state:"U.S. Congress"','{bill:"S. 685 / H.R. 3881",state:"U.S. Congress"'),
  ("function billUrl(d){var m=/^([A-Z]+)\\s*(\\d+)/.exec(d.bill);if(!m)return '';var p=m[1],n=m[2],","function billUrl(d){var m=/^([A-Z.]+)\\s*(\\d+)/.exec(d.bill);if(!m)return '';var p=m[1].replace(/\\./g,''),n=m[2],")])
+
+# 8. Jackson is 82% Black (Census QuickFacts, Black alone 82.0%), everywhere; "Black" capitalized (Dec 13)
+sub('place-jackson.html',[('<b>80%</b><span>Black','<b>82%</b><span>Black')])
+sub('how-it-happens/_nuxt/CkbSbuPQ.js',[('title:`Eighty\npercent\nBlack.`','title:`82\nPercent\nBlack.`'),
+ ('text:`82% of Jackson’s citizens are black`','text:`82% of Jackson’s citizens are Black`')])
+sub('how-it-happens/water/index.html',[('<!--[--><!--[--><!--[-->Eighty<!--]--><!--]--><!--]--> </span>','<!--[--><!--[--><!--[-->82<!--]--><!--]--><!--]--> </span>'),
+ ('<!--[--><!--[--><!--[-->82<!--]--><!--]--><!--]--> </span><span class="section-majority__line" data-v-b099517d><!--[--><!--[--><!--[-->percent<!--]-->','<!--[--><!--[--><!--[-->82<!--]--><!--]--><!--]--> </span><span class="section-majority__line" data-v-b099517d><!--[--><!--[--><!--[-->Percent<!--]-->'),
+ ('>82% of Jackson’s citizens are black </span>','>82% of Jackson’s citizens are Black </span>')])
+# 9. Tracker: both Florida water bills died in committee on 13 Mar 2026 (Florida Senate site)
+sub('tracker.html',[('{bill:"HB 479",state:"FL",filed:"2025-11-19",title:"Land and Water Management",issue:"Environment",status:"Introduced"','{bill:"HB 479",state:"FL",filed:"2025-11-19",title:"Land and Water Management",issue:"Environment",status:"Died in committee"'),
+ ('{bill:"SB 718",state:"FL",filed:"2026-01-13",title:"Water Management",issue:"Environment",status:"Introduced"','{bill:"SB 718",state:"FL",filed:"2026-01-13",title:"Water Management",issue:"Environment",status:"Died in committee"')])
