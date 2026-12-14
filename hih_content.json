@@ -1,0 +1,1859 @@
+{
+ "intro": {
+  "slug": "home",
+  "title": "Advancement Project",
+  "meta": {
+   "title": "Who decides what happens where you live — Advancement Project",
+   "description": "Start with a problem you have probably had—your home, your kid’s school, your water—and see who is actually allowed to decide. Three minutes, no legal vocabulary.",
+   "about": [
+    "Local government",
+    "Home rule",
+    "Dillon’s Rule"
+   ]
+  },
+  "layout": [
+   {
+    "id": "hero",
+    "blockType": "hero-home",
+    "eyebrow": "How it happens",
+    "titleStart": "You already\nknow hOW\nthis FEelS.",
+    "titleEnd": "You may not\nknow whAT\nit’s CALleD.",
+    "notes": [
+     {
+      "text": "Three minutes."
+     },
+     {
+      "text": "No legal vocabulary."
+     },
+     {
+      "text": "We start with a problem you have probably had.",
+      "italic": true
+     }
+    ],
+    "people": {
+     "woman": {
+      "photo": {
+       "url": "/images/intro/hero-woman.avif",
+       "width": 1085,
+       "height": 1628,
+       "alt": ""
+      },
+      "outline": {
+       "url": "/images/intro/hero-woman-outline.svg",
+       "width": 401,
+       "height": 491,
+       "alt": ""
+      }
+     },
+     "man": {
+      "photo": {
+       "url": "/images/intro/hero-man.avif",
+       "width": 1075,
+       "height": 1855,
+       "alt": ""
+      },
+      "outline": {
+       "url": "/images/intro/hero-man-outline.svg",
+       "width": 318,
+       "height": 608,
+       "alt": ""
+      }
+     }
+    }
+   },
+   {
+    "id": "problems",
+    "blockType": "section-problems",
+    "title": "SOMEthing is wrong,\nand it is clear to You\nwhat’s NEEDed.",
+    "note": "We start with a problem you have probably had.",
+    "question": "Which PROblem do\nyou KNow best?",
+    "text": "Choose the one you can relate most to. We’ll walk you through what you would do about it—and who is actually allowed to decide.",
+    "startLabel": "Start",
+    "pickLabel": "Pick one",
+    "problems": [
+     {
+      "id": "home",
+      "title": "Something’s wrong with\nyour home",
+      "text": "The heat doesn’t work in January. There are rats. The rent went up five hundred dollars. There’s no ramp and your mother uses a wheelchair.",
+      "icon": {
+       "url": "/images/intro/card-home.png",
+       "width": 400,
+       "height": 400,
+       "alt": ""
+      }
+     },
+     {
+      "id": "school",
+      "title": "Something’s wrong at\nyour kid’s school",
+      "text": "The library closed. The art teacher is gone. Your child comes home saying they’re stupid. AI is writing your kids’ assignments. Nobody will tell you why any of it happened.",
+      "icon": {
+       "url": "/images/intro/card-school.png",
+       "width": 400,
+       "height": 400,
+       "alt": ""
+      }
+     },
+     {
+      "id": "water",
+      "title": "Something’s wrong with\nyour water",
+      "text": "It runs brown. There’s a boil notice again. You’ve been buying bottled water for your family for longer than you want to admit.",
+      "icon": {
+       "url": "/images/intro/card-water.png",
+       "width": 400,
+       "height": 400,
+       "alt": ""
+      }
+     }
+    ]
+   }
+  ],
+  "outro": [
+   {
+    "id": "outro-impact",
+    "blockType": "section-impact",
+    "title": "The\nCOMmon\nImpACT",
+    "pills": [
+     {
+      "text": "Houston’s school board",
+      "color": "white",
+      "x": 615.38,
+      "y": 334.83,
+      "width": 252.1,
+      "turn": -7.31
+     },
+     {
+      "text": "Jackson’s water and its courts",
+      "color": "yellow",
+      "x": 861.15,
+      "y": 436.48,
+      "width": 327.44,
+      "turn": 12.27
+     },
+     {
+      "text": "The removal of power from Virginia’s localities",
+      "color": "lilac",
+      "x": 725.96,
+      "y": 560.67,
+      "width": 434.17,
+      "turn": -3.53
+     }
+    ],
+    "note": "And St. Louis, where in 2025 the Missouri legislature seized control of the city’s police department, handed it to a state-appointed board, and required the city to spend a quarter of its general revenue on a department it no longer controls.",
+    "text": "The last time Missouri did that\nwas 1861, on the eve of the\nCivil WAR.",
+    "image": {
+     "url": "/images/outro/missouri-engraving.png",
+     "width": 2880,
+     "height": 803,
+     "alt": "An engraving of a crowd and horse-drawn wagons in a street"
+    }
+   },
+   {
+    "id": "outro-journey",
+    "blockType": "section-journey",
+    "year": "1876",
+    "title": "Journey back a hundred\nand Fifty years and\nwatch it all haPpen the\nfirst time.",
+    "built": {
+     "label": "What they built",
+     "text": "After the Civil War, Black communities across the South did exactly what you just did. They organized. They built schools and hospitals. They elected local officials, passed local rules that made their lives better, cared for each other. In some places they governed outright.",
+     "image": {
+      "url": "/images/outro/journey-built.png",
+      "width": 1440,
+      "height": 1522,
+      "alt": ""
+     },
+     "cta": {
+      "type": "custom",
+      "label": "Explore the full 150 years of stolen power",
+      "url": "#",
+      "newTab": false
+     }
+    },
+    "taken": {
+     "label": "What was taken",
+     "text": "Within a decade, white paramilitary coalitions calling themselves “Redeemers” took back the state legislatures—and used them to abolish local governments altogether. They rewrote state constitutions to eliminate Black-led governance.",
+     "image": {
+      "url": "/images/outro/journey-taken.avif",
+      "width": 1440,
+      "height": 998,
+      "alt": "An old photograph of Black men and women sitting together outdoors"
+     },
+     "notes": [
+      {
+       "text": "They did not have to beat those communities at the local level.",
+       "italic": true
+      },
+      {
+       "text": "They moved the decision somewhere those communities could not reach.",
+       "italic": true
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "header": {
+  "name": "Advancement Project",
+  "tagline": "People-centered power",
+  "cta": {
+   "type": "custom",
+   "label": "Find your campaign",
+   "url": "#",
+   "newTab": false
+  }
+ },
+ "home": {
+  "slug": "home",
+  "meta": {
+   "title": "Something’s wrong with your home — Advancement Project",
+   "description": "You organize, you go to your city council, and you win the vote. Then the state makes your rule illegal. How Dillon’s Rule decides what a Virginia city is allowed to do.",
+   "about": [
+    "Housing",
+    "City council",
+    "Virginia",
+    "Dillon’s Rule",
+    "Home rule"
+   ]
+  },
+  "layout": [
+   {
+    "id": "home-question-1",
+    "blockType": "section-question",
+    "step": 1,
+    "total": 2,
+    "color": "pink",
+    "title": "So you do the THing you’RE\nsupposed to DO.",
+    "text": [
+     "You talk to your neighbors and find out it isn’t just your unit. It’s the building. Maybe it’s the block."
+    ],
+    "question": {
+     "prompt": "Who do you take it to?",
+     "options": [
+      {
+       "label": "Your landlord"
+      },
+      {
+       "label": "Your city council"
+      },
+      {
+       "label": "Your state legislator"
+      }
+     ],
+     "answer": "Right. The people you voted for, whose office is a bus ride away, whose names you know.",
+     "answerColor": "green"
+    },
+    "stickers": [
+     {
+      "image": {
+       "url": "/images/home/q1-sticker-home.avif",
+       "width": 424,
+       "height": 546,
+       "alt": ""
+      },
+      "x": 259.17,
+      "y": 413.42,
+      "width": 211.62
+     },
+     {
+      "image": {
+       "url": "/images/home/q1-sticker-plant.avif",
+       "width": 394,
+       "height": 407,
+       "alt": ""
+      },
+      "x": 945,
+      "y": 576.67,
+      "width": 196.76
+     }
+    ]
+   },
+   {
+    "id": "home-council",
+    "blockType": "section-photo",
+    "image": {
+     "url": "/images/home/council-photo.avif",
+     "width": 2880,
+     "height": 1616,
+     "alt": "A city hall seen from above",
+     "scribble": {
+      "frames": [
+       "/images/home/scribble-council/00.png",
+       "/images/home/scribble-council/01.png",
+       "/images/home/scribble-council/02.png",
+       "/images/home/scribble-council/03.png",
+       "/images/home/scribble-council/04.png",
+       "/images/home/scribble-council/05.png",
+       "/images/home/scribble-council/06.png",
+       "/images/home/scribble-council/07.png",
+       "/images/home/scribble-council/08.png",
+       "/images/home/scribble-council/09.png",
+       "/images/home/scribble-council/10.png",
+       "/images/home/scribble-council/11.png",
+       "/images/home/scribble-council/12.png",
+       "/images/home/scribble-council/13.png",
+       "/images/home/scribble-council/14.png"
+      ],
+      "box": {
+       "x": -2.222,
+       "y": 22.649,
+       "w": 104.444,
+       "h": 71.411
+      }
+     },
+     "pan": {
+      "up": 105,
+      "down": 80
+     }
+    },
+    "title": {
+     "text": "So you GO to your\ncity council.",
+     "color": "pink",
+     "x": 48.33,
+     "y": 58.33
+    },
+    "notes": {
+     "lines": [
+      {
+       "text": "You speak in the two minutes they give you.",
+       "italic": true
+      },
+      {
+       "text": "You bring people.",
+       "italic": true
+      },
+      {
+       "text": "You come back next month, and the month after.",
+       "italic": true
+      }
+     ],
+     "color": "pink",
+     "x": 442.5,
+     "y": 199.17
+    }
+   },
+   {
+    "id": "home-question-2",
+    "blockType": "section-question",
+    "step": 2,
+    "total": 2,
+    "color": "yellow",
+    "title": "And it works",
+    "text": [
+     "The council votes yes. Your city passes a tenant protection, or a heat standard, or a cap on what a landlord can raise in a year.",
+     "You won. Not because anyone did you a favor—because you organized and the people who should make decisions were close enough to reach."
+    ],
+    "question": {
+     "prompt": "So that’s it. You won. Right?",
+     "options": [
+      {
+       "label": "Right. We won the vote."
+      },
+      {
+       "label": "Not so fast. Somebody can still undo this."
+      }
+     ],
+     "answer": "That is what winning a vote is supposed to mean.",
+     "answerColor": "lilac"
+    },
+    "stickers": [
+     {
+      "image": {
+       "url": "/images/home/q2-sticker-win-bare.avif",
+       "width": 920,
+       "height": 834,
+       "alt": ""
+      },
+      "scribble": {
+       "frames": [
+        "/images/home/scribble-win/00.png",
+        "/images/home/scribble-win/01.png",
+        "/images/home/scribble-win/02.png",
+        "/images/home/scribble-win/03.png",
+        "/images/home/scribble-win/04.png",
+        "/images/home/scribble-win/05.png",
+        "/images/home/scribble-win/06.png",
+        "/images/home/scribble-win/07.png",
+        "/images/home/scribble-win/08.png",
+        "/images/home/scribble-win/09.png",
+        "/images/home/scribble-win/10.png",
+        "/images/home/scribble-win/11.png",
+        "/images/home/scribble-win/12.png",
+        "/images/home/scribble-win/13.png",
+        "/images/home/scribble-win/14.png"
+       ],
+       "box": {
+        "x": 36.1,
+        "y": 34.15,
+        "w": 22.61,
+        "h": 37.67
+       }
+      },
+      "x": 33.33,
+      "y": 223.33,
+      "width": 459.88
+     },
+     {
+      "image": {
+       "url": "/images/home/q2-sticker-laugh.avif",
+       "width": 602,
+       "height": 712,
+       "alt": ""
+      },
+      "x": 1003.33,
+      "y": 426.67,
+      "width": 300.57
+     }
+    ]
+   },
+   {
+    "id": "home-keep-going",
+    "blockType": "section-photo",
+    "image": {
+     "url": "/images/home/keep-photo.avif",
+     "width": 2880,
+     "height": 1666,
+     "alt": "Council chambers, seen from below",
+     "scribble": {
+      "frames": [
+       "/images/home/scribble-keep/00.png",
+       "/images/home/scribble-keep/01.png",
+       "/images/home/scribble-keep/02.png",
+       "/images/home/scribble-keep/03.png",
+       "/images/home/scribble-keep/04.png",
+       "/images/home/scribble-keep/05.png",
+       "/images/home/scribble-keep/06.png",
+       "/images/home/scribble-keep/07.png",
+       "/images/home/scribble-keep/08.png",
+       "/images/home/scribble-keep/09.png",
+       "/images/home/scribble-keep/10.png",
+       "/images/home/scribble-keep/11.png",
+       "/images/home/scribble-keep/12.png",
+       "/images/home/scribble-keep/13.png",
+       "/images/home/scribble-keep/14.png"
+      ],
+      "box": {
+       "x": 6.771,
+       "y": 25.33,
+       "w": 92.639,
+       "h": 58.463
+      }
+     },
+     "pan": {
+      "up": 105,
+      "down": 105
+     }
+    },
+    "title": {
+     "text": "Keep GOing",
+     "color": "yellow",
+     "x": 539.17,
+     "y": 279.17
+    }
+   },
+   {
+    "id": "home-deeds",
+    "blockType": "section-deeds",
+    "lead": "Then, hours away, in another city you may have never visited...",
+    "title": [
+     "what",
+     "YOU",
+     "did"
+    ],
+    "pills": [
+     {
+      "text": "Won a vote in a body you elected",
+      "color": "coral",
+      "x": 742,
+      "y": 454,
+      "width": 333.04,
+      "turn": -3,
+      "they": {
+       "x": 847.35,
+       "y": 730.74,
+       "turn": -59
+      }
+     },
+     {
+      "text": "“We have a voice in this house.”",
+      "color": "white",
+      "x": 724,
+      "y": 510,
+      "width": 307.29,
+      "turn": -2.5,
+      "they": {
+       "x": 801.52,
+       "y": 708.36,
+       "turn": -66
+      }
+     },
+     {
+      "text": "Organized your neighbors",
+      "color": "blue",
+      "x": 738,
+      "y": 566,
+      "width": 294.82,
+      "turn": 2.5,
+      "they": {
+       "x": 616.86,
+       "y": 730.21,
+       "turn": 56
+      }
+     },
+     {
+      "text": "Went to every meeting",
+      "color": "white",
+      "x": 726,
+      "y": 622,
+      "width": 252.17,
+      "turn": 3,
+      "they": {
+       "x": 679.63,
+       "y": 748.86,
+       "turn": 82
+      }
+     },
+     {
+      "text": "Made the argument.",
+      "color": "ink",
+      "x": 741,
+      "y": 678,
+      "width": 222.72,
+      "turn": -3,
+      "they": {
+       "x": 726.84,
+       "y": 764.21,
+       "turn": -87
+      }
+     }
+    ],
+    "they": {
+     "canBack": {
+      "url": "/images/home/they-can-back.png",
+      "width": 852,
+      "height": 214,
+      "alt": ""
+     },
+     "canFront": {
+      "url": "/images/home/they-can-front.png",
+      "width": 855,
+      "height": 1112,
+      "alt": "A wastepaper bin"
+     },
+     "stamp": {
+      "text": "THEY",
+      "x": 758,
+      "y": 321.2,
+      "turn": -8.15
+     },
+     "paragraphs": [
+      {
+       "text": "Passed a sentence or two making your rule illegal. Not just yours—any rule like it, in any city in the state, forever.",
+       "x": 304.58,
+       "y": 783,
+       "width": 339.17
+      },
+      {
+       "text": "Nobody came to tell you.\nYou found out when nothing changed.",
+       "x": 1135.42,
+       "y": 806.33,
+       "width": 339.17
+      }
+     ],
+     "notes": {
+      "lines": [
+       {
+        "text": "The problem was the same."
+       },
+       {
+        "text": "The organizing was the same."
+       },
+       {
+        "text": "You were the same."
+       },
+       {
+        "text": "The only thing that changed was"
+       },
+       {
+        "text": "who was allowed to decide.",
+        "italic": true
+       }
+      ],
+      "color": "coral",
+      "x": 734,
+      "y": 858
+     }
+    }
+   },
+   {
+    "id": "home-rule",
+    "blockType": "section-home-rule",
+    "map": {
+     "image": {
+      "url": "/images/home/virginia-tall.avif",
+      "width": 2880,
+      "height": 2894,
+      "alt": "A map of the United States, Virginia marked in pink",
+      "pan": {
+       "up": 313,
+       "down": 511
+      }
+     },
+     "scribble": {
+      "frames": [
+       "/images/home/scribble-virginia/00.png",
+       "/images/home/scribble-virginia/01.png",
+       "/images/home/scribble-virginia/02.png",
+       "/images/home/scribble-virginia/03.png",
+       "/images/home/scribble-virginia/04.png",
+       "/images/home/scribble-virginia/05.png",
+       "/images/home/scribble-virginia/06.png",
+       "/images/home/scribble-virginia/07.png",
+       "/images/home/scribble-virginia/08.png",
+       "/images/home/scribble-virginia/09.png",
+       "/images/home/scribble-virginia/10.png",
+       "/images/home/scribble-virginia/11.png",
+       "/images/home/scribble-virginia/12.png",
+       "/images/home/scribble-virginia/13.png",
+       "/images/home/scribble-virginia/14.png"
+      ],
+      "box": {
+       "x": 67.444,
+       "y": 40.021,
+       "w": 17.451,
+       "h": 10.622
+      },
+      "patch": {
+       "url": "/images/home/virginia-patch.avif",
+       "box": {
+        "x": 69.271,
+        "y": 41.465,
+        "w": 12.5,
+        "h": 7.947
+       }
+      }
+     },
+     "title": {
+      "text": "In Virginia, yoU\nwouldn’t have gotten\nas far AS the vote.",
+      "color": "green",
+      "x": 490.83,
+      "y": 216.67
+     },
+     "notes": {
+      "lines": [
+       {
+        "text": "And now the part that isn’t hypothetical",
+        "italic": true
+       }
+      ],
+      "color": "green",
+      "x": 914.17,
+      "y": 216.67
+     }
+    },
+    "statement": [
+     "Virginia cities have\nnever had what’s\nCAlled “home rule.”",
+     "NOt lost\nit never had it."
+    ],
+    "note": "Home rule is the power of a city or county to make its own decisions about local matters without asking the state first.",
+    "sign": {
+     "url": "/images/home/va-sign.avif",
+     "width": 764,
+     "height": 764,
+     "alt": "A protest sign: No home rule!"
+    },
+    "dillon": {
+     "url": "/images/home/va-dillon.png",
+     "width": 966,
+     "height": 949,
+     "alt": "Judge John F. Dillon"
+    },
+    "dillonNote": "Dillon’s Rule is named after Judge John F. Dillon, an Iowa Supreme Court justice who articulated the doctrine in the 1868 case City of Clinton v. Cedar Rapids & Missouri River Railroad.",
+    "states": [
+     {
+      "text": "Virginia runs on the opposite, something called Dillon’s Rule: a locality can only do what the state has explicitly given it permission to do.",
+      "y": 355
+     },
+     {
+      "text": "Everything else requires asking. A Virginia city generally cannot raise its own minimum wage. It often cannot protect its tenants. It cannot decide how to raise its own revenue without going to Richmond first.",
+      "y": 316.67
+     }
+    ]
+   },
+   {
+    "id": "home-everything",
+    "blockType": "section-statement",
+    "color": "lilac",
+    "title": "EVERYthing.\nIt means\neveryTHING.",
+    "notes": {
+     "lines": [
+      {
+       "text": "Local officials describe it as"
+      },
+      {
+       "text": "begging for the leftovers of power.",
+       "italic": true
+      }
+     ],
+     "color": "yellow",
+     "x": 1245.83,
+     "y": 555.83
+    },
+    "quote": {
+     "before": "They can’t even install a ",
+     "highlight": "speed bump",
+     "after": " in front of a school without state permission.",
+     "cite": "Maria Robalino, Virginia Home Rule Project",
+     "x": 711.92,
+     "y": 398.33,
+     "turn": -0.5,
+     "marks": {
+      "image": {
+       "url": "/images/home/quote-marks.png",
+       "width": 203,
+       "height": 164,
+       "alt": ""
+      },
+      "x": 450.42,
+      "y": 285,
+      "width": 84.48
+     }
+    }
+   },
+   {
+    "id": "home-result",
+    "blockType": "section-result",
+    "title": "The result is\nmore than just\nstolen power.",
+    "residents": "Ask Virginia residents what they’d do with real local power and they answer immediately. They have lists. They’ve been waiting.",
+    "officials": "Ask local officials the same question and many of them can’t picture it—because they have never once governed in a world where it existed.",
+    "figure": {
+     "url": "/images/home/result-figure.avif",
+     "width": 588,
+     "height": 1027,
+     "alt": "A protester holding up a sign"
+    }
+   },
+   {
+    "id": "home-permission",
+    "blockType": "section-photo",
+    "image": {
+     "url": "/images/home/years-photo.avif",
+     "width": 2880,
+     "height": 1612,
+     "alt": "Hands in handcuffs",
+     "scribble": {
+      "frames": [
+       "/images/home/scribble-years/00.png",
+       "/images/home/scribble-years/01.png",
+       "/images/home/scribble-years/02.png",
+       "/images/home/scribble-years/03.png",
+       "/images/home/scribble-years/04.png",
+       "/images/home/scribble-years/05.png",
+       "/images/home/scribble-years/06.png",
+       "/images/home/scribble-years/07.png",
+       "/images/home/scribble-years/08.png",
+       "/images/home/scribble-years/09.png",
+       "/images/home/scribble-years/10.png",
+       "/images/home/scribble-years/11.png",
+       "/images/home/scribble-years/12.png",
+       "/images/home/scribble-years/13.png",
+       "/images/home/scribble-years/14.png"
+      ],
+      "box": {
+       "x": 28.854,
+       "y": 38.958,
+       "w": 43.924,
+       "h": 30.397
+      }
+     },
+     "pan": {
+      "up": 70,
+      "down": 113
+     }
+    },
+    "title": {
+     "text": "That is what a hundred and fifty\nyears of asking permission does.\nIt doesN’t only take your power.\nEventually it takes your ability\nto imagine having had it.",
+     "color": "coral",
+     "size": "display-xs",
+     "x": 20.83,
+     "y": 23.33
+    },
+    "notes": {
+     "lines": [
+      {
+       "text": "A bill is being drafted right now to change that,",
+       "italic": true
+      },
+      {
+       "text": "for the first time in the state’s history.",
+       "italic": true
+      }
+     ],
+     "color": "coral",
+     "x": 847.5,
+     "y": 483.33
+    }
+   }
+  ]
+ },
+ "school": {
+  "slug": "school",
+  "meta": {
+   "title": "Something’s wrong with your school — Advancement Project",
+   "description": "You go to the school board you helped elect. Then the state removes it. How Texas replaced Houston’s elected school board with one it appointed.",
+   "about": [
+    "Schools",
+    "School board",
+    "Houston",
+    "Texas Education Agency",
+    "Home rule"
+   ]
+  },
+  "layout": [
+   {
+    "id": "school-question-1",
+    "blockType": "section-question",
+    "step": 1,
+    "total": 2,
+    "color": "blue",
+    "titleColor": "coral",
+    "title": "So you do the THing you’RE\nsupposed to DO.",
+    "text": [
+     "You email the teacher. You ask the principal. You find out from other parents in the group chat or pickup line that it isn’t just your kid’s class—it’s the whole school, and probably the school down the road."
+    ],
+    "rhythm": {
+     "textWidth": 437.5
+    },
+    "question": {
+     "prompt": "Who actually decides this?",
+     "options": [
+      {
+       "label": "The principal"
+      },
+      {
+       "label": "The school board"
+      },
+      {
+       "label": "The state education agency"
+      }
+     ],
+     "answer": "Right. In almost every district in America, you help elect it.",
+     "answerColor": "coral"
+    },
+    "stickers": [
+     {
+      "image": {
+       "url": "/images/school/q1-sticker-books.png",
+       "width": 516,
+       "height": 447,
+       "alt": ""
+      },
+      "x": 201.67,
+      "y": 467.5,
+      "width": 257.83
+     },
+     {
+      "image": {
+       "url": "/images/school/q1-sticker-globe.png",
+       "width": 372,
+       "height": 445,
+       "alt": ""
+      },
+      "x": 1016.67,
+      "y": 658.33,
+      "width": 185.83
+     }
+    ]
+   },
+   {
+    "id": "school-board",
+    "blockType": "section-photo",
+    "image": {
+     "url": "/images/school/board-photo.avif",
+     "width": 2880,
+     "height": 1920,
+     "alt": "A school board at its table, listening",
+     "scribble": {
+      "frames": [
+       "/images/school/scribble-board/00.png",
+       "/images/school/scribble-board/01.png",
+       "/images/school/scribble-board/02.png",
+       "/images/school/scribble-board/03.png",
+       "/images/school/scribble-board/04.png",
+       "/images/school/scribble-board/05.png",
+       "/images/school/scribble-board/06.png",
+       "/images/school/scribble-board/07.png",
+       "/images/school/scribble-board/08.png",
+       "/images/school/scribble-board/09.png",
+       "/images/school/scribble-board/10.png",
+       "/images/school/scribble-board/11.png",
+       "/images/school/scribble-board/12.png",
+       "/images/school/scribble-board/13.png",
+       "/images/school/scribble-board/14.png"
+      ],
+      "box": {
+       "x": 30.972,
+       "y": 30.781,
+       "w": 68.09,
+       "h": 34.115
+      }
+     },
+     "pan": {
+      "up": 316,
+      "down": 20.67
+     }
+    },
+    "title": {
+     "text": "So you go to\nthe school board.",
+     "color": "blue",
+     "x": 48.33,
+     "y": 400.83
+    },
+    "notes": {
+     "lines": [
+      {
+       "text": "The piece of government closest to your life,",
+       "italic": true
+      },
+      {
+       "text": "and you get a vote in who sits on it.",
+       "italic": true
+      },
+      {
+       "text": "That is the entire point of a school board.",
+       "italic": true
+      }
+     ],
+     "color": "blue",
+     "x": 540.83,
+     "y": 364.17
+    }
+   },
+   {
+    "id": "school-question-2",
+    "blockType": "section-question",
+    "step": 2,
+    "total": 2,
+    "color": "lilac",
+    "title": "And that used to BE enough.",
+    "text": [
+     "Not perfect. But at least reachable."
+    ],
+    "rhythm": {
+     "height": 811.67,
+     "textWidth": 410.83,
+     "textGap": 28.33,
+     "quizGap": 56.67,
+     "cardHeight": 341.7,
+     "answerY": 74.97
+    },
+    "question": {
+     "prompt": "What made it reachable?",
+     "options": [
+      {
+       "label": "They had to answer to voters"
+      },
+      {
+       "label": "You could run into them at the grocery store"
+      },
+      {
+       "label": "There was a complaints process"
+      }
+     ],
+     "compact": true,
+     "answer": "Part of it. But one parent in Houston put it more concretely than that.",
+     "answerColor": "yellow"
+    },
+    "stickers": [
+     {
+      "image": {
+       "url": "/images/school/q2-sticker-bus.png",
+       "width": 914,
+       "height": 589,
+       "alt": ""
+      },
+      "x": 886.67,
+      "y": 433.33,
+      "width": 456.67
+     }
+    ],
+    "quote": {
+     "before": "I knew who my ",
+     "highlight": "board member was.",
+     "after": " I knew where they lived. They went to Phyllis Wheatley. I’m a community leader. I ran into her all the time. She has skin in the game. She came through HISD.",
+     "cite": "Fred Woods, Houston parent, third-generation HISD family",
+     "x": 788.33,
+     "y": 165,
+     "figure": {
+      "image": {
+       "url": "/images/school/q2-women.avif",
+       "width": 1523,
+       "height": 1114,
+       "alt": "Three young women laughing together"
+      },
+      "x": 0,
+      "y": 0,
+      "width": 761.67
+     },
+     "marks": {
+      "image": {
+       "url": "/images/school/quote-marks.png",
+       "width": 169,
+       "height": 137,
+       "alt": ""
+      },
+      "x": 805.57,
+      "y": 124.17,
+      "width": 84.48
+     }
+    }
+   },
+   {
+    "id": "school-accountability",
+    "blockType": "section-photo",
+    "image": {
+     "url": "/images/school/accountability-photo.avif",
+     "width": 2880,
+     "height": 1920,
+     "alt": "People on a bridge, fists raised, seen from behind",
+     "scribble": {
+      "frames": [
+       "/images/school/scribble-accountability/00.png",
+       "/images/school/scribble-accountability/01.png",
+       "/images/school/scribble-accountability/02.png",
+       "/images/school/scribble-accountability/03.png",
+       "/images/school/scribble-accountability/04.png",
+       "/images/school/scribble-accountability/05.png",
+       "/images/school/scribble-accountability/06.png",
+       "/images/school/scribble-accountability/07.png",
+       "/images/school/scribble-accountability/08.png",
+       "/images/school/scribble-accountability/09.png",
+       "/images/school/scribble-accountability/10.png",
+       "/images/school/scribble-accountability/11.png",
+       "/images/school/scribble-accountability/12.png",
+       "/images/school/scribble-accountability/13.png",
+       "/images/school/scribble-accountability/14.png"
+      ],
+      "box": {
+       "x": 30.799,
+       "y": 16.927,
+       "w": 56.493,
+       "h": 63.906
+      }
+     },
+     "pan": {
+      "up": 194,
+      "down": 142.67
+     }
+    },
+    "title": {
+     "text": "That is what\nACcountability\nactually IS.",
+     "color": "lilac",
+     "x": 56.67,
+     "y": 203.33
+    },
+    "notes": {
+     "lines": [
+      {
+       "text": "Not a complaints process.",
+       "italic": true
+      },
+      {
+       "text": "A person with a stake in the community,",
+       "italic": true
+      },
+      {
+       "text": "in the schools, in you and your children.",
+       "italic": true
+      }
+     ],
+     "color": "lilac",
+     "x": 537.5,
+     "y": 415.83
+    }
+   },
+   {
+    "id": "school-takeover",
+    "blockType": "section-takeover",
+    "lead": "And now the part that isn’t hypothetical",
+    "title": "In 2023, Texas removed\nHouston’s elected\nschool board.",
+    "board": {
+     "image": {
+      "url": "/images/school/takeover-board.avif",
+      "width": 2780,
+      "height": 657,
+      "alt": "The members of a school board at a meeting"
+     },
+     "x": 12.5,
+     "y": 494.17,
+     "width": 1390,
+     "marks": {
+      "image": {
+       "url": "/images/school/takeover-board-marks.png",
+       "width": 2149,
+       "height": 204,
+       "alt": ""
+      },
+      "x": 195.67,
+      "y": 556.67,
+      "width": 1074.5
+     }
+    },
+    "statement": "The Texas Education Agency dissolved the board Houston VOTEd for and installed a Board of Managers it apPOINTed instead.",
+    "text": "More than 180,000 students, most of them Black and Latine. The stated reason was the performance of a single high school—Wheatley, a historically Black school in a neighborhood the state had disinvested in for decades.",
+    "photo": {
+     "image": {
+      "url": "/images/school/takeover-students-photo.avif",
+      "width": 1440,
+      "height": 1530,
+      "alt": "Students in uniform walking to school"
+     },
+     "scribble": {
+      "frames": [
+       "/images/school/scribble-takeover/00.png",
+       "/images/school/scribble-takeover/01.png",
+       "/images/school/scribble-takeover/02.png",
+       "/images/school/scribble-takeover/03.png",
+       "/images/school/scribble-takeover/04.png",
+       "/images/school/scribble-takeover/05.png",
+       "/images/school/scribble-takeover/06.png",
+       "/images/school/scribble-takeover/07.png",
+       "/images/school/scribble-takeover/08.png",
+       "/images/school/scribble-takeover/09.png",
+       "/images/school/scribble-takeover/10.png",
+       "/images/school/scribble-takeover/11.png",
+       "/images/school/scribble-takeover/12.png",
+       "/images/school/scribble-takeover/13.png",
+       "/images/school/scribble-takeover/14.png"
+      ],
+      "box": {
+       "x": -1.736,
+       "y": 47.516,
+       "w": 106.181,
+       "h": 56.078
+      }
+     }
+    },
+    "notes": {
+     "lines": [
+      {
+       "text": "Parents did not vote on this.",
+       "italic": true
+      },
+      {
+       "text": "They were not asked.",
+       "italic": true
+      }
+     ],
+     "color": "blue",
+     "x": 44.17,
+     "y": 42.5
+    }
+   },
+   {
+    "id": "school-losses",
+    "blockType": "section-losses",
+    "title": "Then the small\nthings started\ngoing.",
+    "pills": [
+     {
+      "text": "The librarian was fired.",
+      "color": "white",
+      "x": 718.73,
+      "y": 250.94,
+      "width": 295.79,
+      "turn": 4
+     },
+     {
+      "text": "The bathrooms got locked.",
+      "color": "lilac",
+      "x": 719.64,
+      "y": 324.83,
+      "width": 295.79,
+      "turn": -7.86
+     },
+     {
+      "text": "Every lesson got a timer.",
+      "color": "ink",
+      "x": 714.61,
+      "y": 404.7,
+      "width": 295.79,
+      "turn": 4.17
+     }
+    ],
+    "asides": [
+     [
+      "The library became a storage room, then a room they send children to when they fail the daily quiz."
+     ],
+     [
+      "Every lesson got a timer. Thirty seconds to discuss.",
+      "“We just have to move on. There’s not much a teacher can say other than we have to move on.”"
+     ]
+    ],
+    "print": {
+     "image": {
+      "url": "img/hih-library-face.webp",
+      "width": 900,
+      "height": 1095,
+      "alt": "A pupil between library shelves"
+     },
+     "x": 459.25,
+     "y": 620,
+     "width": 507.42
+    },
+    "quote": {
+     "before": "They say it was too messy, but I’m just sad because you could just wash it off.",
+     "after": "",
+     "cite": "Gabriel, age 8",
+     "foot": 23.33,
+     "x": 1069,
+     "y": 1008.34,
+     "turn": -0.5,
+     "marks": {
+      "image": {
+       "url": "/images/school/library-quote-marks.png",
+       "width": 169,
+       "height": 137,
+       "alt": ""
+      },
+      "x": 847.5,
+      "y": 895,
+      "width": 84.48
+     }
+    },
+    "notes": {
+     "lines": [
+      {
+       "text": "The books are still in the library."
+      },
+      {
+       "text": "The children can see them through the glass."
+      },
+      {
+       "text": "They are not allowed to touch them.",
+       "italic": true
+      }
+     ],
+     "color": "lilac",
+     "x": 569.17,
+     "y": 1340.83,
+     "width": 316.67
+    }
+   },
+   {
+    "id": "school-prison",
+    "blockType": "section-prison",
+    "photo": {
+     "url": "/images/school/prison-photo.png",
+     "width": 2880,
+     "height": 1719,
+     "alt": "Pupils walking down a school corridor"
+    },
+    "bars": {
+     "url": "/images/school/prison-bars.png",
+     "width": 2880,
+     "height": 2002,
+     "alt": ""
+    },
+    "note": {
+     "text": "We interviewed twenty-one people in Houston",
+     "italic": true
+    },
+    "title": "Over half used the same word\nPRISON.",
+    "quotes": [
+     {
+      "before": "After the state takeover, school for my child became like ",
+      "highlight": "prison.",
+      "after": " And those are her words.",
+      "cite": "Kourtney Revels, quoting her nine-year-old daughter",
+      "color": "white",
+      "mark": "pink",
+      "foot": 31.67,
+      "x": 391.67,
+      "y": 621.66,
+      "turn": -0.5,
+      "marks": {
+       "image": {
+        "url": "/images/school/prison-quote-marks-1.png",
+        "width": 169,
+        "height": 137,
+        "alt": ""
+       },
+       "x": 170,
+       "y": 489.17,
+       "width": 84.48
+      }
+     },
+     {
+      "before": "Being a student in HISD feels like being a ",
+      "highlight": "prisoner.",
+      "after": "",
+      "cite": "Drapon Allen, 18",
+      "color": "pink",
+      "mark": "green",
+      "foot": 31.67,
+      "x": 973.5,
+      "y": 778.12,
+      "turn": 1.97,
+      "marks": {
+       "image": {
+        "url": "/images/school/prison-quote-marks-2.png",
+        "width": 172,
+        "height": 138,
+        "alt": ""
+       },
+       "x": 756.33,
+       "y": 652.87,
+       "width": 85.73
+      }
+     },
+     {
+      "before": "School became like a ",
+      "highlight": "prison.",
+      "after": " I felt like they were watching our every move. My students would come warn me when the principal was coming.",
+      "cite": "MinhDan Tran, physics teacher",
+      "color": "green",
+      "mark": "white",
+      "foot": 31.67,
+      "x": 483.48,
+      "y": 1003.26,
+      "turn": -5.86,
+      "marks": {
+       "image": {
+        "url": "/images/school/prison-quote-marks-3.png",
+        "width": 164,
+        "height": 146,
+        "alt": ""
+       },
+       "x": 253.87,
+       "y": 870.28,
+       "width": 81.53
+      }
+     }
+    ]
+   },
+   {
+    "id": "school-voices",
+    "blockType": "section-voices",
+    "title": "And the school board?\nHouston kept VOTING for one.",
+    "voices": [
+     {
+      "text": "We did have an election this past November where we elected four school board positions, but the people we elected have no voting power.",
+      "cite": "MinhDan Tran",
+      "color": "blue",
+      "marks": {
+       "url": "/images/school/voices-marks-1.png",
+       "width": 169,
+       "height": 137,
+       "alt": ""
+      }
+     },
+     {
+      "text": "The decision makers seem most accountable to the politicians in Austin that have assigned them to their positions. And in a democratic environment, that would be us. However, in this takeover environment, our voices have been displaced.",
+      "cite": "Toshiba Dixon, parent, Port Houston Elementary",
+      "color": "ink",
+      "width": 363.33,
+      "marks": {
+       "url": "/images/school/voices-marks-2.png",
+       "width": 169,
+       "height": 137,
+       "alt": ""
+      }
+     },
+     {
+      "text": "The room was filled with parents and students opposing the closures, pleading with them. And we were met with a unanimous vote to close all the schools.",
+      "cite": "Toshiba Dixon, parent, Port Houston Elementary",
+      "color": "coral",
+      "marks": {
+       "url": "/images/school/voices-marks-3.png",
+       "width": 169,
+       "height": 137,
+       "alt": ""
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "water": {
+  "slug": "water",
+  "meta": {
+   "title": "Something’s wrong with your water — Advancement Project",
+   "description": "Your city built its water system and your neighbors paid for it. So who gets to decide about it? How Mississippi took Jackson’s water—and more—out of its voters’ hands.",
+   "about": [
+    "Water",
+    "City council",
+    "Jackson, Mississippi",
+    "House Bill 1020",
+    "Home rule"
+   ]
+  },
+  "layout": [
+   {
+    "id": "water-question-1",
+    "blockType": "section-question",
+    "step": 1,
+    "total": 2,
+    "color": "coral",
+    "titleColor": "coral",
+    "title": "So you do the THing you’RE\nsupposed to DO.",
+    "text": [
+     "Whose water is it?"
+    ],
+    "rhythm": {
+     "height": 1041.67,
+     "top": 119.17,
+     "textWidth": 437.5
+    },
+    "question": {
+     "prompt": "Who actually decides this?",
+     "options": [
+      {
+       "label": "The state’s"
+      },
+      {
+       "label": "A private utility’s"
+      },
+      {
+       "label": "Ours"
+      }
+     ],
+     "answer": "Not here. This one is municipal.",
+     "answerColor": "blue"
+    },
+    "stickers": [
+     {
+      "image": {
+       "url": "/images/water/q1-sticker-bottle.avif",
+       "width": 286,
+       "height": 502,
+       "alt": ""
+      },
+      "x": 325.41,
+      "y": 647.43,
+      "width": 142.93
+     },
+     {
+      "image": {
+       "url": "/images/water/q1-sticker-pool.avif",
+       "width": 585,
+       "height": 443,
+       "alt": ""
+      },
+      "x": 958.75,
+      "y": 504.58,
+      "width": 292.41
+     }
+    ]
+   },
+   {
+    "id": "water-council",
+    "blockType": "section-photo",
+    "image": {
+     "url": "/images/water/council-photo.avif",
+     "width": 2880,
+     "height": 1771,
+     "alt": "A man in a suit speaking at a council table, raising a finger",
+     "scribble": {
+      "frames": [
+       "/images/water/scribble-council/00.png",
+       "/images/water/scribble-council/01.png",
+       "/images/water/scribble-council/02.png",
+       "/images/water/scribble-council/03.png",
+       "/images/water/scribble-council/04.png",
+       "/images/water/scribble-council/05.png",
+       "/images/water/scribble-council/06.png",
+       "/images/water/scribble-council/07.png",
+       "/images/water/scribble-council/08.png",
+       "/images/water/scribble-council/09.png",
+       "/images/water/scribble-council/10.png",
+       "/images/water/scribble-council/11.png",
+       "/images/water/scribble-council/12.png",
+       "/images/water/scribble-council/13.png",
+       "/images/water/scribble-council/14.png"
+      ],
+      "box": {
+       "x": 58.958,
+       "y": 14.907,
+       "w": 34.097,
+       "h": 51.158
+      }
+     },
+     "pan": {
+      "up": 82.84,
+      "down": 179.17
+     }
+    },
+    "title": {
+     "text": "You call the city.\nYou go to the council meeting\nthe people YOU elected,\nin the City you live in,\nthat owns the piPes.",
+     "color": "coral",
+     "size": "display-xs",
+     "x": 46.67,
+     "y": 67.5
+    },
+    "notes": {
+     "lines": [
+      {
+       "text": "And here’s the thing about a municipal water system:",
+       "italic": true
+      },
+      {
+       "text": "your city built it.",
+       "italic": true
+      },
+      {
+       "text": "Your neighbors paid for it, through decades of taxes and rates.",
+       "italic": true
+      },
+      {
+       "text": "It is, in the most literal sense, yours.",
+       "italic": true
+      }
+     ],
+     "color": "coral",
+     "x": 612.5,
+     "y": 414.17
+    }
+   },
+   {
+    "id": "water-question-2",
+    "blockType": "section-question",
+    "step": 2,
+    "total": 2,
+    "color": "green",
+    "title": "A city builds and pays\nfor its own water system.",
+    "text": [],
+    "rhythm": {
+     "height": 1041.67,
+     "top": 119.17,
+     "titleGap": 51.67,
+     "textGap": 0,
+     "quizGap": 70.83,
+     "cardHeight": 343.33,
+     "answerX": 32.2,
+     "answerY": 82.05,
+     "answerTurn": 1.89
+    },
+    "question": {
+     "prompt": "Who should get to run it?",
+     "options": [
+      {
+       "label": "The state"
+      },
+      {
+       "label": "The surrounding counties"
+      },
+      {
+       "label": "The city that built it"
+      }
+     ],
+     "answer": "Hold onto that answer. It is the one that unfortunately won.",
+     "answerColor": "pink"
+    },
+    "stickers": [
+     {
+      "image": {
+       "url": "/images/water/q2-sticker-valve.avif",
+       "width": 432,
+       "height": 642,
+       "alt": ""
+      },
+      "x": 292,
+      "y": 639.5,
+      "width": 216
+     },
+     {
+      "image": {
+       "url": "/images/water/q2-sticker-sink.avif",
+       "width": 480,
+       "height": 389,
+       "alt": ""
+      },
+      "x": 967.5,
+      "y": 459.33,
+      "width": 240
+     }
+    ]
+   },
+   {
+    "id": "water-jackson",
+    "blockType": "section-photo",
+    "image": {
+     "url": "/images/water/jackson-photo.avif",
+     "width": 2880,
+     "height": 2003,
+     "alt": "A Jackson street sign by a traffic light, among city towers",
+     "scribble": {
+      "frames": [
+       "/images/water/scribble-jackson/00.png",
+       "/images/water/scribble-jackson/01.png",
+       "/images/water/scribble-jackson/02.png",
+       "/images/water/scribble-jackson/03.png",
+       "/images/water/scribble-jackson/04.png",
+       "/images/water/scribble-jackson/05.png",
+       "/images/water/scribble-jackson/06.png",
+       "/images/water/scribble-jackson/07.png",
+       "/images/water/scribble-jackson/08.png",
+       "/images/water/scribble-jackson/09.png",
+       "/images/water/scribble-jackson/10.png",
+       "/images/water/scribble-jackson/11.png",
+       "/images/water/scribble-jackson/12.png",
+       "/images/water/scribble-jackson/13.png",
+       "/images/water/scribble-jackson/14.png"
+      ],
+      "box": {
+       "x": 21.111,
+       "y": 26.61,
+       "w": 75.938,
+       "h": 25.012
+      }
+     },
+     "pan": {
+      "up": 189.17,
+      "down": 189.17
+     }
+    },
+    "title": {
+     "text": "Jackson, Mississippi went\nfurther than most cities\never do.",
+     "color": "green",
+     "x": 56.67,
+     "y": 330
+    }
+   },
+   {
+    "id": "water-majority",
+    "blockType": "section-majority",
+    "total": 48,
+    "filled": 38,
+    "notes": {
+     "lines": [
+      {
+       "text": "82% of Jackson’s citizens are black",
+       "italic": true
+      },
+      {
+       "text": "120,000+ people",
+       "italic": true
+      }
+     ],
+     "color": "green"
+    },
+    "title": "Eighty\npercent\nBlack.",
+    "text": "And alongside the ordinary machinery of a city, Jackson built something almost no American city has: a People’s Assembly—an actual standing structure where residents make decisions together and the city governs alongside them rather than at them."
+   },
+   {
+    "id": "water-failed",
+    "blockType": "section-crisis",
+    "image": {
+     "photo": {
+      "url": "/images/water/failed-pipes.avif",
+      "width": 2880,
+      "height": 3175,
+      "alt": "Big iron water pipes and their bolted joints"
+     },
+     "scribble": {
+      "frames": [
+       "/images/water/scribble-failed/00.png",
+       "/images/water/scribble-failed/01.png",
+       "/images/water/scribble-failed/02.png",
+       "/images/water/scribble-failed/03.png",
+       "/images/water/scribble-failed/04.png",
+       "/images/water/scribble-failed/05.png",
+       "/images/water/scribble-failed/06.png",
+       "/images/water/scribble-failed/07.png",
+       "/images/water/scribble-failed/08.png",
+       "/images/water/scribble-failed/09.png",
+       "/images/water/scribble-failed/10.png",
+       "/images/water/scribble-failed/11.png",
+       "/images/water/scribble-failed/12.png",
+       "/images/water/scribble-failed/13.png",
+       "/images/water/scribble-failed/14.png"
+      ],
+      "box": {
+       "x": 5.243,
+       "y": 31.843,
+       "w": 68.021,
+       "h": 45.764
+      }
+     },
+     "top": -125
+    },
+    "eyebrow": {
+     "lines": [
+      {
+       "text": "And now the part that isn’t hypothetical",
+       "italic": true
+      }
+     ],
+     "color": "lilac",
+     "x": 573.33,
+     "y": 148.33
+    },
+    "title": "Then the water\nfailed",
+    "then": "and the state\narrived to take\nit, not to fix it.",
+    "notes": {
+     "lines": [
+      {
+       "text": "After the 2022 crisis left the city without safe drinking water,"
+      },
+      {
+       "text": "the state moved to regionalize the system,"
+      },
+      {
+       "text": "shifting control outward toward surrounding counties—"
+      },
+      {
+       "text": "smaller, whiter, and not the people who built or use it.",
+       "italic": true
+      }
+     ],
+     "color": "lilac",
+     "x": 505.83,
+     "y": 1069.17
+    },
+    "quote": {
+     "before": "One state can change a law we agreed to as a ",
+     "highlight": "community.",
+     "after": "",
+     "cite": "Rukia Lumumba, Jackson",
+     "mark": "yellow",
+     "x": 478.17,
+     "y": 1254.17,
+     "marks": {
+      "image": {
+       "url": "/images/water/failed-quote-marks.png",
+       "width": 169,
+       "height": 137,
+       "alt": ""
+      },
+      "x": 498.33,
+      "y": 1218.33,
+      "width": 84.48
+     }
+    }
+   },
+   {
+    "id": "water-bill",
+    "blockType": "section-bill",
+    "eyebrow": {
+     "lines": [
+      {
+       "text": "And it did not stop at the water",
+       "italic": true
+      }
+     ],
+     "color": "blue"
+    },
+    "title": "In the same period the legislature\npassed House Bill 1020.",
+    "collage": {
+     "image": {
+      "url": "/images/water/bill-collage.png",
+      "width": 1087,
+      "height": 1155,
+      "alt": "House Bill 1020, pinned up with a clip, stamped “Passed”"
+     },
+     "x": 429.17,
+     "y": 361.67,
+     "width": 543.33
+    },
+    "stamp": {
+     "image": {
+      "url": "/images/water/bill-stamp.png",
+      "width": 764,
+      "height": 612,
+      "alt": ""
+     },
+     "x": 510,
+     "y": 524.17,
+     "width": 382
+    },
+    "text": {
+     "before": "Read plainly: State legislators with no connection to Jackson ",
+     "italic": "shifted authority over a county’s criminal justice system",
+     "after": " away from democratically elected judges and prosecutors chosen by Black voters."
+    },
+    "closing": "First you can’t drink it. Then you\ncan’t decide about it."
+   },
+   {
+    "id": "water-money",
+    "blockType": "section-photo",
+    "image": {
+     "url": "/images/water/money-photo.avif",
+     "width": 2880,
+     "height": 2002,
+     "alt": "A tax return form, a calculator and a magnifying glass on a desk",
+     "scribble": {
+      "frames": [
+       "/images/water/scribble-money/00.png",
+       "/images/water/scribble-money/01.png",
+       "/images/water/scribble-money/02.png",
+       "/images/water/scribble-money/03.png",
+       "/images/water/scribble-money/04.png",
+       "/images/water/scribble-money/05.png",
+       "/images/water/scribble-money/06.png",
+       "/images/water/scribble-money/07.png",
+       "/images/water/scribble-money/08.png",
+       "/images/water/scribble-money/09.png",
+       "/images/water/scribble-money/10.png",
+       "/images/water/scribble-money/11.png",
+       "/images/water/scribble-money/12.png",
+       "/images/water/scribble-money/13.png",
+       "/images/water/scribble-money/14.png"
+      ],
+      "box": {
+       "x": 43.368,
+       "y": 23.876,
+       "w": 47.847,
+       "h": 41.758
+      }
+     },
+     "pan": {
+      "up": 188.92,
+      "down": 188.92
+     }
+    },
+    "title": {
+     "text": "And it took the money\nWIth IT.",
+     "color": "blue",
+     "x": 56.67,
+     "y": 203.33
+    },
+    "notes": {
+     "lines": [
+      {
+       "text": "18% of the tax revenue that should go to the City of Jackson",
+       "italic": true
+      },
+      {
+       "text": "now goes to the state instead—to fund the new judiciary it imposed.",
+       "italic": true
+      }
+     ],
+     "color": "blue",
+     "x": 381.67,
+     "y": 365
+    }
+   },
+   {
+    "id": "water-assembly",
+    "blockType": "section-assembly",
+    "title": "A city that governs by\nassembly, governed by\nappointment.",
+    "text": "Jackson has one of the most developed models of shared community governance in the country. But thanks to this legal tool some refer to as “preemption,” it is being run, in significant part, by people its residents did not choose.",
+    "statement": "Both things are true at\nonce. And the second\none is not an accident\nof history it is the\nresponse to the first.",
+    "photo": {
+     "url": "/images/water/assembly-photo.png",
+     "width": 722.5,
+     "height": 1552,
+     "alt": "Mississippi’s State Capitol behind bare trees",
+     "x": 717.5,
+     "y": 316.67
+    },
+    "marks": {
+     "url": "/images/water/assembly-marks.png",
+     "width": 956,
+     "height": 1555,
+     "alt": "",
+     "x": 484.17,
+     "y": 315
+    }
+   }
+  ]
+ }
+}
