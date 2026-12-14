@@ -589,12 +589,12 @@ td.notes{max-width:34em}
 
 var DATA=[
 {bill:"HB 455",state:"FL",filed:"2025-11-18",title:"Protection of Historic Monuments and Memorials",issue:"Racist history",status:"Died in committee",notes:"Preempts removal of racist historical markers and monuments.",tags:[]},
-{bill:"HB 479 / SB 718",state:"FL",filed:"2025-11-19",title:"Land and Water Management",issue:"Environment",status:"Introduced",notes:"Prohibits counties and municipalities from adopting laws regulating adjacent upland activities outside certain wetland buffers.",tags:[]},
+{bill:"HB 479",state:"FL",filed:"2025-11-19",title:"Land and Water Management",issue:"Environment",status:"Introduced",notes:"Prohibits counties and municipalities from adopting laws regulating adjacent upland activities outside certain wetland buffers.",tags:[]},
 {bill:"HB 991 / SB 1334",state:"FL",filed:"2026-01-05",title:"Elections",issue:"Elections",status:"Engrossed",notes:"Another attempt to remove voters from rolls; tries to verify voter citizenship — voters registered as “unverified” if status can't be verified.",tags:[]},
 {bill:"HB 985",state:"FL",filed:"2026-01-05",title:"Voter Registration and Identification",issue:"Voting",status:"Died in committee",notes:"Documentary proof of citizenship-type poll tax requiring “certain electors” to show Florida ID before voting.",tags:[]},
 {bill:"SB 1444 / HB 1227",state:"FL",filed:"2026-01-08",title:"Preemption to the State",issue:"Blanket preemption",status:"Died in committee",notes:"Preemption “of all matters relating to the regulation of” religious gatherings, building permits, occupancy.",tags:[]},
 {bill:"SB 588 / HB 1055",state:"FL",filed:"2026-01-13",title:"Local Government Enforcement Actions",issue:"Blanket preemption",status:"Died in committee",notes:"Preempts local enforcement actions toward “arbitrary or unreasonable” actions.",tags:[]},
-{bill:"SB 718 / HB 479",state:"FL",filed:"2026-01-13",title:"Water Management",issue:"Environment",status:"Introduced",notes:"Prohibits counties and municipalities from adopting laws related to water quality or quantity, pollution control, or pollutant discharge prevention.",tags:[]},
+{bill:"SB 718",state:"FL",filed:"2026-01-13",title:"Water Management",issue:"Environment",status:"Introduced",notes:"Prohibits counties and municipalities from adopting laws related to water quality or quantity, pollution control, or pollutant discharge prevention.",tags:[]},
 {bill:"SB 902 / HB 733",state:"FL",filed:"2026-01-13",title:"Department of Health",issue:"Health",status:"Died in committee",notes:"Redefines “low-income,” deletes definition of “medically underserved area”; preempts regulation of marijuana cultivation, processing, delivery.",tags:[]},
 {bill:"HF 2041",state:"IA",filed:"2026-01-14",title:"State law enforcement cooperation with federal ICE",issue:"Immigration",status:"Introduced",notes:"Requires all localities to enter 287(g) agreements — forced cooperation with ICE — and honor detainer requests.",tags:[]},
 {bill:"HF 2165",state:"IA",filed:"2026-01-26",title:"Casting of ballots by absent voters",issue:"Voting",status:"Introduced",notes:"Moves up the deadline for returning absentee ballots to 5pm the day before Election Day.",tags:[]},
@@ -616,7 +616,7 @@ var DATA=[
 {bill:"SB 1759",state:"OK",filed:"2026-02-02",title:"Elections; prohibiting certain voting methods",issue:"Voting",status:"Introduced",notes:"Prohibits the state and any political subdivision from enacting ranked choice voting; allows private enforcement.",tags:["Private enforcement"]},
 {bill:"H 3030",state:"SC",filed:"2024-12-05",title:"Undocumented individuals",issue:"Immigration",status:"Introduced",notes:"Requires 287(g) participation — forced cooperation with ICE — with RICO charges if violated.",tags:["Criminal penalty"]},
 {bill:"HB 4205",state:"TX",filed:"2025-03-10",title:"Compensation and employment benefits for law enforcement",issue:"Police funding",status:"Passed",notes:"If a county increases compensation or benefits for a class of officers, all officers in that class must receive the same increase. Preempts contrary local policy.",tags:[]},
-{bill:"SB 685 / HB 3881",state:"U.S. Congress",filed:"2025-02-24",title:"Stop Dangerous Sanctuary Cities Act",issue:"Immigration",status:"Introduced",notes:"Preempts state and local policies that would otherwise prohibit local cooperation with federal immigration work.",tags:[]},
+{bill:"S. 685 / H.R. 3881",state:"U.S. Congress",filed:"2025-02-24",title:"Stop Dangerous Sanctuary Cities Act",issue:"Immigration",status:"Introduced",notes:"Preempts state and local policies that would otherwise prohibit local cooperation with federal immigration work.",tags:[]},
 {bill:"HB 4059",state:"WV",filed:"2026-01-14",title:"Hospital and county reporting on costs of undocumented immigrants",issue:"Immigration",status:"Introduced",notes:"Quarterly reports on money spent on undocumented immigrants — housing, food, education.",tags:[]},
 {bill:"HB 4596",state:"WV",filed:"2026-01-20",title:"Prohibiting subdivisions from restricting cooperation with ICE",issue:"Immigration",status:"Introduced",notes:"Prohibits adoption of policies that restrict immigration enforcement. Locality loses state funding.",tags:["Funding withheld"]},
 {bill:"HB 5275",state:"WV",filed:"2026-02-05",title:"Circumstances when a qualified voter may vote absentee",issue:"Voting",status:"Introduced",notes:"Severely restricts absentee voting for previously qualified groups, including people whose work doesn't allow time to vote in person and college students.",tags:[]}
@@ -645,7 +645,7 @@ function pass(d){
   return true;
 }
 /* official page for each bill (legislature site; LegiScan where the state has no stable bill address) */
-function billUrl(d){var m=/^([A-Z]+)\s*(\d+)/.exec(d.bill);if(!m)return '';var p=m[1],n=m[2],y=d.filed.slice(0,4),ch=(p.charAt(0)==='S');
+function billUrl(d){var m=/^([A-Z.]+)\s*(\d+)/.exec(d.bill);if(!m)return '';var p=m[1].replace(/\./g,''),n=m[2],y=d.filed.slice(0,4),ch=(p.charAt(0)==='S');
   switch(d.state){
     case 'FL':return 'https://www.flsenate.gov/Session/Bill/2026/'+n;
     case 'IA':return 'https://www.legis.iowa.gov/legislation/BillBook?ga=91&ba='+(ch?'SF':'HF')+n;
