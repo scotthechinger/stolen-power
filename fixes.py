@@ -69,3 +69,9 @@ if 'probs-link' not in t:
     t=t[:i]+blk+'</span></a>'+t[j+len('</div>'):]
     t=t.replace('</head>','<style id="sp-probs">.probs-link{display:block;text-decoration:none;color:inherit}.probs-link .probs{display:grid}.probs-link .prob{pointer-events:none}.probs-cap{margin:0 0 4px;opacity:.75}.probs-link:hover .prob,.probs-link:focus-visible .prob{rotate:0deg;translate:0 -10px;box-shadow:4px 10px 22px rgba(0,0,0,.2)}.probs-link:hover .prob img.ico{transform:translate(-3px,-5px) scale(1.06) rotate(-2deg)}</style></head>',1)
 if t!=o: open(S+p,'w',encoding='utf-8').write(t); print('fixed',p)
+
+# 11. Find your campaign: the three filter buttons also filter the cards under the map (Dec 13)
+sub('find-your-campaign.html',[
+ ("""return '<div class="grp"><h2>'+gr[1]+'</h2></div><div class="cgrid">'+PINS""","""return '<div class="cgroup" data-g="'+gr[0]+'"><div class="grp"><h2>'+gr[1]+'</h2></div><div class="cgrid">'+PINS"""),
+ ("""}).join('')+'</div>';\n  }).join('');""","""}).join('')+'</div></div>';\n  }).join('');"""),
+ ("""p.classList.toggle('dim', f!=='all' && !p.classList.contains(f)); });\n  };""","""p.classList.toggle('dim', f!=='all' && !p.classList.contains(f)); });\n    document.querySelectorAll('.cgroup').forEach(function(g){ g.hidden = f!=='all' && g.dataset.g!==f; });\n  };""")])
