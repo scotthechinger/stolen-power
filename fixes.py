@@ -41,3 +41,9 @@ for h in glob.glob(S+'*.html')+glob.glob(S+'how-it-happens/**/index.html',recurs
 
 # 6. Tracker: Iowa ICE-cooperation bill is HF 2041, not HF 2401 (digits were swapped; checked against the Iowa House Journal, 14 Jan 2026)
 sub('tracker.html',[('HF 2401','HF 2041')])
+
+# 7. Tracker labels (Dec 13): Florida companions each carry their own number; federal bills written S. / H.R.
+sub('tracker.html',[('{bill:"HB 479 / SB 718",state:"FL"','{bill:"HB 479",state:"FL"'),
+ ('{bill:"SB 718 / HB 479",state:"FL"','{bill:"SB 718",state:"FL"'),
+ ('{bill:"SB 685 / HB 3881",state:"U.S. Congress"','{bill:"S. 685 / H.R. 3881",state:"U.S. Congress"'),
+ ("function billUrl(d){var m=/^([A-Z]+)\\s*(\\d+)/.exec(d.bill);if(!m)return '';var p=m[1],n=m[2],","function billUrl(d){var m=/^([A-Z.]+)\\s*(\\d+)/.exec(d.bill);if(!m)return '';var p=m[1].replace(/\\./g,''),n=m[2],")])
