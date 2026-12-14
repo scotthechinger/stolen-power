@@ -60,7 +60,7 @@ NUXT_JS=r"""
     var ab=d.querySelector('.the-header .sp-about');if(ab&&c){var h=c.parentNode.getBoundingClientRect(),r=c.getBoundingClientRect();if(getComputedStyle(c.parentNode).position==='static')c.parentNode.style.position='relative';ab.style.top=(r.top-h.top)+'px';ab.style.height=r.height+'px';ab.style.right=(h.right-r.left+10)+'px';ab.style.fontSize=getComputedStyle(c).fontSize;}}
   /* wait for the studio app to finish hydrating before touching its header */
   function spHyd(){var n=d.getElementById('__nuxt'),a=n&&n.__vue_app__,x=a&&a.config&&a.config.globalProperties&&a.config.globalProperties.$nuxt;return !!(x&&x.isHydrating===false);}
-  var spN=0,spT=setInterval(function(){spN++;if((d.readyState==='complete'&&spHyd())||spN>400){clearInterval(spT);setTimeout(function(){spBrand();setInterval(spBrand,1500);},300);}},50);
+  var spN=0,spT=setInterval(function(){spN++;if(d.readyState==='complete'&&spHyd()){clearInterval(spT);setTimeout(function(){spBrand();setInterval(spBrand,1500);},300);}else if(spN>24000){clearInterval(spT);}},50);
 """
 def patch_nuxt(s):
     s=patch(s,'/')

@@ -11,7 +11,7 @@ def closing_html():
     places=''.join('<a href="/%s">%s</a>'%(h,e(n)) for n,h in c['places'])
     return ('<section id="sp-wherenow" hidden><p class="sp-plot">'+e(R.SAME_PLOT)+'</p><div class="sp-wn"><p class="sp-eb"><i>%s</i></p><h2>%s</h2><p class="sp-lede">%s</p>'
             '<div class="sp-wcs">%s</div><p class="sp-pl">%s</p><div class="sp-places">%s</div>'
-            '<p class="sp-again"><a href="/how-it-happens/?desktop#problems">%s →</a></p></div></section>')%(
+            '<p class="sp-again"><a href="/how-it-happens/#problems">%s →</a></p></div></section>')%(
             e(c['eyebrow']),'That is how stolen power <b>HAPPENS.</b><br>What it <b>LOOKS</b> like.',e(c['body']),cards,e(c['places_label']),places,e(c['again']))
 CSS='''<style id="sp-restore-css">
 .sp-cue{display:block;margin:.55em 0 0;font-weight:700;color:inherit;text-decoration:underline;text-underline-offset:.18em;cursor:pointer;pointer-events:auto}
@@ -96,7 +96,7 @@ function start(){if(started)return;started=1;run();var root=d.getElementById('__
 /* Wait until the studio app has finished hydrating (touching its markup earlier breaks it), then start. */
 function hydrated(){var n=d.getElementById('__nuxt'),a=n&&n.__vue_app__,x=a&&a.config&&a.config.globalProperties&&a.config.globalProperties.$nuxt;return !!(x&&x.isHydrating===false);}
 var loaded=d.readyState==='complete',tries=0;addEventListener('load',function(){loaded=true;});
-var poll=setInterval(function(){tries++;if((loaded&&hydrated())||tries>400){clearInterval(poll);setTimeout(start,450);}},50);
+var poll=setInterval(function(){tries++;if(loaded&&hydrated()){clearInterval(poll);setTimeout(start,450);}else if(tries>24000){clearInterval(poll);}},50);
 })();</script>"""
 BAR_HTML=('<nav id="sp-secbar" aria-label="Sections of this story"><div class="sb-links"></div>'
           '<div class="sb-btns"><a class="sb-text" href="/how-it-happens-mobile.html?mobile&amp;text">%s</a><a href="/how-it-happens/">%s</a></div></nav>')%(e(R.BAR_BTN[0]),e(R.BAR_BTN[1]))

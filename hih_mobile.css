@@ -333,3 +333,5 @@ body{padding-bottom:44px}
 .js .qcard.rv.in{scale:1}
 @media (prefers-reduced-motion:reduce){.js .rv .ln,.js .rv .pl i,.js .pcard.rv,.js .qcard.rv{transition:none!important;translate:0 0;opacity:1;clip-path:none;scale:1}.js .cover[data-p] .cover-in{scale:1;translate:0 0}}
 .textonly .rv .ln,.textonly .rv .pl i{translate:0 0!important;opacity:1!important;clip-path:none!important}
+
+.sr{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}

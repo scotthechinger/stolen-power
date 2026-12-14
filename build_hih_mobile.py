@@ -301,6 +301,8 @@ def secbar(key):
         items, FILES[key], FILES[key], e(R.BAR_BTN[0]), e(R.BAR_BTN[1]))
 
 def page(key, title, desc, body):
+    if key != 'intro':  # a main heading for screen readers; the visible opener is a styled plate
+        body = '<h1 class="sr">%s</h1>\n' % title.split(' | ')[0] + body
     return '''<!doctype html>
 <html lang="en">
 <head>
