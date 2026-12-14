@@ -38,3 +38,6 @@ for h in glob.glob(S+'*.html')+glob.glob(S+'how-it-happens/**/index.html',recurs
     if 'sp-icons' in t or '</head>' not in t: continue
     t=re.sub(r'<link rel="(?:shortcut )?icon"[^>]*>','',t)
     open(h,'w',encoding='utf-8').write(t.replace('</head>',ICONS+'</head>',1)); print('icons',h[len(S):])
+
+# 6. Tracker: Iowa ICE-cooperation bill is HF 2041, not HF 2401 (digits were swapped; checked against the Iowa House Journal, 14 Jan 2026)
+sub('tracker.html',[('HF 2401','HF 2041')])
