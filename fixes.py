@@ -58,3 +58,14 @@ sub('how-it-happens/water/index.html',[('<!--[--><!--[--><!--[-->Eighty<!--]--><
 # 9. Tracker: both Florida water bills died in committee on 13 Mar 2026 (Florida Senate site)
 sub('tracker.html',[('{bill:"HB 479",state:"FL",filed:"2025-11-19",title:"Land and Water Management",issue:"Environment",status:"Introduced"','{bill:"HB 479",state:"FL",filed:"2025-11-19",title:"Land and Water Management",issue:"Environment",status:"Died in committee"'),
  ('{bill:"SB 718",state:"FL",filed:"2026-01-13",title:"Water Management",issue:"Environment",status:"Introduced"','{bill:"SB 718",state:"FL",filed:"2026-01-13",title:"Water Management",issue:"Environment",status:"Died in committee"')])
+
+# 10. Homepage story tiles are a preview, not three separate doors (Scott, Dec 13): one link to the How It Happens intro, on every screen size
+p='pcp-home.html'; t=open(S+p,encoding='utf-8').read(); o=t
+if 'probs-link' not in t:
+    t=re.sub(r'<a class="prob" href="how-it-happens/\w+/" data-story="\w+"','<span class="prob"',t)
+    i=t.index('<div class="probs">'); j=t.index('</div>',i)
+    blk=t[i:j].replace('</a>','</span>').replace('<span class="go">Start</span>','')
+    blk=blk.replace('<div class="probs">','<p class="probs-cap lbl">A preview of what\u2019s inside · you\u2019ll choose one</p>\n      <a class="probs-link" href="how-it-happens.html" aria-label="How It Happens: three everyday problems. Your home, your kid\u2019s school, your water."><span class="probs">',1)
+    t=t[:i]+blk+'</span></a>'+t[j+len('</div>'):]
+    t=t.replace('</head>','<style id="sp-probs">.probs-link{display:block;text-decoration:none;color:inherit}.probs-link .probs{display:grid}.probs-link .prob{pointer-events:none}.probs-cap{margin:0 0 4px;opacity:.75}.probs-link:hover .prob,.probs-link:focus-visible .prob{rotate:0deg;translate:0 -10px;box-shadow:4px 10px 22px rgba(0,0,0,.2)}.probs-link:hover .prob img.ico{transform:translate(-3px,-5px) scale(1.06) rotate(-2deg)}</style></head>',1)
+if t!=o: open(S+p,'w',encoding='utf-8').write(t); print('fixed',p)
